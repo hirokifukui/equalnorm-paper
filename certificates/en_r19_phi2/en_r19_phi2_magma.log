@@ -1,0 +1,27 @@
+Magma V2.29-7     Fri Aug 28 2026 12:59:43 on A9Mega   [Seed = 535054717]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r19_phi2.m"
+PHI2 SYMMETRY: true
+PHI2(1728,287496)=0: true
+PHI2(0,54000)=0: true
+SYMMETRIC (z-coeffs zero): true
+SP REWRITE CHECK: true
+NUMERATOR DEGREE: 18
+N FACTORS: 6
+  deg 2  mult 1 : W0 - 1/16*W2^2
+  deg 2  mult 1 : W0*W2 - 1/16
+  deg 2  mult 1 : W0^2 - 16*W2
+  deg 4  mult 1 : W0^3 + 1/16*W0^2*W2^2 - 3*W0^2 + 13*W0*W2 + 3*W0 + W2^3 - 3*W2^2 + 3*W2 - 1
+  deg 4  mult 1 : W0^3*W2 - 3*W0^2*W2^2 + 1/16*W0^2 + 3*W0*W2^3 + 13*W0*W2^2 - W2^4 + 3*W2^3 - 3*W2^2 + W2
+  deg 4  mult 1 : W0^4 - 3*W0^3*W2 - 3*W0^3 + 3*W0^2*W2^2 - 13*W0^2*W2 + 3*W0^2 - W0*W2^3 - W0 - 1/16*W2^2
+KNOWN walls divides: false
+KNOWN L01 divides: false
+KNOWN L02 divides: false
+KNOWN L12 divides: false
+KNOWN conic-sum divides: false
+KNOWN w0 divides: false
+KNOWN w2 divides: false
+EN-R19-PHI2 MAGMA DONE
+
+Total time: 0.000 seconds, Total memory usage: 32.09MB

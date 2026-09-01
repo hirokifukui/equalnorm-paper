@@ -1,0 +1,5 @@
+7ec1fbe23538b534a8ab800a3290eb66 README.md
+96f450e8ffa495bb8beffaf2dc346587 en_r17_f2511_isog_sage.sage
+60d56ffa023281c30b92769b600a0ca4 en_r17_f2511_isog_sage.log
+fb12ef13aa17286a02428572792231a3 en_r17_f2511_isog_magma.m
+7f32719ccee998ff8f148db333cd08ca en_r17_f2511_isog_magma.log

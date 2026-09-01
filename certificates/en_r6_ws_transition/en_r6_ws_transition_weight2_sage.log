@@ -1,0 +1,111 @@
+EN-R6-W2TR-SAGE START transition certificate, Sage leg (K = Q(I), chart j: z_j = T, z_l = v_l)
+EN-R6-W2TR-SAGE section 1  stage 1  chart count == 2^(k-1): True  labels ['C']
+EN-R6-W2TR-SAGE section 1  stage 2  chart count == 2^(k-1): True  labels ['C1', 'C3']
+EN-R6-W2TR-SAGE section 1  stage 2 transition tau_{C1->C3} = ['1/z3', 'z2/z3', 'z1*z3']
+EN-R6-W2TR-SAGE section 1  stage 2  pair C1 C3  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 2  non-containment C1 -> C2  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 2  non-containment C3 -> C2  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 3  chart count == 2^(k-1): True  labels ['C11', 'C13', 'C31', 'C33']
+EN-R6-W2TR-SAGE section 1  stage 3  pair C11 C13  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 3  pair C11 C31  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 3  pair C11 C33  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 3  pair C13 C31  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 3  pair C13 C33  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 3  pair C31 C33  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 3  non-containment C11 -> C12  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 3  non-containment C13 -> C12  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 3  non-containment C31 -> C32  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 3  non-containment C33 -> C32  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  chart count == 2^(k-1): True  labels ['C111', 'C113', 'C131', 'C133', 'C311', 'C313', 'C331', 'C333']
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C113  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C131  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C133  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C111 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C113 C131  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C113 C133  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C113 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C113 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C113 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C113 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C131 C133  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C131 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C131 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C131 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C131 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C133 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C133 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C133 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C133 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C311 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C311 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C311 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C313 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C313 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  pair C331 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C111 -> C112  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C113 -> C112  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C131 -> C132  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C133 -> C132  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C311 -> C312  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C313 -> C312  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C331 -> C332  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section 1  stage 4  non-containment C333 -> C332  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 1  chart count == 2^(k-1): True  labels ['C']
+EN-R6-W2TR-SAGE section -1  stage 2  chart count == 2^(k-1): True  labels ['C1', 'C3']
+EN-R6-W2TR-SAGE section -1  stage 2 transition tau_{C1->C3} = ['1/z3', 'z2/z3', 'z1*z3']
+EN-R6-W2TR-SAGE section -1  stage 2  pair C1 C3  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 2  non-containment C1 -> C2  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 2  non-containment C3 -> C2  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 3  chart count == 2^(k-1): True  labels ['C11', 'C13', 'C31', 'C33']
+EN-R6-W2TR-SAGE section -1  stage 3  pair C11 C13  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 3  pair C11 C31  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 3  pair C11 C33  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 3  pair C13 C31  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 3  pair C13 C33  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 3  pair C31 C33  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 3  non-containment C11 -> C12  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 3  non-containment C13 -> C12  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 3  non-containment C31 -> C32  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 3  non-containment C33 -> C32  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  chart count == 2^(k-1): True  labels ['C111', 'C113', 'C131', 'C133', 'C311', 'C313', 'C331', 'C333']
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C113  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C131  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C133  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C111 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C113 C131  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C113 C133  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C113 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C113 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C113 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C113 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C131 C133  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C131 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C131 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C131 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C131 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C133 C311  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C133 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C133 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C133 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C311 C313  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C311 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C311 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C313 C331  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C313 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  pair C331 C333  tau regular at c_U: True  tau(c_U) == c_V: True  tau^-1 regular at c_V: True  tau^-1(c_V) == c_U: True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C111 -> C112  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C113 -> C112  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C131 -> C132  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C133 -> C132  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C311 -> C312  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C313 -> C312  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C331 -> C332  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE section -1  stage 4  non-containment C333 -> C332  tau not regular at c_U (centre not in the untouched sibling chart): True
+EN-R6-W2TR-SAGE ALL PAIRS IDENTIFIED (both sections, both directions): True  pairs 70
+R6 EN-R6-W2TR-SAGE DONE

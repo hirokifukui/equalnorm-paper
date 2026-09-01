@@ -1,0 +1,27 @@
+EN-R2 SAGE LEG2 V2 START (K69-K75, Z4)
+SG-K69 Res_X(I,r0)=(65536) * L2^4 * L1^4 * L0^8 supported on {l0,l1,l2} OK
+SG-K69 Res_X(I,r1)=(65536) * L2^4 * L1^4 * L0^8 supported on {l0,l1,l2} OK
+SG-K69 Res_X(I,r2)=(65536) * L2^4 * L1^4 * L0^8 supported on {l0,l1,l2} OK
+SG-K69 Res_X(I,r3)=(65536) * L2^4 * L1^4 * L0^8 supported on {l0,l1,l2} OK
+SG-K70 I(i)=I(-i)=256 l0^4 OK
+SG-K71 wall(1,1) (e,d)=(1,-1) root=1 I(root)!=0 OK
+SG-K71 wall(1,1) (e,d)=(-1,-1) root=-1 I(root)!=0 OK
+SG-K71 wall(1,-1) (e,d)=(1,1) root=-1 I(root)!=0 OK
+SG-K71 wall(1,-1) (e,d)=(-1,1) root=1 I(root)!=0 OK
+SG-K71 wall(-1,1) (e,d)=(1,-1) root=-1 I(root)!=0 OK
+SG-K71 wall(-1,1) (e,d)=(-1,-1) root=1 I(root)!=0 OK
+SG-K71 wall(-1,-1) (e,d)=(1,1) root=1 I(root)!=0 OK
+SG-K71 wall(-1,-1) (e,d)=(-1,1) root=-1 I(root)!=0 OK
+SG-K72 pair l2=-1*l1: I(0)=16 l1^4 and deg I=8 OK
+SG-K72 pair l2=1*l1: I(0)=16 l1^4 and deg I=8 OK
+SG-K73 cubic(lin)=0 (rational 2-torsion point) OK
+SG-K73 exact division OK
+SG-K75 disc(quadratic factor) = (square) * prod residual factors; cofactor=2^4 * 3^4 OK
+SG-Z4 (a,1,1) a=2 x0=2 ord(T-O)=4 OK
+SG-Z4 (a,1,1) a=3 x0=5 ord(T-O)=4 OK
+SG-Z4 (a,1,1) a=5 x0=3 ord(T-O)=4 OK
+SG-Z4 (a,1,-1) a=2 x0=2 ord(T-O)=4 OK
+SG-Z4 (a,1,-1) a=3 x0=5 ord(T-O)=4 OK
+SG-Z4 (a,1,-1) a=5 x0=3 ord(T-O)=4 OK
+EN-R2 SAGE LEG2 nfail = 0
+EN-R2 SAGE LEG2 DONE

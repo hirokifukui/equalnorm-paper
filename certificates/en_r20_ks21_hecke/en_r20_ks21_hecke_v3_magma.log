@@ -1,0 +1,25 @@
+Magma V2.29-7     Sat Aug 29 2026 11:10:07 on A9Mega   [Seed = 3676549711]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r20_ks21_hecke_v3.m"
+EN-R20-KS21H-V3 START
+CONIC cover relation s^2 = t^2-6t+1: true
+CONIC on conic: true
+CONIC root check: true
+CONIC FIDELITY Phi2(j(alpha), j(beta)) = 0: true
+QUARTIC on quartic: true
+QUARTIC sqrt(D) exact: true
+QUARTIC root check: true
+QUARTIC FIDELITY Phi2(j(alpha), j(beta)) = 0: true
+EN-R20-KS21H-V3  conic w0^2=16w1w2  (I) identity:  true
+EN-R20-KS21H-V3  conic w0^2=16w1w2  (I) NEGCTRL identity sign-flip (expect false):  false
+EN-R20-KS21H-V3  conic w0^2=16w1w2  (II) fibre degree 1:  true
+EN-R20-KS21H  conic w0^2=16w1w2 : (I) identity:  true  ; NEGCTRL (expect false):  false  ; (II) fibre degree 1:  true
+EN-R20-KS21H-V3  quartic Q0  (I) identity:  true
+EN-R20-KS21H-V3  quartic Q0  (I) NEGCTRL identity sign-flip (expect false):  false
+EN-R20-KS21H-V3  quartic Q0  (II) fibre degree 1:  true
+EN-R20-KS21H  quartic Q0 : (I) identity:  true  ; NEGCTRL (expect false):  false  ; (II) fibre degree 1:  true
+EN-R20-KS21H-V3 VERDICT: fidelity + KS 2.1 identity + degree 1 at the generic point of both H2 orbit representatives:  true  ( 2  of 2)
+R23 KS21H V3 DONE
+
+Total time: 0.680 seconds, Total memory usage: 32.09MB

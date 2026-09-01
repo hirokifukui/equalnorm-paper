@@ -1,0 +1,79 @@
+note: 'CERTIFICATE_NAMES -- r25 (GPT R24 P1 items 21-22). Short mathematical names used in the manuscript text (\cert{...}) -> certificate directory under certificates/. Internal ids stay in the theorem map and the claim files; the manuscript carries only the short names. r27 (GPT R26 Q97, item 15): every certificate cited in submission-visible text has a short name; raw en_r* names appear only inside \devtag{} (hidden in the submission build), the theorem map, the dossier and the artifact README.'
+round: r28
+names:
+- name: A-1
+  directory: certificates/en_r2_coreC_premises
+- name: A-2
+  directory: certificates/en_r2_coreC_charts
+- name: A-3
+  directory: certificates/en_r2_sage_leg2
+- name: CS-1
+  directory: certificates/en_r3_contact_identity
+- name: C-1
+  directory: certificates/en_r7_nonc
+- name: D1-1
+  directory: certificates/en_r2_symbolic_kodaira
+- name: D1-2
+  directory: certificates/en_r2_pair_Z4
+- name: D1-3
+  directory: certificates/en_r3_pair_torsion
+- name: D1-4
+  directory: certificates/en_r28_pair_torsion_labeled
+- name: H-1
+  directory: certificates/en_r4_shioda_exact
+- name: GR-1
+  directory: certificates/en_r4_p13_good_reduction
+- name: GR-2
+  directory: certificates/en_r5_gr_resolution
+- name: GR-3
+  directory: certificates/en_r6_gr_transition
+- name: GR-4
+  directory: certificates/en_r6_gr_excdiv
+- name: GR-5
+  directory: certificates/en_r8_crep_inf
+- name: GR-6
+  directory: certificates/en_r9_crep_zero
+- name: WS-1
+  directory: certificates/en_r5_ws_specialisation
+- name: WS-2
+  directory: certificates/en_r5_ws_specialisation
+  files: en_r5_ws_curve_v3.* (Magma) + Sage checker log
+- name: WS-3
+  directory: certificates/en_r5_ws_specialisation
+  files: en_r5_ws_weight2_v5.* (Magma) + Sage checker log
+- name: WS-4
+  directory: certificates/en_r6_ws_transition
+- name: SAT-1
+  directory: certificates/en_r11_sat_quartic
+- name: L-1
+  directory: certificates/en_r10_torsion_glue
+- name: L-2
+  directory: certificates/en_r14_lattice_forms
+- name: K-1
+  directory: certificates/en_r17_p5_stage2_v2
+- name: K-2
+  directory: certificates/en_r17_f2511_isog
+- name: K-3
+  directory: certificates/en_r17_p6_jsym
+- name: P13-1
+  directory: certificates/en_r2_picard_pilot3
+  note: r26b (self-adversarial re-read (3)) -- point counts N_13, N_169, N_2197 (Magma), cited in Table tab:vL for Theorem D2rho(ii)
+- name: P13-2
+  directory: certificates/en_r5_f13_second_leg
+  note: r26b -- from-scratch Sage counts and heights over F_13 (second leg of P13-1)
+- name: P13-3
+  directory: certificates/en_r4_p13_upper_cert
+  note: r26b -- Frobenius quartic at p = 13, all predicates exact (Sage)
+- name: P13-4
+  directory: certificates/en_r14_p13_checker
+  note: r26b -- independent exact stdlib checker, second leg of P13-3
+- name: L-3
+  directory: certificates/en_r14_embedding_surj
+- name: K-4
+  directory: certificates/en_r18_k4_hom
+- name: M-1
+  directory: certificates/en_r18_ks21_divisors
+- name: M4-1
+  directory: certificates/en_r20_ks21_hecke
+- name: M4-2
+  directory: certificates/en_r20_phi2_prov

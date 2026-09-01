@@ -1,0 +1,45 @@
+Magma V2.29-7     Thu Aug 27 2026 23:26:42 on A9Mega   [Seed = 3025055038]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r18_moduli_v2.m"
+EN-R18-M START
+EN-R18-M M1 coefficient map: [w1 : w0-w1-w2 : w2] = [1 : -(al+be) : al be]:  true
+EN-R18-M M1 inverse: [A+B+C : A : C] = [w0 : w1 : w2]:  true
+EN-R18-M M1 q(z) = w1 z^2 + (w0-w1-w2) z + w2 has roots al, be:  true
+EN-R18-M M1 discriminant (w0-w1-w2)^2 - 4 w1 w2 = w1^2 (al-be)^2:  true
+EN-R18-M M1 (w0-w1-w2)^2 - 4 w1 w2 = D_lambda under w_i = l_i^2:  true
+EN-R18-M M1 open set: w0 = 0 <=> 1 in {al,be}; w2 = 0 <=> 0 in {al,be}; w1 = 0 <=> inf in {al,be} (A = 0):  true
+EN-R18-M M2 (w0 w2) <-> t -> 1-t:  true
+EN-R18-M M2 (w1 w2) <-> t -> 1/t:  true
+EN-R18-M M2 (w0 w1) <-> t -> t/(t-1):  true
+EN-R18-M M2 3-cycle [w0:w1:w2] -> [w1:w2:w0] <-> (t -> 1/(1-t), t -> (t-1)/t):  [ false, true ]  ; [w0:w1:w2] -> [w2:w0:w1] <-> (t -> 1/(1-t), t -> (t-1)/t):  [ true, false ]  ; each cyclic permutation matches exactly one order-3 map:  true
+EN-R18-M M2 the map S3(w) -> S3(anharmonic) is a group isomorphism (transpositions bijective, 3-cycles determined):  true
+EN-R18-M M3 graph be =  id  lies on  [ disc ]  (expected  disc ) ; exactly the expected divisor:  true
+EN-R18-M M3 graph be =  1-t  lies on  [ w0=w2 ]  (expected  w0=w2 ) ; exactly the expected divisor:  true
+EN-R18-M M3 graph be =  1/t  lies on  [ w1=w2 ]  (expected  w1=w2 ) ; exactly the expected divisor:  true
+EN-R18-M M3 graph be =  t/(t-1)  lies on  [ w0=w1 ]  (expected  w0=w1 ) ; exactly the expected divisor:  true
+EN-R18-M M3 graph be =  1/(1-t)  lies on  [ conic ]  (expected  conic ) ; exactly the expected divisor:  true
+EN-R18-M M3 graph be =  (t-1)/t  lies on  [ conic ]  (expected  conic ) ; exactly the expected divisor:  true
+EN-R18-M M3 (j(al)-j(be))^2 = 2^16 disc prod(w_i-w_j)^2 (w0w1+w0w2+w1w2)^2/(w0w1w2)^4 under (M):  true
+EN-R18-M M3 j(al) j(be) = 2^16 (w0^2+w1^2+w2^2-w0w1-w0w2-w1w2)^3/(w0w1w2)^2 under (M):  true
+EN-R18-M M3 degrees: disc 2 + lines 3x2 + conic 2x2 = 12 = 4 x 3:  true
+EN-R18-M M3 j1+j2 and j1 j2 are rational functions of w (no r-component):  true
+EN-R18-M M3 j1 j2 in w agrees with Prop. K3(b):  true
+EN-R18-M M3 j on the line w1=w2 (param (s,1,1)) is non-constant:  true  ; j(3,1,1)=2^17/9:  true  ; j(1,1,1)=0:  true
+EN-R18-M M3 j on the line w0=w2 (param (s,1,s)) is non-constant:  true
+EN-R18-M M3 j on the line w0=w1 (param (1,1,s)) is non-constant:  true
+EN-R18-M M3 conic point (1, i, -(1+i)/2):  true
+EN-R18-M M3 conic parametrisation: residual factor linear in u:  true  ; cq = u * cq1:  true
+EN-R18-M M3 conic parametrisation lies on the conic:  true
+EN-R18-M M3 j on the conic w0w1+w0w2+w1w2=0 is non-constant:  true  ; degree of j|conic as a function of the parameter:  6
+EN-R18-M M3 on the discriminant conic (al = be = t) j = j(t):  true  ; j(1,2,3)=21952/9 (t = 3/2):  true
+EN-R18-M K4 identity holds symbolically (a = m^2 A, b = m^4 B):  true
+EN-R18-M K4 identity: irreducible factors of all denominators of xi, a, b, al, u, A, B, m over Q(i)[l0,l1,l2,x]:  [ m1, xx + i, m0 ]
+EN-R18-M K4 identity specialises to the divisor  w0=w1  (no denominator factor divides or is divisible by its equation):  true
+EN-R18-M K4 identity specialises to the divisor  w0=w2  (no denominator factor divides or is divisible by its equation):  true
+EN-R18-M K4 identity specialises to the divisor  w1=w2  (no denominator factor divides or is divisible by its equation):  true
+EN-R18-M K4 identity specialises to the divisor  conic  (no denominator factor divides or is divisible by its equation):  true
+EN-R18-M K4 identity: denominator factors dividing the wall product D (specialisation to the walls NOT automatic if nonempty):  []
+EN-R18-M DONE
+
+Total time: 0.040 seconds, Total memory usage: 32.09MB

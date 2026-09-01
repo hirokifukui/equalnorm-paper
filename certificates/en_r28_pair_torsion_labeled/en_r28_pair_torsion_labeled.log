@@ -1,0 +1,18 @@
+Magma V2.29-7     Mon Aug 31 2026 12:04:17 on A9Mega   [Seed = 1604445460]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r28_pair_torsion_labeled.m"
+EN-R28-PTL START
+EN-R28-PTL PAIR=(3,1,+1) X0=2 GOOD=true ORDER_T=4 TORSION=[4] SIZE=4
+EN-R28-PTL PAIR=(3,1,+1) X0=3 GOOD=true ORDER_T=4 TORSION=[8] SIZE=8
+EN-R28-PTL PAIR=(3,1,+1) X0=5 GOOD=true ORDER_T=4 TORSION=[4] SIZE=4
+EN-R28-PTL PAIR=(3,1,-1) X0=2 GOOD=true ORDER_T=4 TORSION=[4] SIZE=4
+EN-R28-PTL PAIR=(3,1,-1) X0=3 GOOD=true ORDER_T=4 TORSION=[8] SIZE=8
+EN-R28-PTL PAIR=(3,1,-1) X0=5 GOOD=true ORDER_T=4 TORSION=[4] SIZE=4
+EN-R28-PTL WALL=(1,2,3) S_ON_CURVE=true K_S_MINUS_T_ZERO=[false,false,false,true] TWO_T_ZERO=false FOUR_T_ZERO=false
+EN-R28-PTL WALL=(2,1,3) S_ON_CURVE=true K_S_MINUS_T_ZERO=[false,false,false,true] TWO_T_ZERO=false FOUR_T_ZERO=false
+EN-R28-PTL WALL=(1,2,-3) S_ON_CURVE=true K_S_MINUS_T_ZERO=[false,false,false,true] TWO_T_ZERO=false FOUR_T_ZERO=false
+EN-R28-PTL NEGCTRL WEIGHT=(1,3,7) S_ON_CURVE=false
+EN-R28-PTL DONE
+
+Total time: 0.340 seconds, Total memory usage: 32.09MB

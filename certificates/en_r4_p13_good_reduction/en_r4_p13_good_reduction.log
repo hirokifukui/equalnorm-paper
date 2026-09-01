@@ -1,0 +1,56 @@
+Magma V2.29-7     Tue Aug 25 2026 20:44:21 on A9Mega   [Seed = 452839534]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r4_p13_good_reduction.m"
+EN-R4-GR START
+EN-R4-GR  char0 D+  affine singular locus dimension: -1  (expect -1 = empty off the walls)
+EN-R4-GR  char0 D-  affine singular locus dimension: -1  (expect -1 = empty off the walls)
+EN-R4-GR  char0 D+  chart (1/u0, x1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char0 D-  chart (1/u0, x1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char0 D+  chart (x0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char0 D-  chart (x0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char0 D+  chart (1/u0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char0 D-  chart (1/u0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char0  D+ meet D- : dimension 0 []
+ quotient dimension 8  (expect 0-dimensional; 8 = 4 tacnodes x 2)
+EN-R4-GR  char0  irreducible D+: true  irreducible D-: true
+EN-R4-GR  char0  i^2 = -1 check: true
+EN-R4-GR  char0  point [ i, i ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char0  point [ i, -i ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char0  point [ -i, i ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char0  point [ -i, -i ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char13 D+  affine singular locus dimension: -1  (expect -1 = empty off the walls)
+EN-R4-GR  char13 D-  affine singular locus dimension: -1  (expect -1 = empty off the walls)
+EN-R4-GR  char13 D+  chart (1/u0, x1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char13 D-  chart (1/u0, x1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char13 D+  chart (x0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char13 D-  chart (x0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char13 D+  chart (1/u0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char13 D-  chart (1/u0, 1/u1)  singular points on the boundary: dimension -1  (expect -1)
+EN-R4-GR  char13  D+ meet D- : dimension 0 []
+ quotient dimension 8  (expect 0-dimensional; 8 = 4 tacnodes x 2)
+EN-R4-GR  char13  irreducible D+: true  irreducible D-: true
+EN-R4-GR  char13  i^2 = -1 check: true
+EN-R4-GR  char13  point [ 5, 5 ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char13  point [ 5, 8 ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char13  point [ 8, 5 ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char13  point [ 8, 8 ]
+ on both: true  D+ smooth: true  D- smooth: true  parallel tangents: true  intersection multiplicity: 2  (tacnode of the pair <=> smooth, tangent, mult 2)
+EN-R4-GR  char0  KodairaSymbols= [ <I1, 2>, <I1, 2>, <I8, 1>, <I8, 1>, <I1, 2>, <I1, 2> ]
+EN-R4-GR  char0  LocalInformation= [ <(x^2 - 1/5*x + 1), 1, 1, 1, I1, false>, <(x^2 + 1/2*x + 1), 1, 1, 1, I1, false>, <(x - i), 8, 1, 8, I8, true>, <(x + i), 8, 1, 8, I8, true>, <(x^2 - 1/2*x + 1), 1, 1, 1, I1, false>, <(x^2 + 1/5*x + 1), 1, 1, 1, I1, false> ]
+EN-R4-GR  char0  number of bad places: 6  sum of v(Delta): 20  split flags: [ false, false, true, true, false, false ]
+EN-R4-GR  char0  j-invariant: (34008619684/4862025*x^24 + 733159856/9261*x^22 + 672898873816/1620675*x^20 + 37062644432/27783*x^18 + 1579603664956/540225*x^16 + 14217649952/3087*x^14 + 8663021437904/1620675*x^12 + 14217649952/3087*x^10 + 1579603664956/540225*x^8 + 37062644432/27783*x^6 + 672898873816/1620675*x^4 + 733159856/9261*x^2 + 34008619684/4862025)/(x^24 + 1171/100*x^22 + 6311/100*x^20 + 20703/100*x^18 + 11512/25*x^16 + 36583/50*x^14 + 42581/50*x^12 + 36583/50*x^10 + 11512/25*x^8 + 20703/100*x^6 + 6311/100*x^4 + 1171/100*x^2 + 1)
+EN-R4-GR  char13  KodairaSymbols= [ <I1, 2>, <I1, 2>, <I8, 1>, <I1, 2>, <I8, 1>, <I1, 2> ]
+EN-R4-GR  char13  LocalInformation= [ <(x^2 + 6*x + 1), 1, 1, 1, I1, true>, <(x^2 + 7*x + 1), 1, 1, 1, I1, true>, <(x + 8), 8, 1, 8, I8, true>, <(x^2 + 8*x + 1), 1, 1, 1, I1, true>, <(x + 5), 8, 1, 8, I8, true>, <(x^2 + 5*x + 1), 1, 1, 1, I1, true> ]
+EN-R4-GR  char13  number of bad places: 6  sum of v(Delta): 20  split flags: [ true, true, true, true, true, true ]
+EN-R4-GR  char13  j-invariant: (4*x^18 + 7*x^16 + 2*x^14 + 7*x^12 + 2*x^10 + 7*x^8 + 4*x^6)/(x^24 + 3*x^22 + 5*x^20 + 8*x^18 + 6*x^16 + 6*x^14 + 10*x^12 + 6*x^10 + 6*x^8 + 8*x^6 + 5*x^4 + 3*x^2 + 1)
+EN-R4 P13 GOOD REDUCTION DONE
+
+Total time: 0.130 seconds, Total memory usage: 32.09MB

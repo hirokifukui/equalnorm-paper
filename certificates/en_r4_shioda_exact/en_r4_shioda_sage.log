@@ -1,0 +1,45 @@
+EN-R4-SHSG generic137 lam= (1, 3, 7)  a^2= -11/15  S on curve: True  O,T on curve: True
+EN-R4-SHSG generic137  involution test iota(S) == T - S: True
+EN-R4-SHSG generic137  I8 places are exactly {x - i, x + i}: True
+EN-R4-SHSG generic137  deg(Delta_min)= 24  chi= 2  I_n list= [8, 8, 1, 1, 1, 1, 1, 1, 1, 1]  I8 places: ['x - 1/328*w^3 - 21/41*w', 'x + 1/328*w^3 + 21/41*w']  v_inf(Delta)= 0
+EN-R4-SHSG generic137   T : P.O= 0  sum contr= 3  contributions= [('x - 1/328*w^3 - 21/41*w', 8, 'm=2', 3/2), ('x + 1/328*w^3 + 21/41*w', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG generic137   S : P.O= 0  sum contr= 2  contributions= [('x + 1/328*w^3 + 21/41*w', 8, 'm=4', 2)]  hat-h= 2
+EN-R4-SHSG generic137   S+T : P.O= 2  sum contr= 3  contributions= [('x - 1/328*w^3 - 21/41*w', 8, 'm=2', 3/2), ('x + 1/328*w^3 + 21/41*w', 8, 'm=2', 3/2)]  hat-h= 5
+EN-R4-SHSG generic137   S-T : P.O= 0  sum contr= 3  contributions= [('x - 1/328*w^3 - 21/41*w', 8, 'm=2', 3/2), ('x + 1/328*w^3 + 21/41*w', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG generic137  parallelogram h(S+T)+h(S-T) == 2h(S)+2h(T): True
+EN-R4-SHSG generic137  hat-h(T)= 1  hat-h(S)= 2  <T,S>= 1  det Gram(T,S)= 1  <T,S-T>= 0  hat-h(S-T)= 1
+EN-R4-SHSG generic137  independent (det != 0): True
+EN-R4-SHSG generic2511 lam= (2, 5, 11)  a^2= -9/14  S on curve: True  O,T on curve: True
+EN-R4-SHSG generic2511  involution test iota(S) == T - S: True
+EN-R4-SHSG generic2511  I8 places are exactly {x - i, x + i}: True
+EN-R4-SHSG generic2511  deg(Delta_min)= 24  chi= 2  I_n list= [8, 8, 1, 1, 1, 1, 1, 1, 1, 1]  I8 places: ['x - 1/250*w^3 - 129/250*w', 'x + 1/250*w^3 + 129/250*w']  v_inf(Delta)= 0
+EN-R4-SHSG generic2511   T : P.O= 0  sum contr= 3  contributions= [('x - 1/250*w^3 - 129/250*w', 8, 'm=2', 3/2), ('x + 1/250*w^3 + 129/250*w', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG generic2511   S : P.O= 0  sum contr= 2  contributions= [('x + 1/250*w^3 + 129/250*w', 8, 'm=4', 2)]  hat-h= 2
+EN-R4-SHSG generic2511   S+T : P.O= 2  sum contr= 3  contributions= [('x - 1/250*w^3 - 129/250*w', 8, 'm=2', 3/2), ('x + 1/250*w^3 + 129/250*w', 8, 'm=2', 3/2)]  hat-h= 5
+EN-R4-SHSG generic2511   S-T : P.O= 0  sum contr= 3  contributions= [('x - 1/250*w^3 - 129/250*w', 8, 'm=2', 3/2), ('x + 1/250*w^3 + 129/250*w', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG generic2511  parallelogram h(S+T)+h(S-T) == 2h(S)+2h(T): True
+EN-R4-SHSG generic2511  hat-h(T)= 1  hat-h(S)= 2  <T,S>= 1  det Gram(T,S)= 1  <T,S-T>= 0  hat-h(S-T)= 1
+EN-R4-SHSG generic2511  independent (det != 0): True
+EN-R4-SHSG pair311 lam= (3, 1, 1)  a^2= -5  S on curve: True  O,T on curve: True
+EN-R4-SHSG pair311  involution test iota(S) == T - S: True
+EN-R4-SHSG pair311  I8 places are exactly {x - i, x + i}: True
+EN-R4-SHSG pair311  deg(Delta_min)= 24  chi= 2  I_n list= [8, 8, 2, 2, 1, 1, 1, 1]  I8 places: ['x - 1/8*w^3 - w', 'x + 1/8*w^3 + w']  v_inf(Delta)= 2
+EN-R4-SHSG pair311   T : P.O= 0  sum contr= 4  contributions= [('x', 2, 'm=1', 1/2), ('x - 1/8*w^3 - w', 8, 'm=2', 3/2), ('x + 1/8*w^3 + w', 8, 'm=2', 3/2), ('u=0', 2, 'm=1', 1/2)]  hat-h= 0
+EN-R4-SHSG pair311   S : P.O= 0  sum contr= 3  contributions= [('x', 2, 'm=1', 1/2), ('x + 1/8*w^3 + w', 8, 'm=4', 2), ('u=0', 2, 'm=1', 1/2)]  hat-h= 1
+EN-R4-SHSG pair311   S+T : P.O= 0  sum contr= 3  contributions= [('x - 1/8*w^3 - w', 8, 'm=2', 3/2), ('x + 1/8*w^3 + w', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG pair311   S-T : P.O= 0  sum contr= 3  contributions= [('x - 1/8*w^3 - w', 8, 'm=2', 3/2), ('x + 1/8*w^3 + w', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG pair311  parallelogram h(S+T)+h(S-T) == 2h(S)+2h(T): True
+EN-R4-SHSG pair311  hat-h(T)= 0  hat-h(S)= 1  <T,S>= 0  det Gram(T,S)= 0  <T,S-T>= 0  hat-h(S-T)= 1
+EN-R4-SHSG pair311  independent (det != 0): False
+EN-R4-SHSG wall123 lam= (1, 2, 3)  a^2= 0  S on curve: True  O,T on curve: True
+EN-R4-SHSG wall123  involution test iota(S) == T - S: True
+EN-R4-SHSG wall123  I8 places are exactly {x - i, x + i}: True
+EN-R4-SHSG wall123  deg(Delta_min)= 24  chi= 2  I_n list= [8, 8, 2, 2, 1, 1, 1, 1]  I8 places: ['x - i', 'x + i']  v_inf(Delta)= 0
+EN-R4-SHSG wall123   T : P.O= 0  sum contr= 3  contributions= [('x - i', 8, 'm=2', 3/2), ('x + i', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R4-SHSG wall123   S : P.O= 0  sum contr= 3  contributions= [('x - 1', 2, 'm=1', 1/2), ('x + 1', 2, 'm=1', 1/2), ('x - i', 8, 'm=4', 2)]  hat-h= 1
+EN-R4-SHSG wall123   S+T : P.O= 2  sum contr= 4  contributions= [('x - 1', 2, 'm=1', 1/2), ('x + 1', 2, 'm=1', 1/2), ('x - i', 8, 'm=2', 3/2), ('x + i', 8, 'm=2', 3/2)]  hat-h= 4
+EN-R4-SHSG wall123   S-T : P.O= 0  sum contr= 4  contributions= [('x - 1', 2, 'm=1', 1/2), ('x + 1', 2, 'm=1', 1/2), ('x - i', 8, 'm=2', 3/2), ('x + i', 8, 'm=2', 3/2)]  hat-h= 0
+EN-R4-SHSG wall123  parallelogram h(S+T)+h(S-T) == 2h(S)+2h(T): True
+EN-R4-SHSG wall123  hat-h(T)= 1  hat-h(S)= 1  <T,S>= 1  det Gram(T,S)= 0  <T,S-T>= 0  hat-h(S-T)= 0
+EN-R4-SHSG wall123  independent (det != 0): False
+EN-R4 SHIODA SAGE DONE

@@ -1,0 +1,5 @@
+9485779cfb70cddd328777ce15d9c418 README.md
+653aded1910f3fbf27f0904056fbd048 en_r18_m2_degree_sage_pts.log
+f5c8c4119b6b1e2463ecb53554a236f9 en_r18_m2_degree_sage_pts.sage
+dd955a69f0b131ab377521cd1837cf26 en_r18_m2_degree_v2.log
+2327d2838d4cac63f485c3410721dfb8 en_r18_m2_degree_v2.m

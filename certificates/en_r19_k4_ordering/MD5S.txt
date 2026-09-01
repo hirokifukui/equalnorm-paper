@@ -1,0 +1,5 @@
+d3d0e45c7dbfea5c743ef8abf99ee6c5  README.md
+af271ff364e647634e1ef75677d0970b  en_r19_k4_ordering.m
+6d8af7d839f9538abf4da586efa68901  en_r19_k4_ordering.sage
+87d72d3e0f9f730430570155b3071191  en_r19_k4_ordering_magma.log
+afe1be072ad87ebaece5875b75292119  en_r19_k4_ordering_sage.log

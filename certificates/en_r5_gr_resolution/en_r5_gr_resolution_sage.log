@@ -1,0 +1,167 @@
+EN-R5-GR-SAGE START
+EN-R5-GR-SAGE deg I, J = 8 12
+EN-R5-GR-SAGE stage0 sing char0: 0 ['(-48, 0, -i)', '(-48, 0, i)'] all rational: True
+EN-R5-GR-SAGE stage0 sing char13: 0 ['(4, 0, 5)', '(4, 0, 8)']
+EN-R5-GR-SAGE stage0 reductions match: True
+EN-R5-GR-SAGE section 1 stage0 points in U: ['(-48, 0, i)'] ['(4, 0, 5)']
+EN-R5-GR-SAGE section 1 stage 1 chart C blowing up (-48, 0, i) mod P (4, 0, 5)
+EN-R5-GR-SAGE section 1 stage 1 chart C1 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 1 chart C1 sing pts [(0, 0, -1/96*i)] [(0, 0, 12)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 1 chart C2 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 1 chart C3 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 1 chart C3 sing pts [(96*i, 0, 0)] [(12, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 1 done; still singular: ['C1', 'C3'] leaves so far 1
+EN-R5-GR-SAGE section 1 stage 2 chart C1 blowing up (0, 0, -1/96*i) mod P (0, 0, 12)
+EN-R5-GR-SAGE section 1 stage 2 chart C11 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 2 chart C11 sing pts [(0, 0, -59/18432*i)] [(0, 0, 11)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 2 chart C12 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 2 chart C13 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 2 chart C13 sing pts [(18432/59*i, 0, 0)] [(6, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 2 chart C3 blowing up (96*i, 0, 0) mod P (12, 0, 0)
+EN-R5-GR-SAGE section 1 stage 2 chart C31 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 2 chart C31 sing pts [(0, 0, 1/2832)] [(0, 0, 6)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 2 chart C32 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 2 chart C33 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 2 chart C33 sing pts [(2832, 0, 0)] [(11, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 2 done; still singular: ['C11', 'C13', 'C31', 'C33'] leaves so far 3
+EN-R5-GR-SAGE section 1 stage 3 chart C11 blowing up (0, 0, -59/18432*i) mod P (0, 0, 11)
+EN-R5-GR-SAGE section 1 stage 3 chart C111 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C111 sing pts [(0, 0, -1141/589824*i)] [(0, 0, 2)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C112 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C113 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C113 sing pts [(589824/1141*i, 0, 0)] [(7, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C13 blowing up (18432/59*i, 0, 0) mod P (6, 0, 0)
+EN-R5-GR-SAGE section 1 stage 3 chart C131 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C131 sing pts [(0, 0, 205379/12113805312)] [(0, 0, 4)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C132 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C133 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C133 sing pts [(12113805312/205379, 0, 0)] [(10, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C31 blowing up (0, 0, 1/2832) mod P (0, 0, 6)
+EN-R5-GR-SAGE section 1 stage 3 chart C311 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C311 sing pts [(0, 0, 29/236596608*i)] [(0, 0, 2)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C312 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C313 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C313 sing pts [(-236596608/29*i, 0, 0)] [(7, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C33 blowing up (2832, 0, 0) mod P (11, 0, 0)
+EN-R5-GR-SAGE section 1 stage 3 chart C331 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C331 sing pts [(0, 0, 1/2784*i)] [(0, 0, 9)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 chart C332 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C333 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section 1 stage 3 chart C333 sing pts [(-2784*i, 0, 0)] [(3, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section 1 stage 3 done; still singular: ['C111', 'C113', 'C131', 'C133', 'C311', 'C313', 'C331', 'C333'] leaves so far 7
+EN-R5-GR-SAGE section 1 stage 4 chart C111 blowing up (0, 0, -1141/589824*i) mod P (0, 0, 2)
+EN-R5-GR-SAGE section 1 stage 4 chart C1111 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1112 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1113 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C113 blowing up (589824/1141*i, 0, 0) mod P (7, 0, 0)
+EN-R5-GR-SAGE section 1 stage 4 chart C1131 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1132 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1133 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C131 blowing up (0, 0, 205379/12113805312) mod P (0, 0, 4)
+EN-R5-GR-SAGE section 1 stage 4 chart C1311 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1312 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1313 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C133 blowing up (12113805312/205379, 0, 0) mod P (10, 0, 0)
+EN-R5-GR-SAGE section 1 stage 4 chart C1331 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1332 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C1333 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C311 blowing up (0, 0, 29/236596608*i) mod P (0, 0, 2)
+EN-R5-GR-SAGE section 1 stage 4 chart C3111 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3112 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3113 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C313 blowing up (-236596608/29*i, 0, 0) mod P (7, 0, 0)
+EN-R5-GR-SAGE section 1 stage 4 chart C3131 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3132 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3133 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C331 blowing up (0, 0, 1/2784*i) mod P (0, 0, 9)
+EN-R5-GR-SAGE section 1 stage 4 chart C3311 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3312 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3313 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C333 blowing up (-2784*i, 0, 0) mod P (3, 0, 0)
+EN-R5-GR-SAGE section 1 stage 4 chart C3331 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3332 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 chart C3333 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section 1 stage 4 done; still singular: [] leaves so far 31
+EN-R5-GR-SAGE section 1 final: blow-ups 15 still singular 0 leaf charts 31
+EN-R5-GR-SAGE section -1 stage0 points in U: ['(-48, 0, -i)'] ['(4, 0, 8)']
+EN-R5-GR-SAGE section -1 stage 1 chart C blowing up (-48, 0, -i) mod P (4, 0, 8)
+EN-R5-GR-SAGE section -1 stage 1 chart C1 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 1 chart C1 sing pts [(0, 0, 1/96*i)] [(0, 0, 1)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 1 chart C2 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 1 chart C3 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 1 chart C3 sing pts [(-96*i, 0, 0)] [(1, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 1 done; still singular: ['C1', 'C3'] leaves so far 1
+EN-R5-GR-SAGE section -1 stage 2 chart C1 blowing up (0, 0, 1/96*i) mod P (0, 0, 1)
+EN-R5-GR-SAGE section -1 stage 2 chart C11 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 2 chart C11 sing pts [(0, 0, 59/18432*i)] [(0, 0, 2)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 2 chart C12 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 2 chart C13 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 2 chart C13 sing pts [(-18432/59*i, 0, 0)] [(7, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 2 chart C3 blowing up (-96*i, 0, 0) mod P (1, 0, 0)
+EN-R5-GR-SAGE section -1 stage 2 chart C31 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 2 chart C31 sing pts [(0, 0, 1/2832)] [(0, 0, 6)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 2 chart C32 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 2 chart C33 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 2 chart C33 sing pts [(2832, 0, 0)] [(11, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 2 done; still singular: ['C11', 'C13', 'C31', 'C33'] leaves so far 3
+EN-R5-GR-SAGE section -1 stage 3 chart C11 blowing up (0, 0, 59/18432*i) mod P (0, 0, 2)
+EN-R5-GR-SAGE section -1 stage 3 chart C111 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C111 sing pts [(0, 0, 1141/589824*i)] [(0, 0, 11)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C112 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C113 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C113 sing pts [(-589824/1141*i, 0, 0)] [(6, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C13 blowing up (-18432/59*i, 0, 0) mod P (7, 0, 0)
+EN-R5-GR-SAGE section -1 stage 3 chart C131 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C131 sing pts [(0, 0, 205379/12113805312)] [(0, 0, 4)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C132 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C133 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C133 sing pts [(12113805312/205379, 0, 0)] [(10, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C31 blowing up (0, 0, 1/2832) mod P (0, 0, 6)
+EN-R5-GR-SAGE section -1 stage 3 chart C311 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C311 sing pts [(0, 0, -29/236596608*i)] [(0, 0, 11)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C312 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C313 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C313 sing pts [(236596608/29*i, 0, 0)] [(6, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C33 blowing up (2832, 0, 0) mod P (11, 0, 0)
+EN-R5-GR-SAGE section -1 stage 3 chart C331 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C331 sing pts [(0, 0, -1/2784*i)] [(0, 0, 4)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 chart C332 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C333 m 2 2 commutation: True sing on E dims 0 0 #pts in U 1 1 all rational: True True
+EN-R5-GR-SAGE section -1 stage 3 chart C333 sing pts [(2784*i, 0, 0)] [(10, 0, 0)] reductions match: True
+EN-R5-GR-SAGE section -1 stage 3 done; still singular: ['C111', 'C113', 'C131', 'C133', 'C311', 'C313', 'C331', 'C333'] leaves so far 7
+EN-R5-GR-SAGE section -1 stage 4 chart C111 blowing up (0, 0, 1141/589824*i) mod P (0, 0, 11)
+EN-R5-GR-SAGE section -1 stage 4 chart C1111 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1112 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1113 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C113 blowing up (-589824/1141*i, 0, 0) mod P (6, 0, 0)
+EN-R5-GR-SAGE section -1 stage 4 chart C1131 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1132 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1133 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C131 blowing up (0, 0, 205379/12113805312) mod P (0, 0, 4)
+EN-R5-GR-SAGE section -1 stage 4 chart C1311 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1312 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1313 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C133 blowing up (12113805312/205379, 0, 0) mod P (10, 0, 0)
+EN-R5-GR-SAGE section -1 stage 4 chart C1331 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1332 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C1333 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C311 blowing up (0, 0, -29/236596608*i) mod P (0, 0, 11)
+EN-R5-GR-SAGE section -1 stage 4 chart C3111 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3112 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3113 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C313 blowing up (236596608/29*i, 0, 0) mod P (6, 0, 0)
+EN-R5-GR-SAGE section -1 stage 4 chart C3131 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3132 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3133 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C331 blowing up (0, 0, -1/2784*i) mod P (0, 0, 4)
+EN-R5-GR-SAGE section -1 stage 4 chart C3311 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3312 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3313 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C333 blowing up (2784*i, 0, 0) mod P (10, 0, 0)
+EN-R5-GR-SAGE section -1 stage 4 chart C3331 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3332 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 chart C3333 m 2 2 commutation: True sing on E dims -1 -1 #pts in U 0 0 all rational: True True
+EN-R5-GR-SAGE section -1 stage 4 done; still singular: [] leaves so far 31
+EN-R5-GR-SAGE section -1 final: blow-ups 15 still singular 0 leaf charts 31
+EN-R5-GR-SAGE ALL SMOOTH (both opens, both fibres, all commutation predicates): True total blow-ups 30 leaf charts 62
+EN-R5-GR-SAGE DONE

@@ -1,0 +1,23 @@
+EN-R5-F13-SG F13a1 lam= (1, 3, 7)  a^2= 1  S on curve: True  O,T on curve: True
+EN-R5-F13-SG F13a1  involution test iota(S) == T - S: True
+EN-R5-F13-SG F13a1  I8 places are exactly {x - i, x + i}: True
+EN-R5-F13-SG F13a1  deg(Delta_min)= 24  chi= 2  I_n list= [8, 8, 1, 1, 1, 1, 1, 1, 1, 1]  I8 places: ['x + 5', 'x + 8']  v_inf(Delta)= 0
+EN-R5-F13-SG F13a1   T : P.O= 0  sum contr= 3  contributions= [('x + 5', 8, 'm=2', 3/2), ('x + 8', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R5-F13-SG F13a1   S : P.O= 0  sum contr= 2  contributions= [('x + 8', 8, 'm=4', 2)]  hat-h= 2
+EN-R5-F13-SG F13a1   S+T : P.O= 2  sum contr= 3  contributions= [('x + 5', 8, 'm=2', 3/2), ('x + 8', 8, 'm=2', 3/2)]  hat-h= 5
+EN-R5-F13-SG F13a1   S-T : P.O= 0  sum contr= 3  contributions= [('x + 5', 8, 'm=2', 3/2), ('x + 8', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R5-F13-SG F13a1  parallelogram h(S+T)+h(S-T) == 2h(S)+2h(T): True
+EN-R5-F13-SG F13a1  hat-h(T)= 1  hat-h(S)= 2  <T,S>= 1  det Gram(T,S)= 1  <T,S-T>= 0  hat-h(S-T)= 1
+EN-R5-F13-SG F13a1  independent (det != 0): True
+EN-R5-F13-SG F13a12 lam= (1, 3, 7)  a^2= 1  S on curve: True  O,T on curve: True
+EN-R5-F13-SG F13a12  involution test iota(S) == T - S: True
+EN-R5-F13-SG F13a12  I8 places are exactly {x - i, x + i}: True
+EN-R5-F13-SG F13a12  deg(Delta_min)= 24  chi= 2  I_n list= [8, 8, 1, 1, 1, 1, 1, 1, 1, 1]  I8 places: ['x + 5', 'x + 8']  v_inf(Delta)= 0
+EN-R5-F13-SG F13a12   T : P.O= 0  sum contr= 3  contributions= [('x + 5', 8, 'm=2', 3/2), ('x + 8', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R5-F13-SG F13a12   S : P.O= 0  sum contr= 2  contributions= [('x + 8', 8, 'm=4', 2)]  hat-h= 2
+EN-R5-F13-SG F13a12   S+T : P.O= 2  sum contr= 3  contributions= [('x + 5', 8, 'm=2', 3/2), ('x + 8', 8, 'm=2', 3/2)]  hat-h= 5
+EN-R5-F13-SG F13a12   S-T : P.O= 0  sum contr= 3  contributions= [('x + 5', 8, 'm=2', 3/2), ('x + 8', 8, 'm=2', 3/2)]  hat-h= 1
+EN-R5-F13-SG F13a12  parallelogram h(S+T)+h(S-T) == 2h(S)+2h(T): True
+EN-R5-F13-SG F13a12  hat-h(T)= 1  hat-h(S)= 2  <T,S>= 1  det Gram(T,S)= 1  <T,S-T>= 0  hat-h(S-T)= 1
+EN-R5-F13-SG F13a12  independent (det != 0): True
+EN-R5-F13-SG DONE

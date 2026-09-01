@@ -1,0 +1,60 @@
+# .github/workflows/verify.yml -- clean-checkout replay of reproduce/fast_verify.sh with the Lean kernel step executed.
+# This file is the only non-artifact file in the repository: the tracked tree otherwise equals the clean artifact zip
+# (release/equalnorm_clean_artifact_<tag>.zip, sha256 in STATUS.yaml / ZENODO_MANIFEST.md); MANIFEST.sha256 lists the
+# artifact files only. Modelled on weber_general_n/.github/workflows/verify.yml (lean job), reduced to the one job this
+# artifact needs: anchor check + certificate check + MANIFEST + Lean kernel (10 #print axioms lines, expected [propext, Quot.sound]).
+# Pins: actions/checkout v7.0.1 and actions/upload-artifact v7.0.1 by commit SHA (the pins that ran on weber_general_n);
+#   elan v4.2.4 x86_64-unknown-linux-gnu sha256 42b94d4244e8353142c456ec0e4ca6528fd898a6c604d4059f494e706e431f63;
+#   toolchain lean/lean-toolchain (v4.31.0-rc1), mathlib d568c8c0 via lean/lakefile.lean + lean/lake-manifest.json.
+# Nothing here is claimed green until a run on GitHub says so; the run URL goes into the release notes, not into the tree.
+name: verify
+on: [push, workflow_dispatch]
+jobs:
+  fast_verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: checkout must be clean before anything runs
+        run: test -z "$(git status --porcelain)" || { echo "checkout mutated before setup:"; git status --porcelain; exit 1; }
+      - name: python dependency of the checkers (PyYAML)
+        run: |
+          python3 --version
+          python3 -c "import yaml" 2>/dev/null || python3 -m pip install --user --break-system-packages "pyyaml==6.0.3" || python3 -m pip install --user "pyyaml==6.0.3"
+          python3 -c "import yaml; print('pyyaml', yaml.__version__)"
+      - name: install elan v4.2.4 OUTSIDE the checkout (pinned, sha256-checked)
+        run: |
+          ELAN_INSTALL_DIR="$RUNNER_TEMP/elan-install"; mkdir -p "$ELAN_INSTALL_DIR"; cd "$ELAN_INSTALL_DIR"
+          curl -sSfL -o elan.tar.gz https://github.com/leanprover/elan/releases/download/v4.2.4/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo "42b94d4244e8353142c456ec0e4ca6528fd898a6c604d4059f494e706e431f63  elan.tar.gz" | sha256sum -c -
+          tar xzf elan.tar.gz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: materialise the pinned mathlib (lake exe cache get inside lean/, visible log)
+        run: |
+          cd lean
+          cat lean-toolchain
+          lake exe cache get
+          grep -E '"rev"|"url"' lake-manifest.json | head -4
+      - name: tracked files must be unchanged by the Lean setup (lean/.lake is untracked build state)
+        run: test -z "$(git status --porcelain --untracked-files=no)" || { echo "tracked files mutated by setup:"; git status --porcelain --untracked-files=no; exit 1; }
+      - name: reproduce/fast_verify.sh (anchors, certificates, MANIFEST, Lean kernel)
+        run: |
+          mkdir -p "$RUNNER_TEMP/ci_out"
+          bash reproduce/fast_verify.sh 2>&1 | tee "$RUNNER_TEMP/ci_out/fast_verify.log"
+          test "${PIPESTATUS[0]}" = 0
+          tail -1 "$RUNNER_TEMP/ci_out/fast_verify.log" | grep -qx "FAST_VERIFY PASS"
+      - name: axiom gate (10 lines, each exactly [propext, Quot.sound]; forbidden tokens absent)
+        run: |
+          LOG="$RUNNER_TEMP/ci_out/fast_verify.log"
+          grep -E "depends on axioms" "$LOG" | tee "$RUNNER_TEMP/ci_out/axioms.txt"
+          N=$(grep -cE "depends on axioms" "$LOG"); echo "axiom lines: $N"; test "$N" = 10
+          test "$(grep -E "depends on axioms" "$LOG" | grep -vcE "depends on axioms: \[propext, Quot.sound\]$")" = 0
+          test "$(grep -cE "sorryAx|native_decide|ofReduceBool|trustCompiler" "$LOG")" = 0
+      - name: tracked files must still be unchanged after the run
+        run: test -z "$(git status --porcelain --untracked-files=no)" || { echo "tracked files mutated by the run:"; git status --porcelain --untracked-files=no; exit 1; }
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: always()
+        with:
+          name: fast_verify_out
+          path: ${{ runner.temp }}/ci_out

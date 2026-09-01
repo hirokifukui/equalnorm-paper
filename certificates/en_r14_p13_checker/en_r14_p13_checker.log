@@ -1,0 +1,17 @@
+EN-R14-P13C inputs p=13 N=[392, 31384, 4865096] known=18 ; power sums s=[-12, -220, -1260] ; Newton e1=-12 e2=182 e3=-2028  == (-12, 182, -2028): True
+EN-R14-P13C e1,e2,e3 integral  == True: True
+EN-R14-P13C functional-equation signs consistent with (e1,e3): [1]  == exactly [1]: True
+EN-R14-P13C quartic q(T) coefficients (T^4..T^0) = [1, 12, 182, 2028, 28561]  == [1, 12, 182, 2028, 28561]: True
+EN-R14-P13C reciprocal (T^4 q(p^2/T)/p^4 = q(T))  == True: True
+EN-R14-P13C exact enumeration: divisor pairs (b,d) of 13^4 = [(1, 28561), (13, 2197), (169, 169), (2197, 13), (28561, 1), (-1, -28561), (-13, -2197), (-169, -169), (-2197, -13), (-28561, -1)] (10 pairs); b=d branch needs 12 b = 2028 i.e. b = 169 with a c = 182 - 338 = -156, disc 12^2 + 4*156 = 768 not a square; d!=b branch a = (2028 - 12 b)/(d - b) integral for no pair  == 10 pairs, no factor: True
+EN-R14-P13C rational roots [], integral quadratic factorisations [] ; irreducible over Q  == True: True
+EN-R14-P13C Weil check via P(u) = u^2 + 12 u + -156: disc=768>0, P(26)=832>=0, P(-26)=208>=0, vertex -6 in (-26,26), P(vertex)=-192<0  == True: True
+EN-R14-P13C q(pT)/p^4 = ['1', '12/13', '14/13', '12/13', '1'] ; integral  == False (hence no root p*zeta, given irreducibility): True
+EN-R14-P13C q == p^4 Phi_n(T/p) for n in [] ; none  == True: True
+EN-R14-P13C VERDICT residual quartic has no root of the form 13*zeta; together with the 18 exhibited algebraic classes this gives geometric Picard number 18 at p = 13 by the Frobenius-eigenvalue (cycle-class) bound, no Tate conjecture  (all predicates above true): True
+EN-R14-P13C NEGCTRL planted N_3+1: e3=-6083/3, consistent signs []  == [] (detected): True
+EN-R14-P13C NEGCTRL planted 13^4 Phi_5(T/13): scaled integral True, Phi hits [5]  == (True, [5]) (detected): True
+EN-R14-P13C NEGCTRL planted non-Weil quartic: Weil predicate False  == False (detected): True
+EN-R14-P13C NEGCTRL planted (T^2+5T+169)(T^2+7T+169): factors found [(5, 169, 7, 169)]  == [(5, 169, 7, 169)] (detected): True
+EN-R14-P13C NEGCTRL planted (T^2-T-13)(T^2+13T-2197): factors found [(-1, -13, 13, -2197), (13, -2197, -1, -13)] (the two orderings of one factorisation)  == {(-1,-13,13,-2197), (13,-2197,-1,-13)} (detected): True
+EN-R14-P13C DONE

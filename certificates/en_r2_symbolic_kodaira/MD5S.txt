@@ -1,0 +1,5 @@
+dcdec1a836fb548ca3192aaa41a72ea1  README.md
+2296696de7778a9a240271e7db0e2260  en_r2_symbolic_kodaira.log
+6bd814d43f1c0e554555116549ec1615  en_r2_symbolic_kodaira.m
+8ba5ef58e6f51b4b27d6d84ae81c7a79  en_r2_symbolic_kodaira.meta
+# MD5S.txt regenerated 2026-08-29 (r25, README.md added for the reviewer artifact; certificate files unchanged since their session of origin, see .meta)

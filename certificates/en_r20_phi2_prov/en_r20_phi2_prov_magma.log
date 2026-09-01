@@ -1,0 +1,13 @@
+GATE1 DB EQ: true
+GATE2 SYMMETRY: true
+GATE3a j(E1) eq 1728: true
+GATE3b derived j(E1/ker): 287496
+GATE3c Phi2(1728, derived) eq 0: true
+GATE3d j(E2) eq 0: true
+GATE3e derived j(E2/ker): 54000
+GATE3f Phi2(0, derived) eq 0: true
+GATE4a mut1 symmetry (expected true): true
+GATE4b mut1 DB eq (expected false): false
+GATE4c mut1 vanishing (expected false): false
+GATE4d mut2 symmetry (expected false): false
+R20 PHI2PROV MAGMA DONE

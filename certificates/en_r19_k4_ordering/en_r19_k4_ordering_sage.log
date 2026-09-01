@@ -1,0 +1,6 @@
+FIDELITY disc q == wall product: True
+P1 plus-root matches minus-z display: True
+N1 minus-root vs minus-z display (must be False): False
+N2 minus-root matches plus-z display (conjugate): True
+N3 displays differ off the walls (coefficient of z = -2): True
+EN-R19-K4ORD SAGE ALL DONE

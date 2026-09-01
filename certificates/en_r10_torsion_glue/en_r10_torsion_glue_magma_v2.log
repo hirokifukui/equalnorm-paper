@@ -1,0 +1,32 @@
+EN-R10-GLUE-MG L det = -64  == -64: true
+EN-R10-GLUE-MG P2 coefficients on C1..C7: [ -1/2, -1, -3/2, -2, -3/2, -1, -1/2 ]  == -1/2*(1,2,3,4,3,2,1): true
+EN-R10-GLUE-MG P2 P2.P2 == -2 : true
+EN-R10-GLUE-MG P2 P2.F == 1 : true
+EN-R10-GLUE-MG P2 P2.O == 0 : true
+EN-R10-GLUE-MG P2 P2.C4 == 1 and P2.D4 == 1 : true
+EN-R10-GLUE-MG P2 P2.Cj == 0 and P2.Dj == 0 for j != 4 : true
+EN-R10-GLUE-MG P2 P2.T == 0 and P2.S == 0 (divisor intersection numbers) : true
+EN-R10-GLUE-MG P2 P2 not in L (a denominator 2) : true
+EN-R10-GLUE-MG P2 2*P2 in L : true
+EN-R10-GLUE-MG C1 = -2 P2 + 2 O + 4 F - (2C2+3C3+4C4+3C5+2C6+C7) - (D1+2D2+3D3+4D4+3D5+2D6+D7): true
+EN-R10-GLUE-MG N integral Gram: true
+EN-R10-GLUE-MG N even: true
+EN-R10-GLUE-MG det N = -16  == -16: true  index [N:L] = 2
+EN-R10-GLUE-MG Smith invariants of N (entries != 1): [ 2, 2, 2, 2 ]  == [2,2,2,2]: true
+EN-R10-GLUE-MG #classes of A_N = 16  distinct canonical classes = 16  == 16: true
+EN-R10-GLUE-MG q-values on A_N (Q/2Z): [ 0, 1 ]  all integral => delta = 0: true
+EN-R10-GLUE-MG #isotropic = 10  == 10: true
+EN-R10-GLUE-MG hyperbolic basis of A_N found (q=0 on e1,f1,e2,f2; b(e1,f1)=b(e2,f2)=1/2; others 0; span 16): true
+EN-R10-GLUE-MG pairing matrix == [[0,1/2,0,0],[1/2,0,0,0],[0,0,0,1/2],[0,0,1/2,0]]: true
+EN-R10-GLUE-MG q(e1,f1,e2,f2) = [ 0, 0, 0, 0 ]  == [0,0,0,0]: true
+EN-R10-GLUE-MG hyperbolic basis (dual vectors in N-coordinates): [
+[ -1, -2, -1/2, -2, -2, -2, -3/2, -1, -1/2, 0, 0, 2, 4, 3, 2, 1, -2, 7/2 ],
+[ -5/2, -5, 1, -2, -1, 0, 0, 0, 0, 1/2, 1, 9/2, 8, 6, 4, 2, -3, 9/2 ],
+[ -1, -2, 0, 0, 0, 0, 0, 0, 0, 1/2, 1, 3/2, 2, 3/2, 1, 1/2, 0, 1 ],
+[ 1/2, 1, 0, 3, 5/2, 2, 3/2, 1, 1/2, 0, 0, -7/2, -6, -9/2, -3, -3/2, 7/2, -4 ]
+]
+EN-R10-GLUE-MG q_N isometric to u(2)+u(2) (delta = 0, hyperbolic basis exhibited): true
+EN-R10-GLUE-MG NEGCTRL m=2 glue: P.P = -1  != -2 (not the class of a torsion section): true
+EN-R10-GLUE-MG NEGCTRL A_L invariants: [ 2, 2, 4, 4 ]  != [2,2,2,2]: true
+EN-R10-GLUE-MG NEGCTRL planted S on D3 instead of D4: P2.S = 1/2  not an integer (P2 would not be a class of the lattice generated with this S): true
+EN-R10-GLUE-MG DONE

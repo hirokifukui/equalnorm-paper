@@ -1,0 +1,19 @@
+\section{Applications}\label{sec:app}
+\subsection{The symmetric magic-square fibre}
+% GPT R3 15/Q4: absorb Main Theorem II as the (1,1,1) specialisation of Theorem B, do NOT list it as a separate main theorem; keep as a Corollary/Application
+% with source-fidelity equivalence and the one-way implication to the original problem. Statement of r142 Main Theorem II transcribed verbatim below
+% (msq_gpt_r142 paper/tex/manuscript.tex, environment theoremA, l.225-258) for the fidelity check; A, B there are P, Q here and D_pm, U, f_i coincide.
+\begin{corollary}[The symmetric magic-square fibre $\lambda=(1,1,1)$]\label{cor:sym}
+At $\lambda=(1,1,1)$ Theorem~\ref{thm:B} specialises to the following statement (Main Theorem II of the archived manuscript, with $A=P$, $B=Q$):
+the minimal resolution $\widetilde X$ of $X_0\colon Z^2=D_+D_-$ is a K3 surface; the normalisation of the $(\Z/2)^3$-cover of $U$ obtained by adjoining
+$\sqrt{f_0},\sqrt{f_1},\sqrt{f_2}$ has generic degree $8$ over $U$, the three classes being independent; this cover is birational over $\Q$ to the
+nondegenerate open $M^o$ of the equal-norm rigidity surface; and $M^o(\Q)\ne\varnothing$ if and only if there exists $P\in U(\Q)$ at which
+$f_0(P),f_1(P),f_2(P)$ are all rational squares. (Source fidelity: at $(1,1,1)$ the sets $U_\lambda$, $M_\lambda^o$ and the functions $f_i$ of \cref{sec:coreB}
+are those of the archived statement, checked token by token against the archived \TeX\ source by the script \texttt{source\_fidelity\_check.py} of the deposited artifact; the Picard-number clause $19\le\rho\le20$, $\rho=20$, of the archived statement is an independently proved
+Picard-jump fibre theorem of the archive (symmetric fibre: $\rho=20$, transcendental lattice $A_2(2)$, product-Kummer identification) and is \emph{not} a corollary of Theorem D2-$\rho$,
+which establishes the generic value $18$; $(1,1,1)$ lies on wall $\cap$ pair (trivial rank $20$, Theorem~\ref{thm:D1}) and is a Picard-jump fibre.)
+\end{corollary}
+\begin{remark}[One-way implication to the original problem]
+A $3\times3$ magic square of distinct squares would give a rational point of $M^o_{(1,1,1)}$; the converse is not claimed. Nothing in Sections 2--6 depends on
+the original problem, and no completeness statement about it is made in this paper.
+\end{remark}

@@ -1,0 +1,18 @@
+Magma V2.29-7     Thu Aug 27 2026 21:16:11 on A9Mega   [Seed = 3960903392]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r17_ks21_cov_magma.m"
+EN-R17-KS21M START
+EN-R17-KS21M (I) identity Y^2 == X^3 + A X^2 + B X in k(x1,x2,t) with t^2 = f2/f1:  true
+EN-R17-KS21M (I) NEGCTRL middle sign of A flipped, identity holds (expect false):  false
+EN-R17-KS21M (II) generic fibre ideal (saturated): dimension  0 []
+ ; Groebner basis  [
+t - tt,
+tt^2 + (-l2*x2^2 + l2*x2 + x2^3 - x2^2)/(l1*x1^2 - l1*x1 - x1^3 + x1^2),
+a1 - x1,
+a2 - x2
+]
+EN-R17-KS21M (II) VERDICT: fibre ideal equals <a1 - x1, a2 - x2, tt - t, t^2 f1 - f2> (one point over C(t), degree 1 at the generic point):  true
+EN-R17-KS21M DONE
+
+Total time: 0.050 seconds, Total memory usage: 32.09MB

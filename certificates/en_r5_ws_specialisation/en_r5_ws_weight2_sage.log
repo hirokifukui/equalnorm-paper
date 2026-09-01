@@ -1,0 +1,77 @@
+EN-R5-W2-SAGE START checker leg on en_r5_ws_weight2_v5.log and en_r5_ws_curve_v3.log
+EN-R5-W2-SAGE deg I, J over G: 8 12
+EN-R5-W2-SAGE centres read: G 30  F (curve v3) 30
+EN-R5-W2-SAGE section 1 stage 1 chart C G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 1 chart C1 T-adic order of the G blow-up = 2: True  #terms 22
+EN-R5-W2-SAGE section 1 stage 1 chart C2 T-adic order of the G blow-up = 2: True  #terms 22
+EN-R5-W2-SAGE section 1 stage 1 chart C3 T-adic order of the G blow-up = 2: True  #terms 22
+EN-R5-W2-SAGE section 1 stage 2 chart C1 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 2 chart C11 T-adic order of the G blow-up = 2: True  #terms 86
+EN-R5-W2-SAGE section 1 stage 2 chart C12 T-adic order of the G blow-up = 2: True  #terms 86
+EN-R5-W2-SAGE section 1 stage 2 chart C13 T-adic order of the G blow-up = 2: True  #terms 86
+EN-R5-W2-SAGE section 1 stage 2 chart C3 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 2 chart C31 T-adic order of the G blow-up = 2: True  #terms 20
+EN-R5-W2-SAGE section 1 stage 2 chart C32 T-adic order of the G blow-up = 2: True  #terms 20
+EN-R5-W2-SAGE section 1 stage 2 chart C33 T-adic order of the G blow-up = 2: True  #terms 20
+EN-R5-W2-SAGE section 1 stage 3 chart C11 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 3 chart C111 T-adic order of the G blow-up = 2: True  #terms 161
+EN-R5-W2-SAGE section 1 stage 3 chart C112 T-adic order of the G blow-up = 2: True  #terms 161
+EN-R5-W2-SAGE section 1 stage 3 chart C113 T-adic order of the G blow-up = 2: True  #terms 161
+EN-R5-W2-SAGE section 1 stage 3 chart C13 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 3 chart C131 T-adic order of the G blow-up = 2: True  #terms 193
+EN-R5-W2-SAGE section 1 stage 3 chart C132 T-adic order of the G blow-up = 2: True  #terms 193
+EN-R5-W2-SAGE section 1 stage 3 chart C133 T-adic order of the G blow-up = 2: True  #terms 193
+EN-R5-W2-SAGE section 1 stage 3 chart C31 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 3 chart C311 T-adic order of the G blow-up = 2: True  #terms 61
+EN-R5-W2-SAGE section 1 stage 3 chart C312 T-adic order of the G blow-up = 2: True  #terms 61
+EN-R5-W2-SAGE section 1 stage 3 chart C313 T-adic order of the G blow-up = 2: True  #terms 61
+EN-R5-W2-SAGE section 1 stage 3 chart C33 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 3 chart C331 T-adic order of the G blow-up = 2: True  #terms 18
+EN-R5-W2-SAGE section 1 stage 3 chart C332 T-adic order of the G blow-up = 2: True  #terms 18
+EN-R5-W2-SAGE section 1 stage 3 chart C333 T-adic order of the G blow-up = 2: True  #terms 18
+EN-R5-W2-SAGE section 1 stage 4 chart C111 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C113 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C131 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C133 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C311 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C313 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C331 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section 1 stage 4 chart C333 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 1 chart C G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 1 chart C1 T-adic order of the G blow-up = 2: True  #terms 22
+EN-R5-W2-SAGE section -1 stage 1 chart C2 T-adic order of the G blow-up = 2: True  #terms 22
+EN-R5-W2-SAGE section -1 stage 1 chart C3 T-adic order of the G blow-up = 2: True  #terms 22
+EN-R5-W2-SAGE section -1 stage 2 chart C1 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 2 chart C11 T-adic order of the G blow-up = 2: True  #terms 86
+EN-R5-W2-SAGE section -1 stage 2 chart C12 T-adic order of the G blow-up = 2: True  #terms 86
+EN-R5-W2-SAGE section -1 stage 2 chart C13 T-adic order of the G blow-up = 2: True  #terms 86
+EN-R5-W2-SAGE section -1 stage 2 chart C3 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 2 chart C31 T-adic order of the G blow-up = 2: True  #terms 20
+EN-R5-W2-SAGE section -1 stage 2 chart C32 T-adic order of the G blow-up = 2: True  #terms 20
+EN-R5-W2-SAGE section -1 stage 2 chart C33 T-adic order of the G blow-up = 2: True  #terms 20
+EN-R5-W2-SAGE section -1 stage 3 chart C11 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 3 chart C111 T-adic order of the G blow-up = 2: True  #terms 161
+EN-R5-W2-SAGE section -1 stage 3 chart C112 T-adic order of the G blow-up = 2: True  #terms 161
+EN-R5-W2-SAGE section -1 stage 3 chart C113 T-adic order of the G blow-up = 2: True  #terms 161
+EN-R5-W2-SAGE section -1 stage 3 chart C13 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 3 chart C131 T-adic order of the G blow-up = 2: True  #terms 193
+EN-R5-W2-SAGE section -1 stage 3 chart C132 T-adic order of the G blow-up = 2: True  #terms 193
+EN-R5-W2-SAGE section -1 stage 3 chart C133 T-adic order of the G blow-up = 2: True  #terms 193
+EN-R5-W2-SAGE section -1 stage 3 chart C31 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 3 chart C311 T-adic order of the G blow-up = 2: True  #terms 61
+EN-R5-W2-SAGE section -1 stage 3 chart C312 T-adic order of the G blow-up = 2: True  #terms 61
+EN-R5-W2-SAGE section -1 stage 3 chart C313 T-adic order of the G blow-up = 2: True  #terms 61
+EN-R5-W2-SAGE section -1 stage 3 chart C33 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 3 chart C331 T-adic order of the G blow-up = 2: True  #terms 18
+EN-R5-W2-SAGE section -1 stage 3 chart C332 T-adic order of the G blow-up = 2: True  #terms 18
+EN-R5-W2-SAGE section -1 stage 3 chart C333 T-adic order of the G blow-up = 2: True  #terms 18
+EN-R5-W2-SAGE section -1 stage 4 chart C111 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C113 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C131 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C133 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C311 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C313 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C331 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE section -1 stage 4 chart C333 G-centre singular on the G-chart (evaluation): True  regular along C: True  s(G-centre) == F-centre (curve v3): True
+EN-R5-W2-SAGE ALL PREMISES (30 G-centres singular + regular along C + specialise to the curve-v3 F-centres; stages 1-3 order 2): True  blow-ups 30
+EN-R5-W2-SAGE DONE

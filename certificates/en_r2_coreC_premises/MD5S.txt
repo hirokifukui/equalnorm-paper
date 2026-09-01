@@ -1,0 +1,5 @@
+2fefa751c1dbfddefedfd566d28d1b57  README.md
+c9d595eba33f30c265bc75f620bd4ccf  en_r2_coreC_premises.log
+15da91ed983bfd81469ad49d7901b94f  en_r2_coreC_premises.m
+eabe90bcd9717f1df9e1ab5e34cce056  en_r2_coreC_premises.meta
+# MD5S.txt regenerated 2026-08-29 (r25, README.md added for the reviewer artifact; certificate files unchanged since their session of origin, see .meta)

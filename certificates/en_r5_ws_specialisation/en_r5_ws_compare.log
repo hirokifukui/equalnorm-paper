@@ -1,0 +1,25 @@
+# en_r5_ws_compare.log -- cross-leg and cross-certificate counts for en_r5_ws_specialisation (claude.ai, logos, 2026-08-26). Each line: the command, then the anchored result.
+# cmd: grep -c 'commutation): true' en_r5_ws_curve_v3.log ; grep -c 'commutation): false' en_r5_ws_curve_v3.log
+EN-R5-WS-CMP curve v3 commutation lines true/false: 90 0
+# cmd: grep -c 'm generic/special: 2 2' en_r5_ws_curve_v3.log ; grep 'm generic/special:' en_r5_ws_curve_v3.log | grep -vc ': 2 2'
+EN-R5-WS-CMP curve v3 charts with m generic/special = 2 2, other: 90 0
+# cmd: grep -c 'u=0): true' en_r5_ws_curve_v3.log ; grep -c 'u=0): false' en_r5_ws_curve_v3.log
+EN-R5-WS-CMP curve v3 u-integrality lines true/false: 90 0
+# cmd: grep -c 'special centre == v8 char0 centre: true' en_r5_ws_curve_v3.log ; grep -c 'char0 centre: false' en_r5_ws_curve_v3.log
+EN-R5-WS-CMP curve v3 special centres equal to the v8 char-0 centre true/false: 30 0
+# cmd: grep CENTRE en_r5_ws_curve_v3.log | sed -E 's/.*sec= (-?1)  stage= ([0-9]+)  chart= (C[0-9]*)  pt= (.*)$/\1\2\3\4/' | ... special centres reformatted as in en_r5_gr_resolution mg.txt, sorted, diff against mg.txt
+EN-R5-WS-CMP curve v3 special (u=0) centre list identical to the en_r5_gr_resolution char-0 centre list (30 entries): true
+# cmd: grep -c ': false' en_r5_ws_curve_v3.log ; grep -vc '^EN-R5-WS|^Magma|^Type|^Loading|^Total|^$' en_r5_ws_curve_v3.log
+EN-R5-WS-CMP curve v3 false tokens, non-anchor lines: 0 0
+# cmd: grep -c True en_r5_ws_curve_sage.log ; grep -c False en_r5_ws_curve_sage.log
+EN-R5-WS-CMP curve sage True/False tokens: 123 0
+# cmd: grep -c 'ORDER-LEMMA premises' en_r5_ws_weight2_v5.log ; grep 'ORDER-LEMMA premises' en_r5_ws_weight2_v5.log | grep -c 'evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true'
+EN-R5-WS-CMP weight2 v5 ORDER-LEMMA premise lines, all four premises true: 30 30
+# cmd: grep -c ' LEAF (order lemma)' en_r5_ws_weight2_v5.log ; grep ' LEAF (order lemma)' en_r5_ws_weight2_v5.log | grep -c 'dim -1  #F sing pts in U: 0'
+EN-R5-WS-CMP weight2 v5 leaf lines, with F side smooth (dim -1, 0 points): 48 48
+# cmd: grep -c 'm G/F: 2 2' en_r5_ws_weight2_v5.log ; grep -c 'commutation): true' en_r5_ws_weight2_v5.log ; grep -c 'commutation): false' en_r5_ws_weight2_v5.log
+EN-R5-WS-CMP weight2 v5 stage-1-3 direct charts m G/F = 2 2, commutation true, commutation false: 42 42 0
+# cmd: grep ': false' en_r5_ws_weight2_v5.log | grep -vc 'leaf triple (no F singular point in any chart): false'   (the leaf-triple token is informational, README)
+EN-R5-WS-CMP weight2 v5 false tokens other than the informational leaf-triple token: 0
+# cmd: grep -c True en_r5_ws_weight2_sage.log ; grep -c False en_r5_ws_weight2_sage.log
+EN-R5-WS-CMP weight2 sage True/False tokens: 73 0

@@ -1,0 +1,13 @@
+S_IDENTITY True
+S_deg_check lhs2: 8  rhs: 8
+
+--- STDERR ---
+Traceback (most recent call last):
+  File "/Users/hiroki/sage_jobs/jobs/en_r3_contact_identity_check.sage.py", line 31, in <module>
+    print("CoreB D_s(i,t) s=",s,":", Ds(X=i), "   == 2 s l0 i (1+t^2):", Ds(X=i) == _sage_const_2 *s*L0*i*(_sage_const_1 +T**_sage_const_2 ))
+                                     ~~^^^^^
+  File "sage/rings/polynomial/multi_polynomial_libsingular.pyx", line 2073, in sage.rings.polynomial.multi_polynomial_libsingular.MPolynomial_libsingular.__call__
+    f = self.subs(**kwds)
+  File "sage/rings/polynomial/multi_polynomial_libsingular.pyx", line 3705, in sage.rings.polynomial.multi_polynomial_libsingular.MPolynomial_libsingular.subs
+    items.append((gd[m], v))
+KeyError: 'X'

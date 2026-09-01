@@ -1,0 +1,298 @@
+# SAGE_ENVIRONMENT.txt -- generated 2026-08-31T03:08:49Z by tools/capture_sage_environment.sh on logos (GPT R27 Q103, E-R28-7)
+# Every line below is command output. The Sage certificates depend on Sage core only (no extra package is imported).
+
+## sage --version
+SageMath version 10.8, Release Date: 2025-12-18
+
+## sage -python --version
+Python 3.13.7
+
+## OS
+ProductName:		macOS
+ProductVersion:		26.5.1
+BuildVersion:		25F80
+kernel: Darwin 25.5.0
+
+## CPU architecture
+uname -m: arm64
+brand: Apple M4 Pro
+
+## sage binary
+/Applications/SageMath-10-8.app/Contents/Frameworks/Sage.framework/Versions/10.8/local/bin/sage
+5ea0d2bb23377bb65b9da7d39edc6ce0a7e0125030537f9866803403dcd9a0e3
+
+## import smoke test (sage -python -c 'from sage.all import *; ...')
+from sage.all import * : PASS; version SageMath version 10.8, Release Date: 2025-12-18
+EllipticCurve(48a3).rank()=0 torsion=(2, 4)
+
+## run command for a Sage certificate leg (see reproduce/full_verification_order.md)
+cd artifact/certificates/<cert>/ && <sage> <cert>.sage > <cert>_sage.log   # .sage.py is a transient preparse product and is not part of the artifact
+
+## external data files read by the Sage scripts (grep for open( / load( / read( / urlopen / csv / json.load in artifact/certificates/*/*.sage)
+2 of 56 scripts contain a file-read call; the lines and the file they open:
+artifact/certificates/en_r5_ws_specialisation/en_r5_ws_curve_sage.sage:78:for line in open(logpath):
+artifact/certificates/en_r5_ws_specialisation/en_r5_ws_weight2_sage.sage:51:    for line in open(path):
+(en_r5_ws_specialisation: both reads are of the Magma log of the SAME certificate directory -- the Sage leg re-reads the Magma centres for the cross-system comparison; that log is shipped in the directory and listed in its MD5S.txt. No file outside the certificate directory, no network, no database is read by any Sage script.)
+
+## SHA-256 of every Sage script under artifact/certificates (the clean artifact ships the release-reachable subset; each certificate's MD5S.txt covers its own files)
+dd133ef6b61cb9de27931a8ae89477b3836e5cdbcf0132b23d32bac29fe45f7c  artifact/certificates/en_r10_torsion_glue/en_r10_torsion_glue_v3.sage
+3f3862dd41c3197727f0bcd1030f94dac995f103855cbbb09d7853242dd3754c  artifact/certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.sage
+a3fa4528a3d1a71dcc31e39fad4d7783898b4c9e4201f9757d8744f1a2046dd6  artifact/certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.sage
+5b4f7d42b861968851807c4ecefe1ca60ad0c3ab1dab4d04ac7997cd4ea3cedd  artifact/certificates/en_r14_embedding_surj/en_r14_embedding_surj_v1.sage
+9dc3a0fbc94cd0873e71f9c25bccc446031c8202487e7e87f6c1dec49325eac5  artifact/certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.sage
+053984ed393aecdb6f86aa19dafe1104b1c9ce9d04faeb37c6ea573d1a99cd6a  artifact/certificates/en_r14_pair_torsion_sage/en_r14_pair_torsion_sage.sage
+0ac7341f8cd243dbc99c504856923138dd97d2e6ecbf4c020890edcd46015135  artifact/certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.sage
+cf19f0d7deb35f45e3e15702728f58ce16c4a4585f0b15496231033a3cf99b0c  artifact/certificates/en_r17_k4/en_r17_k4_symbolic_sage.sage
+8492024e2cdf11c0f0d4adfa11c69d03d6c6118baa66ad3a54b4d8e49bd452e1  artifact/certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.sage
+99a0c1fd04c4e28d0a612f3445d329b159e1a7d6948344226449d68f127b082b  artifact/certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.sage
+f0cd53c66aa60410abd2ccb1206089cc9a859fa557acf4c00f345493b1fbbbf0  artifact/certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.sage
+4fe6873b779fbb7da5a3ae61f6fabbc55a5e409868a89dda4e057c1c32d55c95  artifact/certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom_sage.sage
+e04c8fa5bc014585aedf9f867c34d39dd34ed5ec72861e80b753a1b42ffd35d4  artifact/certificates/en_r18_ks21_divisors/en_r18_ks21_divisors_sage.sage
+d7c6cba222d193195a2283e33ac4a94236414daa0ed5fc45b8757aae09bb62a7  artifact/certificates/en_r18_m2_degree/en_r18_m2_degree_sage_pts.sage
+b9ee25b8a8bfad18ee4e237d7ef6aa04ac7bf08a6239555389d8f1651b169422  artifact/certificates/en_r18_moduli/en_r18_moduli_sage.sage
+c23a11803dbd333a26d15b06735efab880dfa9895043c5e4781f068c208fb50a  artifact/certificates/en_r19_k4_ordering/en_r19_k4_ordering.sage
+092dd3a2e65566dd0a6761bb244615597a77516e1cb3f115f9ac0b2f1ff541d2  artifact/certificates/en_r19_phi2/en_r19_phi2_cmp.sage
+34e420fd5122f1558d9a7f3fb60031fda76a23e38c3e83f3451b590a84b1a396  artifact/certificates/en_r19_phi2/en_r19_phi2_orbits.sage
+5a68db176e25522a5c916b1200b8ae3e8f56cf521fabffc3a5a14ec24ec52c84  artifact/certificates/en_r19_phi2/en_r19_phi2_pilot.sage
+840da5145e3022d46cfa61181e2cc94b3ab2d7d9faf688973a47a6e08716e03a  artifact/certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.sage
+5aa36a88bd1b3f5f378b7637d63ce4f05339b507ac4c1519e8c006c642c70d1a  artifact/certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage_v3.sage
+2dbddecc5f3165c6513977c30bb90d7e6d133d1e8ed24059ed337221abd2bce4  artifact/certificates/en_r20_phi2_prov/en_r20_phi2_prov.sage
+e3da872737c25857ff985afa87099c30e8bc6fd5975f7723a91b3e121b88a4e0  artifact/certificates/en_r23_absirr_map/en_r23_absirr_map.sage
+d54948049ea19a1dde7b27371ec3c333e7227cb33f7e7d85c71c0f82278ef85d  artifact/certificates/en_r2_sage_crosscheck/en_r2_sage_crosscheck.sage
+1154e09a1d9225fd4aa722a1913be983cae2c6b475945464c81467245b7d7a2c  artifact/certificates/en_r2_sage_crosscheck/en_r2_sage_crosscheck_v3.sage
+5e5f6493646d7d7350b1febf0d06ffd92cb188e10e8a54de24180c98074f82dc  artifact/certificates/en_r2_sage_crosscheck/en_r2_sage_crosscheck_v5.sage
+6639a051452867b0e9ef86661be86895bbb2c0fa7189ee1ddf3bd25a6d35fb07  artifact/certificates/en_r2_sage_leg2/en_r2_sage_leg2.sage
+e2e98f7abd7b6220129c0e64f25bede0254548c39ae44435f2347d615638f6e0  artifact/certificates/en_r2_sage_leg2/en_r2_sage_leg2_v2.sage
+58ed4c652053691104bf1880d5932301f5d0bb6fb883ce01df197c9ffecfca84  artifact/certificates/en_r3_contact_identity/en_r3_contact_identity_check.sage
+8a83c9bcb9b42ce0ef3ee6dd4c81c78d52130a92e9e283e93cebae4ff1490d1d  artifact/certificates/en_r3_contact_identity/en_r3_contact_identity_check_b.sage
+5a1fa36b516b2bc6fd9ec43a00a9d8ebca750aae3be6d135725958f65d577b3f  artifact/certificates/en_r3_generic_upper_p13/en_r3_generic_upper_p13.sage
+8a5ea64f0cac741d5c3cc73985c49fdd520e8db66c3f091aa3dab04da17301ff  artifact/certificates/en_r3_generic_upper_p13/en_r3_generic_upper_p13_v2.sage
+75f32cc01b2512a5b595d464501f565fd08850c1ef1c990eebe483a661fbd95d  artifact/certificates/en_r3_indep_TS/en_r3_indep_TS_sage.sage
+85b0ddec6faa97dd964407540ac74354609ce26911b50d25a86e2ef6e211aced  artifact/certificates/en_r3_indep_TS/en_r3_indep_TS_sage2.sage
+9a4edecb3b55ecec7d717ad42025eeab48188fc0c45fd4b867bc9141d467cedc  artifact/certificates/en_r3_pair_residual/en_r3_pair_residual_check.sage
+8c24fea4ae4e345bd5b45ed3dcb253039579c3a7415e05dc652b7b803549edd2  artifact/certificates/en_r4_contact_projective/en_r4_contact_projective.sage
+727372f540e583483e7313a0d3c749e0146b2f94d64ebcf0b9b5d60fde82863d  artifact/certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.sage
+63c8183cc583764b45469560efd324f51fa1c2121acca1eafeb29e58b45250b9  artifact/certificates/en_r4_shioda_exact/en_r4_shioda_sage.sage
+64f1086313e8847e51128694a87e717886f643a27b53becba7a69532c8add6e8  artifact/certificates/en_r4_wall_node_x2/en_r4_wall_node_x2.sage
+44a38bea9fb379af044334ecc47283d06339913b623a2852ecd045da56d094e5  artifact/certificates/en_r5_f13_second_leg/en_r5_f13_counts_sage.sage
+33bcc49d23ee1e8c0982234ce8fa0163d6f5fd75ab0bedcebaad43fd0f26f0df  artifact/certificates/en_r5_f13_second_leg/en_r5_f13_shioda_sage.sage
+469e27028d33753ccee6623f026ab1b05d8924451697da95102ce62826320e1f  artifact/certificates/en_r5_gr_resolution/en_r5_gr_resolution_sage.sage
+cb20015efe1004dda6ed5d98c8fc9de1774a31a8ac37c5be0d80f9b4714ef13f  artifact/certificates/en_r5_lattice18/en_r5_lattice18.sage
+c318b7ac38d9bf6082a061a970fc70949e5baed0b84b69baa480f100e943f8b1  artifact/certificates/en_r5_ws_specialisation/en_r5_ws_curve_sage.sage
+bbfa7cd3ac973266ee1f36afdb0291762b996e9d8a154f03fc44e6567f754cc7  artifact/certificates/en_r5_ws_specialisation/en_r5_ws_scaling.sage
+9a476877abe3a513212ce8606f5a0f05f616365961bc4260839b2974647fe57b  artifact/certificates/en_r5_ws_specialisation/en_r5_ws_weight2_sage.sage
+011bc6ec898727ad9028766c35458bc61049c1717075cdae612052160e214d8a  artifact/certificates/en_r6_gr_transition/en_r6_gr_transition.sage
+4434ad30fb1afbfaca1415813dda45a30595d24bda090759f7bb36b3ef3ea5b3  artifact/certificates/en_r6_ws_transition/en_r6_ws_transition_curve.sage
+83afcdb8db1e19d2f62cafcadf9c8e04545c4f93a0cc97320cc30f3cbb5e3f3a  artifact/certificates/en_r6_ws_transition/en_r6_ws_transition_weight2.sage
+e674e60d2c803c5216b9e12293ed78539d419c1308391c7a21e5499a1cae1a9c  artifact/certificates/en_r7_nonc/en_r7_nonc_gr.sage
+f0f5d6d30a5d65ced774c712c5ed2c8a32ae42766656338be3924b6cab4d3954  artifact/certificates/en_r7_nonc/en_r7_nonc_ws_curve.sage
+985b5158060fea36703ce89ed24341148ddaf346918399452d79e0b593839d18  artifact/certificates/en_r7_nonc/en_r7_nonc_ws_weight2.sage
+9602fdbd3b485f819c1dbf9854070df6262e2ed280026058ead00cdf3ac77104  artifact/certificates/en_r7_spec_trace/en_r7_spec_trace.sage
+d02c606a32d1fafcdfa09c4fc320266d383f12e27e3f54ada2a92844eee37ea7  artifact/certificates/en_r8_crep_inf/en_r8_crep_inf.sage
+e33fe6341da01155597b2aaa33c9d49890c0dcfb526c9b47fc548cd873fe5b3e  artifact/certificates/en_r9_crep_zero/en_r9_crep_zero.sage
+ed408da0a8dfa55ce837d74834f2315eb907f7b4a0df5cf334897409656911b8  artifact/certificates/r96_g1walls/r96_g1walls.sage
+
+## sage -python -m pip freeze
+alabaster @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/alabaster-0.7.16-py3-none-any.whl#sha256=b46733c07dce03ae4e150330b975c75737fa60f0a7c591b6c8bf4928a28e2c92
+anyio==4.12.0
+appdirs @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/appdirs-1.4.4-py2.py3-none-any.whl#sha256=a841dacd6b99318a741b166adb07e19ee71a274450e68237b4650ca1055ab128
+appnope==0.1.4
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+arrow==1.4.0
+asttokens==3.0.1
+async-lru==2.0.5
+attrs==25.4.0
+babel==2.17.0
+beautifulsoup4==4.14.3
+beniget @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/beniget-0.4.2.post1-py3-none-any.whl#sha256=eb5d497f251c08136caa789b94f3d6f527ba4e0e4a6820a1cd3b908fa8ff5b06
+bleach==6.3.0
+build @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/build-1.2.1-py3-none-any.whl#sha256=75e10f767a433d9a86e50d83f418e83efc18ede923ee5ff7df93b6cb0306c5d4
+cachetools @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cachetools-5.3.3-py3-none-any.whl#sha256=0abad1021d3f8325b2fc1d2e9c8b9c9d57b04c3932657a72465447332c24d945
+calver @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/calver-2022.6.26-py3-none-any.whl#sha256=a1d7fcdd67797afc52ee36ffb8c8adf6643173864306547bfd1380cbce6310a0
+certifi==2025.11.12
+cffi==2.0.0
+chardet @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/chardet-5.2.0-py3-none-any.whl#sha256=e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970
+charset-normalizer==3.4.4
+cocoserver==1.0.9
+colorama @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/colorama-0.4.6-py2.py3-none-any.whl#sha256=4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6
+comm==0.2.3
+contourpy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/contourpy-1.3.3-cp313-cp313-macosx_11_0_arm64.whl#sha256=c191c330258ff5edd824e4f0d127e3e5064a93d16b8d4d6acd4ce4d7763a4fdb
+conway-polynomials @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/conway_polynomials-0.10-py3-none-any.whl#sha256=a354b4ac0a9985da75e2ac6ec6d7de2902396eff48913eeed86a962486171c28
+cppy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cppy-1.2.1-py3-none-any.whl#sha256=c5b5eac3d3f42593a07d35275b0bc27f447b76b9ad8f27c62e3cfa286dc1988a
+cvxopt @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cvxopt-1.3.2-cp313-cp313-macosx_11_0_arm64.whl#sha256=d675d35d3be86ec0ac7456e68dfa7c4254f1d22d778dc3ab903c57f466581dea
+cycler @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cycler-0.12.1-py3-none-any.whl#sha256=b1db08379dcafdf3e7e61f75b08ef0232dae93845d1e21c4bd91714b7b8852b3
+cypari2 @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cypari2-2.2.4-cp313-cp313-macosx_11_0_arm64.whl#sha256=c1df27d8b19cfe6f2af23939c25390d26c8c9ab63ce62fa710f575807b993b6c
+cysignals @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cysignals-1.12.6-cp313-cp313-macosx_11_0_arm64.whl#sha256=caca26994f9716fd4f6d244a968f5d7f6bbde2574c1a184798f616588d6061b3
+Cython @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/cython-3.1.3-cp313-cp313-macosx_11_0_arm64.whl#sha256=551828a5bb718f62bb88eda4adbc37c2b35313202918337a35fae4365c766c50
+debugpy==1.8.19
+decorator==5.2.1
+defusedxml==0.7.1
+distlib @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/distlib-0.3.8-py2.py3-none-any.whl#sha256=034db59a0b96f8ca18035f36290806a9a6e6bd9d1ff91e45a7f172eb17e51784
+docutils @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/docutils-0.21.2-py3-none-any.whl#sha256=dafca5b9e384f0e419294eb4d2ff9fa826435bf15f15b7bd45723e8ad76811b2
+editables @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/editables-0.5-py3-none-any.whl#sha256=61e5ffa82629e0d8bfe09bc44a07db3c1ab8ed1ce78a6980732870f19b5e7d4c
+entrypoints @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/entrypoints-0.4-py3-none-any.whl#sha256=b920a41237e3008ecdf25e31a970237e73a3ea0ee55dfdba277cdcc59a765c1d
+exceptiongroup @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/exceptiongroup-1.2.2-py3-none-any.whl#sha256=3111b9d131c238bec2f8f516e123e14ba243563fb135d3fe885990585aa7795b
+execnet @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/execnet-2.1.1-py3-none-any.whl#sha256=26dee51f1b80cebd6d0ca8e74dd8745419761d3bef34163928cbebbdc4749fdc
+executing==2.2.1
+fastjsonschema==2.21.2
+filelock @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/filelock-3.14.0-py3-none-any.whl#sha256=43339835842f110ca7ae60f1e1c160714c5a6afd15a2873419ab185334975c0f
+flit_core @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/flit_core-3.12.0-py3-none-any.whl#sha256=e7a0304069ea895172e3c7bb703292e992c5d1555dd1233ab7b5621b5b69e62c
+fonttools @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/fonttools-4.56.0-cp313-cp313-macosx_11_0_arm64.whl#sha256=751e78778ff14f3ea328ed2aea009d880e81d759da49c3c29ea4d58793fe43fb
+fpylll @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/fpylll-0.6.4-cp313-cp313-macosx_11_0_arm64.whl#sha256=eba0824871e6c5c701ec75a1f8b20bd3d39103890743348b00b3a8fdb2332e9e
+fqdn==1.5.1
+furo @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/furo-2024.7.18-py3-none-any.whl#sha256=b192c7c1f59805494c8ed606d9375fdac6e6ba8178e747e72bc116745fb7e13f
+gast @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/gast-0.6.0-py3-none-any.whl#sha256=2240f328e0e06c89339922749969489787cc5b84b9f63375efb934b81a7cd270
+gmpy2 @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/gmpy2-2.2.1-cp313-cp313-macosx_11_0_arm64.whl#sha256=a39b5782b56549f819415dbb684ee490a9055a676c87ed2cfed5de1ff55a2c90
+gnumake_tokenpool @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/gnumake_tokenpool-0.0.7-py3-none-any.whl#sha256=0c49578df1a76b6ff7724b99053d96f1583bd3e52fe9547587cfb6ffdb0d1fcd
+h11==0.16.0
+hatch-fancy-pypi-readme @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/hatch_fancy_pypi_readme-25.1.0-py3-none-any.whl#sha256=ee42bb80d8442051ac58535ec9a6228053c0a0f9e129bac1caf671378aa20fc4
+hatch-vcs @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/hatch_vcs-0.5.0-py3-none-any.whl#sha256=b49677dbdc597460cc22d01b27ab3696f5e16a21ecf2700fb01bc28e1f2a04a7
+hatchling @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/hatchling-1.27.0-py3-none-any.whl#sha256=d3a2f3567c4f926ea39849cdf924c7e99e6686c9c8e288ae1037c8fa2a5d937b
+httpcore==1.0.9
+httpx==0.28.1
+hypothesis @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/hypothesis-6.125.2-py3-none-any.whl#sha256=55d4966d521b85d2f77e916dabb00d66d5530ea9fbb89c7489ee810625fac802
+idna==3.11
+imagesize @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/imagesize-1.4.1-py2.py3-none-any.whl#sha256=0d8d18d08f840c19d0ee7ca1fd82490fdc3729b7ac93f49870406ddde8ef8d8b
+iniconfig @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/iniconfig-2.0.0-py3-none-any.whl#sha256=b6a85871a79d2e3b22d2d1b94ac2824226a63c6b741c88f7ae975f18b6778374
+ipykernel==7.1.0
+ipympl==0.9.8
+ipython==9.8.0
+ipython_genutils @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/ipython_genutils-0.2.0-py2.py3-none-any.whl#sha256=debee5eab93feb5df5b1a7fbb5017eef2f28e057ee5081bd9bf15bd9200d6dfe
+ipython_pygments_lexers==1.1.1
+ipywidgets @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/ipywidgets-8.1.1-py3-none-any.whl#sha256=a9a9339977c4faf3eacbdb799cc5e6143bb8bff5a21af2fb5abcf1aa1b2be96d
+isoduration==20.11.0
+jedi==0.19.2
+Jinja2==3.1.6
+json5==0.12.1
+jsonpointer==3.0.0
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+jupyter-events==0.12.0
+jupyter-lsp==2.3.0
+jupyter-sphinx @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/jupyter_sphinx-0.5.3-py3-none-any.whl#sha256=5254302f2b2616e8fdcb712bda98f8f688627e8a02c2ff597eeb67e8d45785dc
+jupyter_client==8.7.0
+jupyter_core==5.9.1
+jupyter_server==2.17.0
+jupyter_server_terminals==0.5.3
+jupyterlab==4.5.1
+jupyterlab-widgets @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/jupyterlab_widgets-3.0.9-py3-none-any.whl#sha256=3cf5bdf5b897bf3bccf1c11873aa4afd776d7430200f765e0686bd352487b58d
+jupyterlab_mathjax2 @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/jupyterlab_mathjax2-4.0.0-py3-none-any.whl#sha256=c65c401ee5638e7cbf1223ba95aceed8b26a2a3e48fd1d585a10dd95b9327a8f
+jupyterlab_pygments==0.3.0
+jupyterlab_server==2.28.0
+kiwisolver @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/kiwisolver-1.4.9-cp313-cp313-macosx_11_0_arm64.whl#sha256=4dbbfe387ed7863435ea8cc527c1befc4985fcecaeb7e13f65d135425198ed48
+lark==1.3.1
+lrcalc @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/lrcalc-2.1-cp313-cp313-macosx_11_0_arm64.whl#sha256=4a6c320effd1ac69d506e6f4595e78aeb3e6466f61014a8fbebe4746a220b3d5
+MarkupSafe==3.0.3
+matplotlib @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/matplotlib-3.10.5-cp313-cp313-macosx_11_0_arm64.whl#sha256=795bed3a53983c2df5210a98965d3e24c6139e84741c9eb49d5a984c1ee3a9e7
+matplotlib-inline==0.2.1
+memory_allocator @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/memory_allocator-0.1.4-cp313-cp313-macosx_11_0_arm64.whl#sha256=8bad72042fe9fc2017e74fb74833f8ec254c5ca96f75c828f899d2cdb3cb8168
+meson @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/meson-1.8.3-py3-none-any.whl#sha256=ef02b806ce0c5b6becd5bb5dc9fa67662320b29b337e7ace73e4354500590233
+meson-python @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/meson_python-0.18.0-py3-none-any.whl#sha256=3e240caa5c14780b4ba014b4b999b0858334b8f9d70de6a3aec8b69d2edc67a7
+mistune==3.2.0
+mpmath @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/mpmath-1.3.0-py3-none-any.whl#sha256=85bcd6b6311f10179ab2c08d4df8c8bcc863616fae9c989c635f1b26f2a5ca42
+nbclient==0.10.4
+nbconvert==7.16.6
+nbformat==5.10.4
+nest-asyncio==1.6.0
+networkx @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/networkx-3.5-py3-none-any.whl#sha256=0030d386a9a06dee3565298b4a734b68589749a544acbb6c412dc9e2489ec6ec
+notebook==7.5.1
+notebook_shim==0.2.4
+numpy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/numpy-2.3.2-cp313-cp313-macosx_11_0_arm64.whl#sha256=8b2da8c65515f2579c53ec8742ce0696bd208a0d15d147d04c7694e7eb2a8af3
+overrides @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/overrides-7.4.0-py3-none-any.whl#sha256=3ad24583f86d6d7a49049695efe9933e67ba62f0c7625d53c59fa832ce4b8b7d
+packaging==25.0
+pandocfilters==1.5.1
+parso==0.8.5
+pathspec @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pathspec-0.12.1-py3-none-any.whl#sha256=a0d503e138a4c123b27490a4f7beda6a01c6f288df0e4a8b79c7eb0dc7b4cc08
+pexpect==4.9.0
+pGroupCohomology @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pgroupcohomology-3.3.3-cp313-cp313-macosx_11_0_arm64.whl#sha256=98a58e16da2e90f96de01476c1ffaa2b0c74ae5d329469d88b1773b2d6c72825
+pickleshare @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pickleshare-0.7.5-py2.py3-none-any.whl#sha256=8d825fcdd20c89de7fbe26e541bc84b1828cc2a30626fd038329717d8d5b334c
+pillow==12.0.0
+pkgconfig @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pkgconfig-1.5.5-py3-none-any.whl#sha256=d20023bbeb42ee6d428a0fac6e0904631f545985a10cdd71a20aa58bc47a4209
+platformdirs==4.5.1
+pluggy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pluggy-1.5.0-py3-none-any.whl#sha256=44e1ad92c8ca002de6377e165f3e0f1be63266ab4d554740532335b9d75ea669
+ply @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/ply-3.11-py2.py3-none-any.whl#sha256=0cefd824fefd61b04676713b69fdecb1162e17b949b4dade7da5b5fa4e5b6007
+pplpy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pplpy-0.8.9-cp313-cp313-macosx_11_0_arm64.whl#sha256=713db261a49d694d1d1dfc6b40a63cabc7d90914b62bdba423305f2cdf69d579
+primecountpy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/primecountpy-0.1.1-cp313-cp313-macosx_11_0_arm64.whl#sha256=5a039464468e5ebd905a469cb35c233dd26dd62b4d6470b0b87c29abef209a68
+prometheus_client==0.23.1
+prompt_toolkit==3.0.52
+psutil==7.2.0
+ptyprocess==0.7.0
+pure_eval==0.2.3
+py @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/py-1.11.0-py2.py3-none-any.whl#sha256=607c53218732647dff4acdfcd50cb62615cedf612e72d1724fb1a0cc6405b378
+pybind11 @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pybind11-2.13.6-py3-none-any.whl#sha256=237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5
+pycosat @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pycosat-0.6.3-cp313-cp313-macosx_11_0_arm64.whl#sha256=a6e295081619af4234f6d03daf0fc9d526ca156af2e50af202247b09a405639f
+pycparser==2.23
+Pygments==2.19.2
+PyNormaliz @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pynormaliz-2.20-cp313-cp313-macosx_11_0_arm64.whl#sha256=454449a2f13876b79627d5cb5729307e156a2d52dbad5a02a1e84f3c6f979aa4
+pyparsing @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pyparsing-3.2.3-py3-none-any.whl#sha256=a749938e02d6fd0b59b356ca504a24982314bb090c383e3cf201c95ef7e2bfcf
+pyproject-api @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pyproject_api-1.7.1-py3-none-any.whl#sha256=2dc1654062c2b27733d8fd4cdda672b22fe8741ef1dde8e3a998a9547b071eeb
+pyproject-metadata @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pyproject_metadata-0.9.1-py3-none-any.whl#sha256=ee5efde548c3ed9b75a354fc319d5afd25e9585fa918a34f62f904cc731973ad
+pyproject_hooks @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pyproject_hooks-1.2.0-py3-none-any.whl#sha256=9e5c6bfa8dcc30091c74b0cf803c81fdd29d94f01992a7707bc97babb1141913
+pyrsistent @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pyrsistent-0.19.3-cp313-cp313-macosx_11_0_arm64.whl#sha256=c97ef6b6a88269d1120ec45606986b8bbec80aadba8604f44d7376ce0ccd316e
+PySingular @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pysingular-0.9.7-cp313-cp313-macosx_11_0_arm64.whl#sha256=34d8bbae07dce37e08f8d7f2ac99f75bc1ec6c24a1f282ee7a69da3eed2729d1
+pytest @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pytest-8.3.2-py3-none-any.whl#sha256=4ba08f9ae7dcf84ded419494d229b48d0903ea6407b030eaec46df5e6a73bba5
+pytest-mock @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pytest_mock-3.14.0-py3-none-any.whl#sha256=0b72c38033392a5f4621342fe11e9219ac11ec9d375f8e2a0c164539e0d70f6f
+pytest-xdist @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pytest_xdist-3.6.1-py3-none-any.whl#sha256=9ed4adfb68a016610848639bb7e02c9352d5d9f03d04809919e2dafc3be4cca7
+python-dateutil==2.9.0.post0
+python-json-logger==4.0.0
+pythran @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pythran-0.18.0-py3-none-any.whl#sha256=405ecf2100d4926d1a15640c36bd1b19a560386653d0ee4d5234f9421ef4034b
+pytz @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pytz-2025.2-py3-none-any.whl#sha256=3c92c044d4821645d122dd2bd8ec2d0bea8a880af5abc331df45f8a377ab5767
+pytz_deprecation_shim @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/pytz_deprecation_shim-0.1.0.post0-py2.py3-none-any.whl#sha256=c665e4f1ec0b2eb5f259a04e744edf4eed0a3006ec66aa2a7d3bc5a01094b184
+PyYAML==6.0.3
+pyzmq==27.1.0
+referencing==0.37.0
+requests==2.32.5
+rfc3339-validator==0.1.4
+rfc3986-validator==0.1.1
+rfc3987-syntax==1.1.0
+roman-numerals-py @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/roman_numerals_py-3.1.0-py3-none-any.whl#sha256=9da2ad2fb670bcf24e81070ceb3be72f6c11c440d73bd579fbeca1e9f330954c
+rpds-py==0.30.0
+sage-docbuild @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sage_docbuild-10.8-py3-none-any.whl#sha256=627dbc589ecc7e075185ddb8c006214809bac42ae7c22227bd206e84ab7336dd
+sage-setup @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sage_setup-10.8-py3-none-any.whl#sha256=8ce78e679d60c1e20c0b734ad40498881c2aba0ab4427c8f0f1fe66b648f8057
+sage_numerical_backends_coin @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sage_numerical_backends_coin-10.4-cp313-cp313-macosx_11_0_arm64.whl#sha256=46d8cb478ce471dbbc45e15ef24e3dfe2bb41cf6629e5acbe402fee8d102b246
+sagemath @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sagemath-10.8-cp313-cp313-macosx_26_0_arm64.whl#sha256=5020be104ffc8356b87baecd76408ea6f0b511a257cef3beaa08ba4a534e3a98
+sagenb_export @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sagenb_export-3.3-py3-none-any.whl#sha256=a053bd1804521adb734d680088be64f63ac1434957e3526121c8b99e4a00993a
+sagetex @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sagetex-3.6.1-py3-none-any.whl#sha256=1ca4ba90355cee16be40a9367073feb554e085ccd4b277631b44835f4d244c6e
+scipy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/scipy-1.15.2-cp313-cp313-macosx_12_0_arm64.whl#sha256=08b57a9336b8e79b305a143c3655cc5bdbe6d5ece3378578888d2afbb51c4e37
+Send2Trash==1.8.3
+setuptools @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/setuptools-80.9.0-py3-none-any.whl#sha256=062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922
+setuptools-scm @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/setuptools_scm-8.3.1-py3-none-any.whl#sha256=332ca0d43791b818b841213e76b1971b7711a960761c5bea5fc5cdb5196fbce3
+six==1.17.0
+sniffio @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sniffio-1.3.1-py3-none-any.whl#sha256=2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2
+snowballstemmer @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/snowballstemmer-2.2.0-py2.py3-none-any.whl#sha256=e8d77a5b8ca3e26c2f14349bfe12321410928170e99ba9fc72316d438e10d445
+sortedcontainers @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sortedcontainers-2.4.0-py3-none-any.whl#sha256=a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0
+soupsieve==2.8.1
+Sphinx @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinx-8.2.3-py3-none-any.whl#sha256=4405915165f13521d875a8c29c8970800a0141c14cc5416a38feca4ea5d9b9c3
+sphinx-basic-ng @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinx_basic_ng-1.0.0b2-py3-none-any.whl#sha256=eb09aedbabfb650607e9b4b68c9d240b90b1e1be221d6ad71d61c52e29f7932b
+sphinx-copybutton @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinx_copybutton-0.5.2-py3-none-any.whl#sha256=fb543fd386d917746c9a2c50360c7905b605726b9355cd26e9974857afeae06e
+sphinx_inline_tabs @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinx_inline_tabs-2023.4.21-py3-none-any.whl#sha256=06809ac613f7c48ddd6e2fa588413e3fe92cff2397b56e2ccf0b0218f9ef6a78
+sphinxcontrib-applehelp @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_applehelp-2.0.0-py3-none-any.whl#sha256=4cd3f0ec4ac5dd9c17ec65e9ab272c9b867ea77425228e68ecf08d6b28ddbdb5
+sphinxcontrib-devhelp @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_devhelp-2.0.0-py3-none-any.whl#sha256=aefb8b83854e4b0998877524d1029fd3e6879210422ee3780459e28a1f03a8a2
+sphinxcontrib-htmlhelp @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl#sha256=166759820b47002d22914d64a075ce08f4c46818e17cfc9470a9786b759b19f8
+sphinxcontrib-jsmath @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_jsmath-1.0.1-py2.py3-none-any.whl#sha256=2ec2eaebfb78f3f2078e73666b1415417a116cc848b72e5172e596c871103178
+sphinxcontrib-qthelp @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_qthelp-2.0.0-py3-none-any.whl#sha256=b18a828cdba941ccd6ee8445dbe72ffa3ef8cbe7505d8cd1fa0d42d3f2d5f3eb
+sphinxcontrib-serializinghtml @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl#sha256=6e2cb0eef194e10c27ec0023bfeb25badbbb5868244cf5bc5bdc04e4464bf331
+sphinxcontrib-websupport @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sphinxcontrib_websupport-2.0.0-py3-none-any.whl#sha256=365b4da67e03cc163dc4752ed44b3c4bc334172c8198102135a7eb7945111229
+stack-data==0.6.3
+sympy @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/sympy-1.13.2-py3-none-any.whl#sha256=c51d75517712f1aed280d4ce58506a4a88d635d6b5dd48b39102a7ae1f3fcfe9
+terminado==0.18.1
+tinycss2==1.4.0
+tornado==6.5.4
+tox @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/tox-4.11.1-py3-none-any.whl#sha256=da761b4a57ee2b92b5ce39f48ff723fc42d185bf2af508effb683214efa662ea
+traitlets==5.14.3
+trove-classifiers @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/trove_classifiers-2025.9.11.17-py3-none-any.whl#sha256=5d392f2d244deb1866556457d6f3516792124a23d1c3a463a2e8668a5d1c15dd
+types-python-dateutil @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/types_python_dateutil-2.9.0.20240316-py3-none-any.whl#sha256=6b8cb66d960771ce5ff974e9dd45e38facb81718cc1e208b10b1baccbfdbee3b
+typing_extensions==4.15.0
+tzdata==2025.3
+tzlocal @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/tzlocal-5.0.1-py3-none-any.whl#sha256=d19ef7c00e3566980b480afc33164e0e53a858c10726e66d445ac8582d46ed01
+uri-template==1.3.0
+urllib3==2.6.2
+virtualenv @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/virtualenv-20.26.2-py3-none-any.whl#sha256=a624db5e94f01ad993d476b9ee5346fdf7b9de43ccaee0e0197012dc838a0e9b
+wcwidth==0.2.14
+webcolors==25.10.0
+webencodings==0.5.1
+websocket-client==1.9.0
+wheel @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/wheel-0.44.0-py3-none-any.whl#sha256=2376a90c98cc337d18623527a97c31797bd02bad0033d41547043a1cbfbe448f
+widgetsnbextension @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/widgetsnbextension-4.0.9-py3-none-any.whl#sha256=91452ca8445beb805792f206e560c1769284267a30ceb1cec9f5bcc887d15175
+zipp @ file:///private/var/tmp/sage-10.8-current/local/var/lib/sage/wheels/zipp-3.19.0-py3-none-any.whl#sha256=96dc6ad62f1441bcaccef23b274ec471518daf4fbbc580341204936a5a3dddec

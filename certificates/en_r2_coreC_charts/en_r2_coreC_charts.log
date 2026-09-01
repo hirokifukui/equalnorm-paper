@@ -1,0 +1,135 @@
+EN-R2 CHARTS START
+EN-R2-C1 number of primary components of (D+,D-): 4
+EN-R2-C1   component colength = 2  radical = [
+x0 + i,
+x1 + i
+]
+EN-R2-C1   component colength = 2  radical = [
+x0 - i,
+x1 + i
+]
+EN-R2-C1   component colength = 2  radical = [
+x0 + i,
+x1 - i
+]
+EN-R2-C1   component colength = 2  radical = [
+x0 - i,
+x1 - i
+]
+EN-R2-C1 tacnode [ i, i ]
+: grad D+ = [
+-4*l1,
+-4*l0
+]
+ grad D- = [
+4*l1,
+4*l0
+]
+ det = 0
+ ratio v0 = -1
+EN-R2-C1 tacnode [ i, -i ]
+: grad D+ = [
+4*l1,
+4*l0
+]
+ grad D- = [
+-4*l1,
+-4*l0
+]
+ det = 0
+ ratio v0 = -1
+EN-R2-C1 tacnode [ -i, i ]
+: grad D+ = [
+4*l1,
+4*l0
+]
+ grad D- = [
+-4*l1,
+-4*l0
+]
+ det = 0
+ ratio v0 = -1
+EN-R2-C1 tacnode [ -i, -i ]
+: grad D+ = [
+-4*l1,
+-4*l0
+]
+ grad D- = [
+4*l1,
+4*l0
+]
+ det = 0
+ ratio v0 = -1
+EN-R2-C2 tacnode [ i, i ]
+: phi =  (-1/2*i*l0*l1 - 1/2*i*l1^2 + l1*l2)/l0^2*s^2 - l1/l0*s + i
+  D-|_{D+=0} =  0
++ 0
+s + 8*l1*l2/l0
+s^2 + ...
+EN-R2-C2   w = 8*l1*l2/l0
+ (nonzero: simple tangency, I_p = 2)
+EN-R2-C2 tacnode [ i, -i ]
+: phi =  (-1/2*i*l0*l1 + 1/2*i*l1^2 + l1*l2)/l0^2*s^2 - l1/l0*s - i
+  D-|_{D+=0} =  0
++ 0
+s + -8*l1*l2/l0
+s^2 + ...
+EN-R2-C2   w = -8*l1*l2/l0
+ (nonzero: simple tangency, I_p = 2)
+EN-R2-C2 tacnode [ -i, i ]
+: phi =  (1/2*i*l0*l1 - 1/2*i*l1^2 + l1*l2)/l0^2*s^2 - l1/l0*s + i
+  D-|_{D+=0} =  0
++ 0
+s + -8*l1*l2/l0
+s^2 + ...
+EN-R2-C2   w = -8*l1*l2/l0
+ (nonzero: simple tangency, I_p = 2)
+EN-R2-C2 tacnode [ -i, -i ]
+: phi =  (1/2*i*l0*l1 + 1/2*i*l1^2 + l1*l2)/l0^2*s^2 - l1/l0*s - i
+  D-|_{D+=0} =  0
++ 0
+s + 8*l1*l2/l0
+s^2 + ...
+EN-R2-C2   w = 8*l1*l2/l0
+ (nonzero: simple tangency, I_p = 2)
+EN-R2-C3 conic matrix det = v*w*m2
+ (nonzero => smooth conic)
+EN-R2-C3 C cap {x=0}: -v*Up^2 + Um^2
+ -> u_- = +- sqrt(v) u_+ : two distinct points iff v != 0
+EN-R2-C3 [1:0:0] on C ? false  (value = -w*m2
+)
+EN-R2-C3 VERDICT: delta has exactly two fixed points on each tacnode exceptional conic
+EN-R2-C4 wall l2 = 1 *l0 + 1 *l1, D+ node <-1, -1>
+: quadratic part 2*w0*s0^2 + 2*w1*s1^2
+ disc = -16*w0*w1
+  l2*other = 8*w0^2 + 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = 1 *l0 + 1 *l1, D- node <1, 1>
+: quadratic part 2*w0*s0^2 + 2*w1*s1^2
+ disc = -16*w0*w1
+  l2*other = 8*w0^2 + 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = 1 *l0 + -1 *l1, D+ node <-1, 1>
+: quadratic part 2*w0*s0^2 - 2*w1*s1^2
+ disc = 16*w0*w1
+  l2*other = 8*w0^2 - 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = 1 *l0 + -1 *l1, D- node <1, -1>
+: quadratic part 2*w0*s0^2 - 2*w1*s1^2
+ disc = 16*w0*w1
+  l2*other = 8*w0^2 - 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = -1 *l0 + 1 *l1, D+ node <1, -1>
+: quadratic part -2*w0*s0^2 + 2*w1*s1^2
+ disc = 16*w0*w1
+  l2*other = 8*w0^2 - 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = -1 *l0 + 1 *l1, D- node <-1, 1>
+: quadratic part -2*w0*s0^2 + 2*w1*s1^2
+ disc = 16*w0*w1
+  l2*other = 8*w0^2 - 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = -1 *l0 + -1 *l1, D+ node <1, 1>
+: quadratic part -2*w0*s0^2 - 2*w1*s1^2
+ disc = -16*w0*w1
+  l2*other = 8*w0^2 + 16*w0*w1 + 8*w1^2
+EN-R2-C4 wall l2 = -1 *l0 + -1 *l1, D- node <-1, -1>
+: quadratic part -2*w0*s0^2 - 2*w1*s1^2
+ disc = -16*w0*w1
+  l2*other = 8*w0^2 + 16*w0*w1 + 8*w1^2
+EN-R2-C4 VERDICT: each wall node is a nondegenerate quadratic singularity of its factor, the other factor is a unit (8 l2), so the bidouble cover has two A1 sheets exchanged by delta
+EN-R2 CORE C CHARTS DONE

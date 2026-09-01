@@ -1,0 +1,38 @@
+EN-R18-K4H START
+EN-R18-K4H weight ( 2 , 3 , 9 ) D = 4480  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 2 , 3 , 9 ) D = 4480  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 2 , 3 , 9 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 5 , 2 , 4 ) D = -231  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 5 , 2 , 4 ) D = -231  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 5 , 2 , 4 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 1 , 2 , 5 ) D = 384  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  true  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 1 , 2 , 5 ) D = 384  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  true  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 1 , 2 , 5 ) VERDICT: iso both orderings  true  ; displayed formula  true  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 3 , 1 , 7 ) D = 1485  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 3 , 1 , 7 ) D = 1485  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 3 , 1 , 7 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 2 , 7 , 3 ) D = 1152  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 2 , 7 , 3 ) D = 1152  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 2 , 7 , 3 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 4 , 9 , 7 ) D = -2880  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 4 , 9 , 7 ) D = -2880  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 4 , 9 , 7 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 1 , -3 , 7 ) D = 1485  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  true  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 1 , -3 , 7 ) D = 1485  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  true  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 1 , -3 , 7 ) VERDICT: iso both orderings  true  ; displayed formula  true  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 11 , 4 , 3 ) D = 8640  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 11 , 4 , 3 ) D = 8640  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 11 , 4 , 3 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 1 , 2 , 5 ) D = 384  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  true  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 1 , 2 , 5 ) D = 384  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  true  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 1 , 2 , 5 ) VERDICT: iso both orderings  true  ; displayed formula  true  ; homogeneous formula  true  ; 2-torsion form ok  true
+EN-R18-K4H weight ( 2 , 4 , 10 ) D = 6144  ordering  [ 1, 2 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 2 , 4 , 10 ) D = 6144  ordering  [ 2, 1 ] : D1-model iso a=m^2A,b=m^4B:  true  ; m == +-3i(l1/l0)^2(1-al)(x+i)^2 [r17 displayed]:  false  ; m == +-3i l1^2/l0 (1-al)(x+i)^2 [homogeneous]:  true
+EN-R18-K4H weight ( 2 , 4 , 10 ) VERDICT: iso both orderings  true  ; displayed formula  false  ; homogeneous formula  true  ; 2-torsion form ok  true
+
+In file "jobs/en_r18_k4_pilot_v2.m", line 75, column 12:
+>>   sa := a2 eq 4*a1; sb := b2 eq 16*b1;
+              ^
+Runtime error: Arguments are not compatible
+Argument types given: FldFunRatUElt[FldNum[FldNum[FldRat]]], FldFunRatUElt[FldNum[FldNum[FldRat]]]
+

@@ -1,0 +1,21 @@
+# en_r10_torsion_glue — index-2 overlattice N = L + Z·P₂ from the generic 2-torsion section (r10, 2026-08-26; v4 r11, 2026-08-27, E-R11-5; Sage 10.8 on logos, single leg [MC])
+Purpose: control for GPT R9 §9 (det N = −16, Smith invariants (2,2,2,2), discriminant form u(2)⊕u(2)), after Corollary D1-geom (E-R10-3) proved that the
+generic torsion is Z/2 with the 2-torsion section meeting Θ₄ at both I₈ and P̄·Ō = 0. Input: the Gram matrix of en_r5_lattice18 (basis O, F, C₁..C₇, D₁..D₇, T, S;
+det −64). P₂ = O + 2F − ½ Σ_j c_j (C_j + D_j), (c_j) = (1,2,3,4,3,2,1) = 8·(A₇⁻¹)_{4,j} (Schütt–Shioda §11.8, (A_n⁻¹)_{i,j} = i(n−j)/n for i ≤ j).
+Predicates (all true in the log): P₂² = −2 (Cor. 6.9, P̄² = −χ), P₂·F = 1, P₂·O = 0, P₂·C₄ = P₂·D₄ = 1, other fibre components 0, P₂·T = P₂·S = 0 (divisor intersection numbers computed from the displayed relation and the component indices — not the Shioda-pairing orthogonality of torsion, which is a different statement; wording of v3 corrected in v4, GPT R10 §9.4), 2P₂ ∈ L, P₂ ∉ L;
+Z-basis of N = L basis with C₁ replaced by P₂ (C₁ = −2P₂ + 2O + 4F − …, checked); N integral, even, det −16, [N:L] = 2, Smith (2,2,2,2), A_N ≅ (Z/2)⁴,
+10 isotropic elements of 16. **v4 (r11): q_N ≅ u(2)⊕u(2) PROVED [MC]** — all 16 classes of A_N = N^∨/N lie in ½N, q takes values in {0,1} ⊂ Q/2Z (δ = 0), and two hyperbolic bases are exhibited: A (found by search in r11, exploration/r11_qN/r11_qN_rederive_v2.sage, blind before GPT R10 was read): e₁ = ½(P₂+C₅+C₇+D₁+D₃+D₅+D₇+S), f₁ = ½(O+D₁+D₃+S), e₂ = ½(D₁+D₃+D₅+D₇), f₂ = ½(C₃+C₅+C₇+D₁+D₅+D₇+T+S); B (GPT R10 §5): e₁ = ½(P₂+C₅+C₇+S), f₁ = ½(O+D₅+D₇+S), e₂ = ½(D₁+D₃+D₅+D₇), f₂ = ½(O+P₂+C₃+D₃+D₅+D₇+T+S); each has q = 0 on all four, b(e_i,f_i) = ½, other pairings 0, and spans A_N. Negative control: A_L = (Z/2)²⊕(Z/4)² is not 2-elementary. (v3 recorded the form as 'consistent, δ not tested'.)
+Negative control: gluing at the wrong component m = 2 gives P² = −1 (not a section class).
+Why the intersection numbers prove relation (T) (GPT R9 item 33): a torsion section's class lies in T′ ⊂ T ⊗ Q (Schütt–Shioda Lemma 7.1), T = ⟨O, F, C_j, D_j⟩ is
+nondegenerate (det ±64 ≠ 0 on the 16-class sublattice), so the class is determined by its intersection numbers with O, F, C_j, D_j; these are P̄₂·Ō = 0 (Corollary D1-geom),
+P̄₂·F = 1, P̄₂·C₄ = P̄₂·D₄ = 1, all others 0 (components Θ₄) — and the displayed P̄₂ has exactly these numbers [MC].
+History: v4 = v3 + q_N section + P₂·T/P₂·S wording (E-R11-5; v3 script/log kept here for CLAIMS_R10). v1 replaced O by P₂ in the basis — wrong (O then leaves the span; index 1, Smith (2,2,4,4)); v2 corrected the basis; v3 = v2 with the isotropic-count
+comment corrected (v(2)⊕v(2) ≅ u(2)⊕u(2); the contrasting form is u(2)⊕v(2)). v1/v2 scripts and logs in exploration/r10_glue/.
+Not claimed: that N = NS(X̃_η̄) (needs the free-MW saturation d = 1, UNDERFLOW (z)); that T(X̃_η̄) ≅ U(2)²; anything about the Kummer identification.
+Status: [MC×2] from r13 (E-R13-6): Sage v4 (logos) + Magma second leg `en_r10_torsion_glue_magma_v2.m/.log` (A9, Magma V2.29-7, 2026-08-27, claude.ai direct), rebuilt from the
+intersection data of Lemma D2-Sh only (no Sage data): same 18-class basis, P̄₂ = glue(4), N = L + Z P̄₂ (C₁ replaced by P̄₂), det/index/Smith/A_N (16 classes via the Smith normal form of
+the Gram matrix, canonical-class count), q-values {0, 1} in Q/2Z (δ = 0), 10 isotropic classes, an explicit hyperbolic basis of A_N (pairing matrix u(2) ⊕ u(2), span 16) found by search,
+negative controls (m = 2 glue P·P = −1; A_L invariants (2,2,4,4); planted S on D₃ instead of D₄ ⇒ P̄₂·S = 1/2 non-integral). 24 predicate lines, anchor EN-R10-GLUE-MG, all true, 0 false.
+v1 (exploration/r13_torsion_glue_magma/) failed on an 80-column line wrap of the anchor lines (no SetColumns(0)) and a matrix-shape error in the dual pairing; v2 fixed both. The
+hyperbolic basis found by Magma differs from the two Sage bases (a different search order); the isometry class u(2) ⊕ u(2) is what is compared. An independent re-derivation script of
+the r11 form computation is in exploration/r11_qN/. History: GPT R10 §5 called the second leg not required; our E-R5-4 rule applies once A_N, q_N become inputs (NS–T lane, r13).

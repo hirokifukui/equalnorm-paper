@@ -1,0 +1,6 @@
+EN-R18-M2DP j1+j2, j1 j2 rational in (x0, x2): True
+EN-R18-M2DP (s1, s2) = (1234567/89, -98765/43): fibre dim 0, length 36, reduced True, misses the transposition fixed loci True
+EN-R18-M2DP (s1, s2) = (31415926/271, 2718281/113): fibre dim 0, length 36, reduced True, misses the transposition fixed loci True
+EN-R18-M2DP (s1, s2) = (-7777777/1009, 5555555/2003): fibre dim 0, length 36, reduced True, misses the transposition fixed loci True
+EN-R18-M2DP VERDICT: at three rational points, fibre of length 36, reduced, S3 free (degree 36 / 6): True
+EN-R18-M2DP DONE

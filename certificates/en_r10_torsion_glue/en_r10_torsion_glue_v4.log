@@ -1,0 +1,28 @@
+EN-R10-GLUE L det = -64  == -64: True
+EN-R10-GLUE P2 coefficients on C1..C7: [-1/2, -1, -3/2, -2, -3/2, -1, -1/2]  == -1/2*(1,2,3,4,3,2,1): True
+EN-R10-GLUE P2 P2.P2 == -2 : True
+EN-R10-GLUE P2 P2.F == 1 : True
+EN-R10-GLUE P2 P2.O == 0 : True
+EN-R10-GLUE P2 P2.C4 == 1 and P2.D4 == 1 : True
+EN-R10-GLUE P2 P2.Cj == 0 and P2.Dj == 0 for j != 4 : True
+EN-R10-GLUE P2 P2.T == 0 and P2.S == 0 (divisor intersection numbers from the displayed relation and the component indices T on Theta_2, S on Theta_0/Theta_4; NOT the Shioda pairing) : True
+EN-R10-GLUE P2 P2 not in L (a denominator 2) : True
+EN-R10-GLUE P2 2*P2 in L : True
+EN-R10-GLUE C1 = -2 P2 + 2 O + 4 F - (2C2+3C3+4C4+3C5+2C6+C7) - (D1+2D2+3D3+4D4+3D5+2D6+D7): True
+EN-R10-GLUE N integral Gram: True
+EN-R10-GLUE N even: True
+EN-R10-GLUE det N = -16  == -16: True  index [N:L] = 2
+EN-R10-GLUE Smith invariants of N (entries != 1): [2, 2, 2, 2]  == [2,2,2,2]: True
+EN-R10-GLUE discriminant group invariants: (2, 2, 2, 2)
+EN-R10-GLUE #isotropic elements of A_N (q = 0 in Q/2Z): 10  (u(2)+u(2) = v(2)+v(2): 10 of 16; u(2)+v(2): 6 of 16; parity delta not tested) == 10: True
+EN-R11-QN #classes of A_N = 16  == 16: True  all classes in (1/2)N: True
+EN-R11-QN q-values on A_N (Q/2Z): [0, 1]  all integral => delta = 0: True
+EN-R11-QN #isotropic = 10  == 10: True
+EN-R11-QN basis A (r11 search): classes in N^vee: True  q(e1,f1,e2,f2) = [0, 0, 0, 0]  == [0,0,0,0]: True
+EN-R11-QN basis A (r11 search): pairing matrix == hyperbolic u(2)+u(2) form [[0,1/2],[1/2,0]]^2: True  span size = 16  == 16: True
+EN-R11-QN basis B (GPT R10 sec 5): classes in N^vee: True  q(e1,f1,e2,f2) = [0, 0, 0, 0]  == [0,0,0,0]: True
+EN-R11-QN basis B (GPT R10 sec 5): pairing matrix == hyperbolic u(2)+u(2) form [[0,1/2],[1/2,0]]^2: True  span size = 16  == 16: True
+EN-R11-QN q_N isometric to u(2)+u(2) (delta = 0, hyperbolic basis of A_N exhibited): True
+EN-R11-QN NEGCTRL A_L invariants: (2, 2, 4, 4)  != (2,2,2,2): True
+EN-R10-GLUE NEGCTRL m=2 glue: P.P = -1  != -2 (not the class of a torsion section): True
+EN-R10-GLUE DONE

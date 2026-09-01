@@ -1,0 +1,30 @@
+EN-R18-MS M1 coefficient map [w1 : w0-w1-w2 : w2] = [1 : -(al+be) : al be]: True ; inverse [A+B+C : A : C] = w: True
+EN-R18-MS M1 w1 z^2 + (w0-w1-w2) z + w2 = w1 (z-al)(z-be): True ; disc = w1^2 (al-be)^2: True
+EN-R18-MS M1 (w0-w1-w2)^2 - 4 w1 w2 = D_lambda under w_i = l_i^2: True
+EN-R18-MS M2 (w0 w2) <-> t -> 1-t: True
+EN-R18-MS M2 (w1 w2) <-> t -> 1/t: True
+EN-R18-MS M2 (w0 w1) <-> t -> t/(t-1): True
+EN-R18-MS M2 [w0:w1:w2]->[w1:w2:w0] <-> t -> (t-1)/t: True
+EN-R18-MS M2 [w0:w1:w2]->[w2:w0:w1] <-> t -> 1/(1-t): True
+EN-R18-MS M2 VERDICT: all five permutation/anharmonic correspondences hold: True
+EN-R18-MS M3 graph be = a lies exactly on ['disc'] (expected disc): True
+EN-R18-MS M3 graph be = -a + 1 lies exactly on ['w0=w2'] (expected w0=w2): True
+EN-R18-MS M3 graph be = 1/a lies exactly on ['w1=w2'] (expected w1=w2): True
+EN-R18-MS M3 graph be = a/(a - 1) lies exactly on ['w0=w1'] (expected w0=w1): True
+EN-R18-MS M3 graph be = (-1)/(a - 1) lies exactly on ['conic'] (expected conic): True
+EN-R18-MS M3 graph be = (a - 1)/a lies exactly on ['conic'] (expected conic): True
+EN-R18-MS M3 (j(al)-j(be))^2 = 2^16 disc prod(w_i-w_j)^2 (sum w_i w_j)^2 / (w0w1w2)^4 under (M): True ; j(al) j(be) = 2^16 (sum w_i^2 - sum w_i w_j)^3/(w0w1w2)^2: True
+EN-R18-MS M3 VERDICT six graphs: True
+EN-R18-MS M3 j1+j2, j1 j2 rational in w (no r-component): True ; j1 j2 in w agrees with K3(b): True
+EN-R18-MS M3 j on line w1=w2 non-constant: True (j = (256*s^3 - 768*s^2 + 768*s - 256)/s ; j(9,1,1) = 2^17/9: True ; j(1,1,1) = 0: True) ; w0=w2: True ; w0=w1: True
+EN-R18-MS M3 conic point and parametrisation: on the conic: True
+EN-R18-MS M3 j on the conic non-constant: True ; degree in the parameter: 6
+EN-R18-MS M3 on the discriminant conic (al = be = t): j = j(t): True ; j(t = 3/2) = 21952/9: True
+EN-R18-MS K4 identity a = m^2 A, b = m^4 B: True
+EN-R18-MS K4 identity: irreducible denominator factors of xi, a, b, al, u, A, B, m: ['l0', 'l1', 'x + i']
+EN-R18-MS K4 identity specialises to w0=w1 (no denominator factor shares a component): True
+EN-R18-MS K4 identity specialises to w0=w2 (no denominator factor shares a component): True
+EN-R18-MS K4 identity specialises to w1=w2 (no denominator factor shares a component): True
+EN-R18-MS K4 identity specialises to conic (no denominator factor shares a component): True
+EN-R18-MS K4 identity specialises to walls (D) (no denominator factor shares a component): True
+EN-R18-MS DONE

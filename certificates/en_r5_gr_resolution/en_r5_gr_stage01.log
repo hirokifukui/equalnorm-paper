@@ -1,0 +1,200 @@
+Magma V2.29-7     Tue Aug 25 2026 22:19:47 on A9Mega   [Seed = 666952523]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r5_gr_stage01.m"
+EN-R5-GR START stage 0-1
+EN-R5-GR deg I = 8  deg J = 12  (expect <= 8, <= 12)
+EN-R5-GR Disc(Weierstrass) == 2^4*3^9*(4I^3-J^2): true
+EN-R5-GR (4I^3-J^2) divisible by 110592*l1^4*l2^4*(x^2+1)^8: true
+EN-R5-GR residual degree: 8  factorisation over Q: [
+<$.1^2 - 1/2*$.1 + 1, 1>,
+<$.1^2 - 1/5*$.1 + 1, 1>,
+<$.1^2 + 1/5*$.1 + 1, 1>,
+<$.1^2 + 1/2*$.1 + 1, 1>
+]
+EN-R5-GR residual mod 13 factorisation: [
+<$.1^2 + 5*$.1 + 1, 1>,
+<$.1^2 + 6*$.1 + 1, 1>,
+<$.1^2 + 7*$.1 + 1, 1>,
+<$.1^2 + 8*$.1 + 1, 1>
+]
+EN-R5-GR residual squarefree over Q: true  squarefree mod 13: true
+EN-R5-GR Res(residual, x^2+1) mod 13 nonzero: true
+EN-R5-GR leading coeff of Disc mod 13 nonzero: true   deg Disc = 24  (24 => fibre at infinity good)
+EN-R5-GR content of A4, A6 : 432 3456  I(x), J(x) mod 13 at x^2+1=0: I(5)= 9  J(5)= 2  (I(5) must be a unit: v(c4)=0)
+EN-R5-GR gcd(A4 mod (x^2+1), x^2+1) is a constant: true
+EN-R5-GR A4*invA4 == 1 mod (x^2+1): true
+EN-R5-GR c(x) = X-coordinate of the node on x^2+1=0: -48
+  13-integral: true
+EN-R5-GR cubic(c)=0 and cubic'(c)=0 on Sigma: true true
+EN-R5-GR denominator of c(x): 1
+EN-R5-GR  stage0 chart(x,X,Y) char0  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage0 chart(x,X,Y) char0  singular locus radical components: [
+Ideal of Polynomial ring of rank 3 over Rational Field
+Order: Lexicographical
+Variables: $.1, $.2, $.3
+Basis:
+[
+$.1 + 48,
+$.2,
+$.3^2 + 1
+]
+]
+EN-R5-GR  stage0 chart(x,X,Y) char13  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage0 chart(x,X,Y) char13  singular locus radical components: [
+Ideal of Polynomial ring of rank 3 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 8
+],
+Ideal of Polynomial ring of rank 3 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 5
+]
+]
+EN-R5-GR  stage0 chart(x,X,Z;Y=1) char0  dim(S)= 2  singular subscheme dim= -1
+EN-R5-GR  stage0 chart(x,X,Z;Y=1) char13  dim(S)= 2  singular subscheme dim= -1
+EN-R5-GR Disc at infinity (w=0) mod 13: 3  (nonzero => smooth fibre at infinity in both chars)
+EN-R5-GR  stage0 chart(w,X,Y) char0  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage0 chart(w,X,Y) char0  singular locus radical components: [
+Ideal of Polynomial ring of rank 3 over Rational Field
+Order: Lexicographical
+Variables: $.1, $.2, $.3
+Basis:
+[
+$.1 + 48,
+$.2,
+$.3^2 + 1
+]
+]
+EN-R5-GR  stage0 chart(w,X,Y) char13  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage0 chart(w,X,Y) char13  singular locus radical components: [
+Ideal of Polynomial ring of rank 3 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 8
+],
+Ideal of Polynomial ring of rank 3 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 5
+]
+]
+EN-R5-GR  stage0 chart(w,X,Z;Y=1) char0  dim(S)= 2  singular subscheme dim= -1
+EN-R5-GR  stage0 chart(w,X,Z;Y=1) char13  dim(S)= 2  singular subscheme dim= -1
+EN-R5-GR Sigma_1 generators: [
+xx^2 + 1,
+X + 48,
+Y
+]
+EN-R5-GR W in Sigma_1 (over Z): true   W in Sigma_1 over Q: false
+EN-R5-GR stage1 chart 1  (divisor g_ 1 ) strict transform #gens= 15  time 0.000
+EN-R5-GR stage1 chart 1  (J:13)==J (13 nonzerodivisor on the chart ring): true
+EN-R5-GR  stage1 chart1 char0  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage1 chart1 char0  singular locus radical components: [
+Ideal of Polynomial ring of rank 5 over Rational Field
+Order: Lexicographical
+Variables: $.1, $.2, $.3, $.4, $.5
+Basis:
+[
+$.1 + 48,
+$.2,
+$.3^2 + 1,
+$.4 - 48,
+$.5
+]
+]
+EN-R5-GR  stage1 chart1 char13  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage1 chart1 char13  singular locus radical components: [
+Ideal of Polynomial ring of rank 5 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3, $.4, $.5
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 8,
+$.4 + 4,
+$.5
+],
+Ideal of Polynomial ring of rank 5 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3, $.4, $.5
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 5,
+$.4 + 4,
+$.5
+]
+]
+EN-R5-GR stage1 chart 1  reduction of flat model == blow-up of special fibre (vL04 pS cap I^n = pI^n): true
+EN-R5-GR stage1 chart 2  (divisor g_ 2 ) strict transform #gens= 7  time 0.040
+EN-R5-GR stage1 chart 2  (J:13)==J (13 nonzerodivisor on the chart ring): true
+EN-R5-GR  stage1 chart2 char0  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage1 chart2 char0  singular locus radical components: [
+Ideal of Polynomial ring of rank 5 over Rational Field
+Order: Lexicographical
+Variables: $.1, $.2, $.3, $.4, $.5
+Basis:
+[
+$.1 + 48,
+$.2,
+$.3^2 + 1,
+$.4 - 1/48,
+$.5
+]
+]
+EN-R5-GR  stage1 chart2 char13  dim(S)= 2  singular subscheme dim= 0
+EN-R5-GR  stage1 chart2 char13  singular locus radical components: [
+Ideal of Polynomial ring of rank 5 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3, $.4, $.5
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 8,
+$.4 + 10,
+$.5
+],
+Ideal of Polynomial ring of rank 5 over GF(13)
+Order: Lexicographical
+Variables: $.1, $.2, $.3, $.4, $.5
+Basis:
+[
+$.1 + 9,
+$.2,
+$.3 + 5,
+$.4 + 10,
+$.5
+]
+]
+EN-R5-GR stage1 chart 2  reduction of flat model == blow-up of special fibre (vL04 pS cap I^n = pI^n): true
+EN-R5-GR stage1 chart 3  (divisor g_ 3 ) strict transform #gens= 7  time 0.060
+EN-R5-GR stage1 chart 3  (J:13)==J (13 nonzerodivisor on the chart ring): true
+EN-R5-GR  stage1 chart3 char0  dim(S)= 2  singular subscheme dim= -1
+EN-R5-GR  stage1 chart3 char13  dim(S)= 2  singular subscheme dim= -1
+EN-R5-GR stage1 chart 3  reduction of flat model == blow-up of special fibre (vL04 pS cap I^n = pI^n): true
+EN-R5-GR total time 0.070
+EN-R5-GR STAGE01 DONE
+
+Total time: 0.080 seconds, Total memory usage: 32.09MB

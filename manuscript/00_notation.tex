@@ -1,0 +1,40 @@
+\section{Setting and notation}\label{sec:notation}
+% Source: core/CORE_A.md (Setting), core/CORE_B.md (Setting), core/CORE_C_STATEMENT_v2.md (two base fields, GPT R2 item 4), STATUS.yaml fibration_vocabulary.
+Let $\lambda=(\lambda_0,\lambda_1,\lambda_2)\in(\Q^\times)^3$ (\emph{fixed weight}) or algebraically independent over $\Q$ (\emph{generic weight}).
+On $\PP^1\times\PP^1$ with affine coordinates $(x,y)=(x_0,x_1)$ put
+\begin{gather*} P=\lambda_0x(1+y^2)+\lambda_1y(1+x^2),\qquad Q=\lambda_2(1+x^2)(1+y^2),\\ D_\pm=Q\pm2P,\qquad \Delta_\lambda=D_+D_-. \end{gather*}
+The \emph{walls} are $W_{e_0,e_1}=\{\lambda_2=e_0\lambda_0+e_1\lambda_1\}$, $e_i\in\{\pm1\}$; the \emph{pair locus} is $\{\lambda_1=\pm\lambda_2\}$.
+$X_\lambda\colon Z^2=\Delta_\lambda$ is the double cover of $\PP^1\times\PP^1$ branched along $B_\lambda=D_+\cup D_-$, $\widetilde X_\lambda$ its minimal resolution.
+
+\textbf{Base fields (stated separately throughout).} Fixed fibre: $F_0:=\Q(i)(x_0,x_1)$ (constant field $\Q(i)$), $K:=F_0(Z)$.
+Generic parameter: $F_0^{\rm gen}:=\Q(i)(\lambda)(x_0,x_1)$, $K^{\rm gen}:=F_0^{\rm gen}(Z)$. Every statement below says which one it uses.
+
+\textbf{Fibration vocabulary.} The projections $x_i$ are \emph{elliptic} fibrations over $\Q(i)$ (sections at $x_j=\pm i$, $Z=\pm2\lambda_j(1+x_i^2)$, all weights)
+and \emph{genus-one} fibrations over $\Q$ (2-multisection $\{x_j=\pm i\}$). The base-$x_0$ fibration is $t\mapsto\Delta_\lambda(x,t)$, $t=x_1$, a quartic in $t$,
+with origin $O=(i,+2\lambda_1(1+x^2))$ and the \emph{universal section} $T=(i,-2\lambda_1(1+x^2))$ over $\Q(i)(x)$; its relative Jacobian is
+$J_{\lambda}\colon Y^2=X^3-27IX-27J$. Canonical heights $\hh$ and the height pairing $\langle\,,\rangle$ are those of the elliptic surface (Sch\"utt--Shioda \cite[\S11]{SS10}).
+
+\textbf{Claim tags} (also in the theorem-to-artifact map of the deposited artifact): [P] proved; [MC] machine-checked exact in one checker; [MC$\times$2] the same exact statement in two independent implementations; [LEAN] Lean kernel; [MC-TEST] finite-panel evidence, not a
+theorem.
+
+\textbf{A classical lemma, proved from the cited sources.} The classical sources \cite{Reid96}, \cite{Stacks}, \cite{vL04}, \cite{MP12}, \cite{SS10} are cited in full, with the statements read verbatim, on the deposited artifact; the one fact
+that is used as a birational \emph{map} statement and is available in the literature only as a \emph{morphism} statement (\cite[Def.~3.5, Thm.~3.6]{vL04}) or as a remark (\cite[C.2]{Reid96}) is proved here.
+\emph{Convention.} A surface over a field $k_0$ is a smooth projective geometrically integral $k_0$-scheme of dimension $2$; all schemes are of finite type over a field and all morphisms between them are of finite type and quasi-compact.
+\begin{lemma}[Lemma 0.1: birational maps between surfaces with nef canonical class]\label{lem:min}
+Let $k$ be an algebraically closed field, $S,S'$ smooth projective surfaces over $k$ with $K_S$, $K_{S'}$ nef, and $\varphi\colon S\dashrightarrow S'$ a birational map. Then $\varphi$ is an isomorphism.
+Consequently (a) two smooth projective surfaces over $k$ with trivial canonical class and $k$-isomorphic function fields are isomorphic, and (b) a birational map of smooth projective surfaces over any
+field $k_0$ whose geometric canonical classes are nef is an isomorphism over $k_0$.
+\end{lemma}
+\begin{proof}
+We use: (F1) the blow-up of a point has exceptional curve $E\cong\PP^1$, $E^2=-1$ \cite[1.10]{Reid96}; (F2) adjunction $2g-2=(K+C)\cdot C$ \cite[A.11]{Reid96}, so $K\cdot E=-1$ for a $(-1)$-curve;
+(F3) resolution of indeterminacies by a composite of blow-ups and factorisation of birational morphisms of smooth projective surfaces into blow-ups \cite[C.2.2(a),(b)]{Reid96}; (F4) in the chart
+$y=xv$ of the blow-up, $\sigma^*(dx\wedge dy)=x\,dx\wedge dv$, so $K_{S_1}=\sigma^*K_S+E$ and, for a composite $h$ of blow-ups, $K=h^*K+G$ with $G$ effective, supported on the $h$-exceptional locus;
+(F5) proper with finite fibres (for a morphism of finite type: quasi-finite) $\Rightarrow$ finite \cite[30.21.1]{Stacks}, finite birational onto a normal integral scheme $\Rightarrow$ isomorphism \cite[29.55.8]{Stacks}.
+A birational morphism $S\to S'$ is a composite of $N$ blow-ups (F3); if $N\ge1$ the exceptional curve of the first blow-down is a $(-1)$-curve on $S$ with $K_S\cdot E=-1<0$, contradicting nefness; so $N=0$.
+For a birational map, let $g\colon W\to S$ be a composite of $n$ blow-ups, $n$ minimal, with $\psi:=\varphi\circ g$ a morphism (F3). If $n\ge1$, let $\sigma\colon W\to W_1$ be the last blow-up, $E$ its
+exceptional curve, $q=\sigma(E)$. By (F3),(F4) $K_W=\psi^*K_{S'}+G'$ with $G'$ effective $\psi$-exceptional; $K_W\cdot E=-1$ and $\psi^*K_{S'}\cdot E=K_{S'}\cdot\psi_*E\ge0$, so $G'\cdot E<0$ and $E$ is a
+component of $G'$: $\psi(E)$ is a point $p'$. Let $\Gamma\subset W_1\times S'$ be the scheme-theoretic image of $(\sigma,\psi)$ (integral, $W$ being proper and integral) and $p\colon\Gamma\to W_1$ the projection: projective, hence proper and of finite type, an isomorphism over $W_1\setminus\{q\}$,
+with $p^{-1}(q)=\{(q,p')\}$ a finite fibre, so $p$ is quasi-finite; by (F5) $p$ is finite, hence an isomorphism, so $\varphi\circ g_1=\mathrm{pr}_2\circ p^{-1}$ is a morphism for the composite $g_1\colon W_1\to S$ of $n-1$ blow-ups, contradicting minimality. Hence
+$n=0$. (a) is the case $K=0$. (b): the scheme-theoretic image $\Gamma$ of the (quasi-compact) graph morphism of $\varphi$ commutes with the flat base change to $\bar k_0$ \cite[29.26.16]{Stacks}, whose projections are isomorphisms by the lemma, and
+``isomorphism'' is fpqc local on the base \cite[35.23.19]{Stacks}. \devtag{[P-draft, FROZEN r10; markdown proof core/CORE\_0\_preliminaries.md]}
+\end{proof}

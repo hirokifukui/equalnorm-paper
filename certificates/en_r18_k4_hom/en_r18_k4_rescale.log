@@ -1,0 +1,14 @@
+EN-R18-K4R START
+EN-R18-K4R weight  [ 1, 2, 5 ]  c =  2 : a(cl) = c^2 a(l):  true  ; b(cl) = c^4 b(l):  true  ; unique 2-torsion root both:  true
+EN-R18-K4R weight  [ 1, 2, 5 ]  c =  2  ordering  [ 1, 2 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 1, 2, 5 ]  c =  2  ordering  [ 2, 1 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 3, 1, 7 ]  c =  2 : a(cl) = c^2 a(l):  true  ; b(cl) = c^4 b(l):  true  ; unique 2-torsion root both:  true
+EN-R18-K4R weight  [ 3, 1, 7 ]  c =  2  ordering  [ 1, 2 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 3, 1, 7 ]  c =  2  ordering  [ 2, 1 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 1, 3, 7 ]  c =  3 : a(cl) = c^2 a(l):  true  ; b(cl) = c^4 b(l):  true  ; unique 2-torsion root both:  true
+EN-R18-K4R weight  [ 1, 3, 7 ]  c =  3  ordering  [ 1, 2 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 1, 3, 7 ]  c =  3  ordering  [ 2, 1 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 2, 5, 11 ]  c =  5 : a(cl) = c^2 a(l):  true  ; b(cl) = c^4 b(l):  true  ; unique 2-torsion root both:  true
+EN-R18-K4R weight  [ 2, 5, 11 ]  c =  5  ordering  [ 1, 2 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R weight  [ 2, 5, 11 ]  c =  5  ordering  [ 2, 1 ] : iso(l)  true  iso(cl)  true  ; m(cl) = +- c m(l) [expect true]:  true  ; m(cl) = +- m(l) [expect false]:  false  ; homogeneous closed form at l and cl:  true
+EN-R18-K4R DONE

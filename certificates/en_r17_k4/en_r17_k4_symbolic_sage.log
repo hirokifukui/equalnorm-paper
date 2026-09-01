@@ -1,0 +1,13 @@
+EN-R17-K4SS sqrt(D)^2 == D in the hand-made quadratic extension: True
+EN-R17-K4SS cubic X^3 - 27 I X - 27 J over Q(i)(m1,m2,x): factor degrees [1, 2] ; exactly one linear factor (T2): True
+EN-R17-K4SS 2-torsion form: xi is a root: True ; j preserved: True
+EN-R17-K4SS disc q_lambda == D: True
+EN-R17-K4SS both roots satisfy q_lambda: True
+EN-R17-K4SS ordering (0, 1) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True
+EN-R17-K4SS ordering (0, 1) scale c x2, m x1: invariant b/a^2 = B/A^2: False ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R17-K4SS ordering (0, 1) scale c x1, m x2: invariant b/a^2 = B/A^2: True ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R17-K4SS ordering (1, 0) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True
+EN-R17-K4SS ordering (1, 0) scale c x2, m x1: invariant b/a^2 = B/A^2: False ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R17-K4SS ordering (1, 0) scale c x1, m x2: invariant b/a^2 = B/A^2: True ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R17-K4SS VERDICT: generic weight, both orderings, with the closed-form m = 3 i (l1/l0)^2 (1 - al)(x + i)^2: invariant, a = m^2 A, b = m^4 B, both directions: True ; planted controls (c -> 2c, m -> 2m) pass 0 (expect 0)
+EN-R17-K4SS DONE

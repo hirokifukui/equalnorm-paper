@@ -1,0 +1,6 @@
+0ba47bddfa5a089c41d4a78ba1653496  en_r4_shioda_exact.m
+50e9c8c6304456eb6184017be4009a50  en_r4_shioda_exact.log
+8eec073210a64d4a84db7e368f2460b1  en_r4_shioda_exact.meta
+e475306ade094b74b64c50b09665826f  en_r4_shioda_sage.sage
+e1dfe2aa44e58220ce2c544e259e2b3e  en_r4_shioda_sage.log
+f019104ef0f18c26d04e6ec77423075f  README.md

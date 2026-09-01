@@ -1,0 +1,32 @@
+EN-R3-TOR START
+EN-R3-TOR pair [ 3, 1, 1 ]
+ x0= 2  good fibre: true  order(T)= 4  TorsionSubgroup(E/Q(i)) invariants: [ 4 ]
+ #= 4
+EN-R3-TOR pair [ 3, 1, 1 ]
+ x0= 3  good fibre: true  order(T)= 4  TorsionSubgroup(E/Q(i)) invariants: [ 8 ]
+ #= 8
+EN-R3-TOR pair [ 3, 1, 1 ]
+ x0= 5  good fibre: true  order(T)= 4  TorsionSubgroup(E/Q(i)) invariants: [ 4 ]
+ #= 4
+EN-R3-TOR pair [ 3, 1, -1 ]
+ x0= 2  good fibre: true  order(T)= 4  TorsionSubgroup(E/Q(i)) invariants: [ 4 ]
+ #= 4
+EN-R3-TOR pair [ 3, 1, -1 ]
+ x0= 3  good fibre: true  order(T)= 4  TorsionSubgroup(E/Q(i)) invariants: [ 8 ]
+ #= 8
+EN-R3-TOR pair [ 3, 1, -1 ]
+ x0= 5  good fibre: true  order(T)= 4  TorsionSubgroup(E/Q(i)) invariants: [ 4 ]
+ #= 4
+EN-R3-TOR wall (1,2,3): S=(1/x, (x^2+1)H_0/x^2) on curve: true
+EN-R3-TOR wall (1,2,3) over Q(i)(x): k*(S-T) == O for k=1..4: [ false, false, false, true ]
+  2T == O: false   4T == O: false
+EN-R3-TOR wall (1,2,3) over Q(i)(x): (S-T) generates Z/4 iff [false,false,false,true]
+EN-R3-TOR wall [ 2, 1, 3 ]
+ S on curve: true
+EN-R3-TOR wall [ 2, 1, 3 ]
+ k*(S-T) == O for k=1..4: [ false, false, false, true ]
+EN-R3-TOR wall [ 1, 2, -3 ]
+ S on curve: true
+EN-R3-TOR wall [ 1, 2, -3 ]
+ k*(S-T) == O for k=1..4: [ false, false, false, true ]
+EN-R3 PAIR TORSION DONE

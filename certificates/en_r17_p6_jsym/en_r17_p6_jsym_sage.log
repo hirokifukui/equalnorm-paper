@@ -1,0 +1,8 @@
+EN-R17-P6JS j1+j2 equals the closed form: True ; j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4: True
+EN-R17-P6JS disc q_lambda == wall product D_lambda: True
+EN-R17-P6JS (j1-j2)^2 = 65536 * (wall product) * prod_{i<j}(l_i^2 - l_j^2)^2 * (l0^2 l1^2 + l0^2 l2^2 + l1^2 l2^2)^2 / (l0 l1 l2)^8: True
+EN-R17-P6JS (j1-j2)^2 numerator factorisation: (65536) * (-l0 + l1 - l2) * (-l0 + l1 + l2) * (l0 + l1 - l2) * (l0 + l1 + l2) * (-l0 + l1)^2 * (l1 - l2)^2 * (l1 + l2)^2 * (l0 - l2)^2 * (l0 + l2)^2 * (l0 + l1)^2 * (l0^2*l1^2 + l0^2*l2^2 + l1^2*l2^2)^2
+EN-R17-P6JS full S3 x (Z/2)^3 weight symmetry of j1+j2 and j1*j2: True
+EN-R17-P6JS NEGCTRL: (j1-j2)^2 with the hidden quartic replaced by l0^2 l1^2 + l0^2 l2^2 - l1^2 l2^2 (expect False): False
+EN-R17-P6JS specialisations: (1,1,1) j1+j2 = 0, j1 j2 = 0 ; wall (1,2,3) = (2*21952/9, (21952/9)^2): True ; pair (3,1,1) = (2*2^17/9, (2^17/9)^2): True ; (1,3,7): j1+j2 = 8689025024/21609, j1 j2 = 511805482860544/194481
+EN-R17-P6JS DONE

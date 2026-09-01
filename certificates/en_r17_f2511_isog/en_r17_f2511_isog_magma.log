@@ -1,0 +1,14 @@
+Magma V2.29-7     Thu Aug 27 2026 22:04:59 on A9Mega   [Seed = 2422928863]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r17_f2511_isog_magma.m"
+EN-R17-F2511M START
+EN-R17-F2511M  (2,5,11)  bad primes  [ 2, 5, 11 ]  ; separating split primes below 200 (p, a_p(E_al), a_p(E_be), class, class):  [ <31, 8, 0, "-15", "ss">, <47, -8, 0, "-31", "ss">, <61, 10, -6, "-1", "-13">, <67, -12, -4, "-31", "-7">, <101, 10, -6, "-19", "-23">, <103, 0, 8, "ss", "-87">, <107, 12, 4, "-71", "-103">, <137, -6, 10, "-2", "-7">, <157, -14, -22, "-3", "-1">, <163, -4, 20, "-159", "-7">, <179, 20, 12, "-79", "-143">, <181, 2, -6, "-5", "-43">, <193, -14, 2, "-1", "-3">, <199, -16, 8, "-15", "-183"> ]
+EN-R17-F2511M  (2,5,11)  VERDICT: E_al and E_be NOT isogenous over Qbar:  true  ; witnesses  14
+EN-R17-F2511M  (2,5,11)  CONTROLS: isomorphic pair separating primes  0  (expect 0) ; 2-isogenous pair separating primes  0  (expect 0) ; both zero:  true
+EN-R17-F2511M  (1,3,7)  bad primes  [ 2, 3, 7 ]  ; separating split primes below 200 (p, a_p(E_al), a_p(E_be), class, class):  [ <13, -6, 2, "-1", "-3">, <23, 8, 0, "-7", "ss">, <29, -10, -2, "-1", "-7">, <41, 2, -6, "-10", "-2">, <47, -8, 0, "-31", "ss">, <53, 6, -2, "-11", "-13">, <73, 6, -2, "-1", "-2">, <101, -2, 6, "-1", "-23">, <113, -6, 18, "-26", "-2">, <127, -8, 0, "-111", "ss">, <137, 2, -6, "-34", "-2">, <149, -2, 6, "-37", "-35">, <181, 6, -10, "-43", "-39"> ]
+EN-R17-F2511M  (1,3,7)  VERDICT: E_al and E_be NOT isogenous over Qbar:  true  ; witnesses  13
+EN-R17-F2511M  (1,3,7)  CONTROLS: isomorphic pair separating primes  0  (expect 0) ; 2-isogenous pair separating primes  0  (expect 0) ; both zero:  true
+EN-R17-F2511M DONE
+
+Total time: 0.050 seconds, Total memory usage: 32.09MB

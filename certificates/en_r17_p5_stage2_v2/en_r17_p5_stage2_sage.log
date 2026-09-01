@@ -1,0 +1,23 @@
+EN-R17-P5S2S START (Sage second leg of P5 Stage 2; closed-form (al, be, c); K = Q(i))
+EN-R17-P5S2S (1,3,7): disc q_lambda = 1485 ; wall product D_lambda = 1485 ; disc = 4 l1^2 ... check disc/(wall product) is a square in Q: True
+EN-R17-P5S2S (1,3,7): our 2-torsion form built from scratch: deg a = 4/0, deg b = 8/0
+EN-R17-P5S2S (1,3,7) (al,be) = (1/1992*w^3 - 247/996*w + 19/6, -1/1992*w^3 + 247/996*w + 19/6): invariant b/a^2 = B/A^2: True ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: True ; KS->our (m^2X,m^3Y) lands on our curve: True ; our->KS (m^-2X,m^-3Y) lands on KS: True ; compositions identity: True
+EN-R17-P5S2S (1,3,7) NEGCTRL sign of the middle coefficient of A flipped: invariant b/a^2 = B/A^2: False ; a/A square in L(x): False
+EN-R17-P5S2S (1,3,7) NEGCTRL b scaled by 4: invariant b/a^2 = B/A^2: False ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: False ; KS->our (m^2X,m^3Y) lands on our curve: False ; our->KS (m^-2X,m^-3Y) lands on KS: False ; compositions identity: True
+EN-R17-P5S2S (1,3,7) NEGCTRL c -> 2c: invariant b/a^2 = B/A^2: False ; a/A square in L(x): False
+EN-R17-P5S2S (1,3,7) POSCTRL synthetic: KS scaled by m0 = x + 2: invariant b/a^2 = B/A^2: True ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: True ; KS->our (m^2X,m^3Y) lands on our curve: True ; our->KS (m^-2X,m^-3Y) lands on KS: True ; compositions identity: True
+EN-R17-P5S2S (1,3,7) CONTROLS: all three negative controls fail: True ; synthetic positive control recovers m0 up to sign: True
+EN-R17-P5S2S (1,3,7) (al,be) = (-1/1992*w^3 + 247/996*w + 19/6, 1/1992*w^3 - 247/996*w + 19/6): invariant b/a^2 = B/A^2: True ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: True ; KS->our (m^2X,m^3Y) lands on our curve: True ; our->KS (m^-2X,m^-3Y) lands on KS: True ; compositions identity: True
+EN-R17-P5S2S (1,3,7) VERDICT: closed-form pairs verified (invariant, a = m^2 A, b = m^4 B, both directions by substitution): 2 / 2 == 2: True
+EN-R17-P5S2S (2,5,11): disc q_lambda = 8064 ; wall product D_lambda = 8064 ; disc = 4 l1^2 ... check disc/(wall product) is a square in Q: True
+EN-R17-P5S2S (2,5,11): our 2-torsion form built from scratch: deg a = 4/0, deg b = 8/0
+EN-R17-P5S2S (2,5,11) (al,be) = (2/125*w^3 - 82/125*w + 71/25, -2/125*w^3 + 82/125*w + 71/25): invariant b/a^2 = B/A^2: True ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: True ; KS->our (m^2X,m^3Y) lands on our curve: True ; our->KS (m^-2X,m^-3Y) lands on KS: True ; compositions identity: True
+EN-R17-P5S2S (2,5,11) NEGCTRL sign of the middle coefficient of A flipped: invariant b/a^2 = B/A^2: False ; a/A square in L(x): False
+EN-R17-P5S2S (2,5,11) NEGCTRL b scaled by 4: invariant b/a^2 = B/A^2: False ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: False ; KS->our (m^2X,m^3Y) lands on our curve: False ; our->KS (m^-2X,m^-3Y) lands on KS: False ; compositions identity: True
+EN-R17-P5S2S (2,5,11) NEGCTRL c -> 2c: invariant b/a^2 = B/A^2: False ; a/A square in L(x): False
+EN-R17-P5S2S (2,5,11) POSCTRL synthetic: KS scaled by m0 = x + 2: invariant b/a^2 = B/A^2: True ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: True ; KS->our (m^2X,m^3Y) lands on our curve: True ; our->KS (m^-2X,m^-3Y) lands on KS: True ; compositions identity: True
+EN-R17-P5S2S (2,5,11) CONTROLS: all three negative controls fail: True ; synthetic positive control recovers m0 up to sign: True
+EN-R17-P5S2S (2,5,11) (al,be) = (-2/125*w^3 + 82/125*w + 71/25, 2/125*w^3 - 82/125*w + 71/25): invariant b/a^2 = B/A^2: True ; a/A square in L(x): True ; a = m^2 A: True ; b = m^4 B: True ; KS->our (m^2X,m^3Y) lands on our curve: True ; our->KS (m^-2X,m^-3Y) lands on KS: True ; compositions identity: True
+EN-R17-P5S2S (2,5,11) VERDICT: closed-form pairs verified (invariant, a = m^2 A, b = m^4 B, both directions by substitution): 2 / 2 == 2: True
+EN-R17-P5S2S OVERALL: both fibres, both orderings, all controls as expected: True
+EN-R17-P5S2S DONE

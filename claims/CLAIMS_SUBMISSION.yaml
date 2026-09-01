@@ -1,0 +1,1204 @@
+note: 'CLAIMS_SUBMISSION -- r25 (GPT R24 Q90 / P3 item 50, E-R25-9). The submission claim scope: one record per legacy single-leg MCx2 claim of CLAIMS_RELEASE.yaml with a role. role = load-bearing (the theorem proof uses the predicate), control (planted negative control, positive control, self-control, fidelity/sanity line: quality evidence for the certificate, not an input of a theorem), superseded (the predicate was replaced by a later certificate; role_reason names it). Roles set by the r25 regex heuristic carry role_source heuristic-...; a role changed by review must carry role_source reviewed and a non-empty role_reason. Gate (17) counts reachable_pending_load_bearing over this file and refuses release_ready YES while it is positive; pending controls are disclosed but do not block release. GPT R24 sec 6 migration priority: D2-rho / D-sat / NS-T first, then K1 / K4 / M1-M4, then Core A-C, then the magic-square application.'
+round: r27
+counts:
+  total: 194
+  load_bearing: 127
+  control: 49
+  superseded: 18
+  load_bearing_pending: 0
+  control_pending: 27
+records:
+- source_round: R13
+  source_claim_id: GLUEMG_L_DET
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_COEFF
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_SELF
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_F
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_O
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_THETA4
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_OTHER
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_TS
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_NOTINL
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_P2_2INL
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_C1_RELATION
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_N_INTEGRAL
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_N_EVEN
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_N_DET
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_N_SMITH
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_AN_16
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_QN_DELTA0
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_QN_ISOTROPIC
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_QN_HYPERBOLIC
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_QN_PAIRING
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_QN_U2U2
+  certificate: en_r10_torsion_glue
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_NEGCTRL_M2
+  certificate: en_r10_torsion_glue
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_NEGCTRL_AL
+  certificate: en_r10_torsion_glue
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R13
+  source_claim_id: GLUEMG_NEGCTRL_PLANTED
+  certificate: en_r10_torsion_glue
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: planted negative control of the Magma leg
+- source_round: R12
+  source_claim_id: SATSG_FIDELITY_CURVE
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: fidelity/sanity line of the Sage leg, not an input of a theorem
+- source_round: R12
+  source_claim_id: SATSG_INVOLUTION
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: sign-convention fidelity of the from-scratch Sage model, not an input of a theorem (the theorem inputs are the target lines and the verdict)
+- source_round: R12
+  source_claim_id: SATSG_TORSION_KX
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_DUP_FORMULA
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_SELFCTRL_SPLIT
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_SELFCTRL_NONSPLIT
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_SELFCTRL_MIXED
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_FAC
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_T2
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_T2_FAC
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S_FAC
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S_T2
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S_T2_FAC
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S_FAC
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S_T2
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S_T2_FAC
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_VERDICT
+  certificate: en_r11_sat_quartic
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_POSCTRL_2T
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_POSCTRL_2S
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_B6
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_B4
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_B8
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_WRONGTARGET
+  certificate: en_r11_sat_quartic
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: SURJ_OQ72_SAGE
+  certificate: en_r14_embedding_surj
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: SURJ_IMAGE_SAGE
+  certificate: en_r14_embedding_surj
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: SURJ_NC1_SAGE
+  certificate: en_r14_embedding_surj
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: SURJ_OQ72_MAGMA
+  certificate: en_r14_embedding_surj
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: SURJ_IMAGE_MAGMA
+  certificate: en_r14_embedding_surj
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_INV_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_SIG_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_SMITH_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: LF_T_INV_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_T_SIG_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: LF_NEGQ_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_NS_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_T_SAGE
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NC1_SAGE
+  certificate: en_r14_lattice_forms
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: LF_NS_INV_MAGMA
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_SIG_MAGMA
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_T_INV_MAGMA
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NEGQ_MAGMA
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_NS_MAGMA
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_T_MAGMA
+  certificate: en_r14_lattice_forms
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R14
+  source_claim_id: P13C_QUARTIC
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: P13C_SIGN
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: P13C_IRRED
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: P13C_NOZETA
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: P13C_NC_PHI5
+  certificate: en_r14_p13_checker
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R15
+  source_claim_id: P13C_V2_ENUM
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R15
+  source_claim_id: P13C_V2_VERDICT
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R15
+  source_claim_id: P13C_V2_NC_BEQD
+  certificate: en_r14_p13_checker
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R15
+  source_claim_id: P13C_V2_NC_BNED
+  certificate: en_r14_p13_checker
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R16
+  source_claim_id: P13C_V2_ENUM
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R16
+  source_claim_id: P13C_V2_VERDICT
+  certificate: en_r14_p13_checker
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R16
+  source_claim_id: P13C_V2_NC_BEQD
+  certificate: en_r14_p13_checker
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R16
+  source_claim_id: P13C_V2_NC_BNED
+  certificate: en_r14_p13_checker
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R14
+  source_claim_id: PTS_A
+  certificate: en_r14_pair_torsion_sage
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: aggregate summary of six specialisations; replaced by the six per-fibre MCx2 claims PTSA_31P_X2/X3/X5 and PTSA_31M_X2/X3/X5 of CLAIMS_R27 (Sage line k paired with the Magma line under the component header; GPT R26 Q96 item 1)
+- source_round: R14
+  source_claim_id: PTS_B
+  certificate: en_r14_pair_torsion_sage
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: aggregate summary (three walls, T non-torsion, (1,3,7) control); replaced by PTSB_WALL_123/213/12M3 (MCx2), PTSB_T_NOT_4TORS_WALLS (MC-TEST; non-torsion of T on the wall is the human height argument h(T) = 1 from en_r4_shioda_exact) and PTSB_A0_137_NEGCTRL (MC-TEST) of CLAIMS_R27 (GPT R26 Q96 item 2)
+- source_round: R14
+  source_claim_id: PTS_C
+  certificate: en_r14_pair_torsion_sage
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_SAGE_0
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_SAGE_1
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_SAGE_2
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_SAGE_3
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_MAGMA_4
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_MAGMA_5
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_MAGMA_6
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: F2511_MAGMA_7
+  certificate: en_r17_f2511_isog
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_MAGMA_17
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_MAGMA_18
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_MAGMA_19
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_MAGMA_20
+  certificate: en_r17_k4
+  role: superseded
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: the displayed closed form m = +-3i(l1/l0)^2(1-al)(x+i)^2 was read off in the normalisation l0 = 1 and is not homogeneous (E-R18-1); the homogeneous form m = +-3i l1^2/l0 (1-al)(x+i)^2 is certified by en_r18_k4_hom (K4HOM_S_VERDICT / K4HOM_SS_VERDICT, both orderings, l0 indeterminate), whose (H1) lines show the r17 displayed form false at generic weight; the structural predicates of this certificate (invariant, a = m^2 A, b = m^4 B) are not superseded and are paired in the other records
+- source_round: R17
+  source_claim_id: K4S_MAGMA_21
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_MAGMA_22
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_MAGMA_23
+  certificate: en_r17_k4
+  role: superseded
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: the displayed closed form m = +-3i(l1/l0)^2(1-al)(x+i)^2 was read off in the normalisation l0 = 1 and is not homogeneous (E-R18-1); the homogeneous form m = +-3i l1^2/l0 (1-al)(x+i)^2 is certified by en_r18_k4_hom (K4HOM_S_VERDICT / K4HOM_SS_VERDICT, both orderings, l0 indeterminate), whose (H1) lines show the r17 displayed form false at generic weight; the structural predicates of this certificate (invariant, a = m^2 A, b = m^4 B) are not superseded and are paired in the other records
+- source_round: R17
+  source_claim_id: K4S_MAGMA_24
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_SAGE_25
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_SAGE_26
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_SAGE_27
+  certificate: en_r17_k4
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: K4S_SAGE_28
+  certificate: en_r17_k4
+  role: superseded
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: the displayed closed form m = +-3i(l1/l0)^2(1-al)(x+i)^2 was read off in the normalisation l0 = 1 and is not homogeneous (E-R18-1); the homogeneous form m = +-3i l1^2/l0 (1-al)(x+i)^2 is certified by en_r18_k4_hom (K4HOM_S_VERDICT / K4HOM_SS_VERDICT, both orderings, l0 indeterminate), whose (H1) lines show the r17 displayed form false at generic weight; the structural predicates of this certificate (invariant, a = m^2 A, b = m^4 B) are not superseded and are paired in the other records
+- source_round: R17
+  source_claim_id: KS21_ID_SAGE
+  certificate: en_r17_ks21_cov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_ID_NEGCTRL_SAGE
+  certificate: en_r17_ks21_cov
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_DEG_SAGE
+  certificate: en_r17_ks21_cov
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: migrated
+  role_reason: replaced by KS21_DEG_POINTS (MC-TEST) of CLAIMS_R27
+- source_round: R17
+  source_claim_id: KS21_OVERALL_SAGE
+  certificate: en_r17_ks21_cov
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: the OVERALL line is the conjunction of (I) and (II); (I) is the migrated pair KS21_ID_SAGE / KS21_ID_MAGMA, (II) is KS21_DEG_GENERIC (MC) + KS21_DEG_POINTS (MC-TEST) of CLAIMS_R27 (GPT R26 Q96 item 3)
+- source_round: R17
+  source_claim_id: KS21_ID_MAGMA
+  certificate: en_r17_ks21_cov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_ID_NEGCTRL_MAGMA
+  certificate: en_r17_ks21_cov
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_DEG_MAGMA
+  certificate: en_r17_ks21_cov
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: migrated
+  role_reason: replaced by KS21_DEG_GENERIC (MC, single leg, generic) of CLAIMS_R27
+- source_round: R17
+  source_claim_id: P5S2V2_F137_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P5S2V2_F137_NEGCTRL
+  certificate: en_r17_p5_stage2_v2
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P5S2V2_F2511_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P5S2V2_F2511_NEGCTRL
+  certificate: en_r17_p5_stage2_v2
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P5S2S_F137_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: 'the anchored line is the Sage CONTROLS line (the id says VERDICT: ids and anchors are crossed in the sealed R17 file, E-R26-18); its content is the planted-control summary, not an input of a theorem'
+- source_round: R17
+  source_claim_id: P5S2S_F137_CONTROLS
+  certificate: en_r17_p5_stage2_v2
+  role: load-bearing
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: the anchored line is the Sage VERDICT (closed-form pairs verified both directions), an input of Theorem K4 at the fibre (1,3,7); the id says CONTROLS because ids and anchors are crossed in the sealed R17 file (E-R26-18)
+- source_round: R17
+  source_claim_id: P5S2S_F2511_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: anchored line is the Sage CONTROLS line at (2,5,11) (crossed id, E-R26-18); planted-control summary, not a theorem input
+- source_round: R17
+  source_claim_id: P5S2S_F2511_CONTROLS
+  certificate: en_r17_p5_stage2_v2
+  role: load-bearing
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: anchored line is the Sage VERDICT at (2,5,11), a theorem input (crossed id, E-R26-18)
+- source_round: R17
+  source_claim_id: P5S2S_OVERALL
+  certificate: en_r17_p5_stage2_v2
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_SAGE_0
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_SAGE_1
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_SAGE_2
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_SAGE_3
+  certificate: en_r17_p6_jsym
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: planted negative control (mutated hidden quartic must break the factorisation); it certifies that the checker can fail, not an input of a theorem -- the r25 regex missed the upper-case NEGCTRL token
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_4
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_5
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_6
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_7
+  certificate: en_r17_p6_jsym
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_8
+  certificate: en_r17_p6_jsym
+  role: control
+  role_source: reviewed-r26 (certificate-unit reading, GPT R25 Q93)
+  release_status: MCx2-legacy-schema
+  role_reason: planted negative control of the Magma leg (same mutation as P6JS_SAGE_3), not an input of a theorem
+- source_round: R18
+  source_claim_id: K4HOM_S_VERDICT
+  certificate: en_r18_k4_hom
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: K4HOM_S_DEGREES
+  certificate: en_r18_k4_hom
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: K4HOM_SS_VERDICT
+  certificate: en_r18_k4_hom
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: K4HOM_SS_DEGREES
+  certificate: en_r18_k4_hom
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: KS21D_VERDICT
+  certificate: en_r18_ks21_divisors
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by KS21D_GENERIC (MC, generic) of CLAIMS_R27
+- source_round: R18
+  source_claim_id: KS21D_WALLS
+  certificate: en_r18_ks21_divisors
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: KS21DS_VERDICT
+  certificate: en_r18_ks21_divisors
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by KS21DS_POINTS (MC-TEST) of CLAIMS_R27
+- source_round: R18
+  source_claim_id: M2D_VERDICT
+  certificate: en_r18_m2_degree
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by M2D_GENERIC (MC) of CLAIMS_R27
+- source_round: R18
+  source_claim_id: M2DP_VERDICT
+  certificate: en_r18_m2_degree
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by M2DP_POINTS (MC-TEST) of CLAIMS_R27
+- source_round: R18
+  source_claim_id: M1_INV
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1_DISC_D
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1_OPEN
+  certificate: en_r18_moduli
+  role: control
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: Theorem M1(b) has the short human proof in the manuscript (A = 0, C = 0, A+B+C = 0 are the conditions inf, 0, 1 in {alpha, beta}); the machine line is a check of that proof, not its load-bearing input (GPT R26 Q96 item 7)
+- source_round: R18
+  source_claim_id: M2_ISO
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M3_FACT
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M3_CONIC_GRAPH
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M3_J_CONIC
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M3_J_LINE12
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M3_K4_DENOM
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M3_K4_WALLS
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_M2
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_M3
+  certificate: en_r18_moduli
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: six-graph summary line; replaced by the atomic MCx2 claims M3_GRAPH_ID/1MT/INV/TT1/T1T of CLAIMS_R27 together with the migrated M3_CONIC_GRAPH (GPT R26 Q96 item 8)
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_FACT
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_JCONIC
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_DENOM
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_WALLS
+  certificate: en_r18_moduli
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: K4ORD_S_FID
+  certificate: en_r19_k4_ordering
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: K4ORD_S_P1
+  certificate: en_r19_k4_ordering
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: K4ORD_S_N1
+  certificate: en_r19_k4_ordering
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: K4ORD_S_N2
+  certificate: en_r19_k4_ordering
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: K4ORD_M_P1
+  certificate: en_r19_k4_ordering
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: K4ORD_M_N1
+  certificate: en_r19_k4_ordering
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_S_NUMFID
+  certificate: en_r19_phi2
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_S_K3B
+  certificate: en_r19_phi2
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_S_DEG18
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_S_CONIC
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_S_NOWALL
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_ORB_S3
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_ORB_CONIC
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_ORB_ABSIRR
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_M_ISOG1728
+  certificate: en_r19_phi2
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_M_DEG18
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_M_NFAC
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R19
+  source_claim_id: PHI2_M_NOWALL
+  certificate: en_r19_phi2
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_CMP_SETS
+  certificate: en_r19_phi2
+  role: control
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: 'cross-system bridge: the factor sets of the Sage and Magma legs coincide in primitive normal form; a comparison certificate, not a theorem input -- the factorisation itself is carried by the migrated per-factor claims (PHI2_S_CONIC, PHI2_M_NFAC, orbits) (GPT R26 Q96 item 4)'
+- source_round: R20
+  source_claim_id: KS21H_M_CONIC_FID
+  certificate: en_r20_ks21_hecke
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: KS21H_M_Q_SQRT
+  certificate: en_r20_ks21_hecke
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: KS21H_M_Q_FID
+  certificate: en_r20_ks21_hecke
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: KS21H_M_CONIC_KS
+  certificate: en_r20_ks21_hecke
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by KS21H_CONIC_GENERIC (MC) of CLAIMS_R27
+- source_round: R20
+  source_claim_id: KS21H_M_Q_KS
+  certificate: en_r20_ks21_hecke
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by KS21H_Q_GENERIC (MC) of CLAIMS_R27
+- source_round: R20
+  source_claim_id: KS21H_S_CONIC
+  certificate: en_r20_ks21_hecke
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by KS21H_CONIC_POINTS (MC-TEST) of CLAIMS_R27
+- source_round: R20
+  source_claim_id: KS21H_S_QUARTIC
+  certificate: en_r20_ks21_hecke
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by KS21H_Q_POINTS (MC-TEST) of CLAIMS_R27
+- source_round: R20
+  source_claim_id: KS21H_S_QSQRT
+  certificate: en_r20_ks21_hecke
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R20
+  source_claim_id: PHI2P_M_DB
+  certificate: en_r20_phi2_prov
+  role: superseded
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: replaced by PHI2P_DB_PROV (MC, single checker, exact input provenance of Phi_2) of CLAIMS_R27; a Magma database equality has no Sage counterpart predicate and is not combined with the q-expansion check (GPT R26 Q96 item 5, Q98)
+- source_round: R20
+  source_claim_id: PHI2P_M_SYM
+  certificate: en_r20_phi2_prov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_M_PAIR1
+  certificate: en_r20_phi2_prov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_M_PAIR2
+  certificate: en_r20_phi2_prov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_M_MUT_DB
+  certificate: en_r20_phi2_prov
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R20
+  source_claim_id: PHI2P_M_MUT_VAN
+  certificate: en_r20_phi2_prov
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R20
+  source_claim_id: PHI2P_M_MUT_SYM
+  certificate: en_r20_phi2_prov
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema
+- source_round: R20
+  source_claim_id: PHI2P_S_QEXP
+  certificate: en_r20_phi2_prov
+  role: control
+  role_source: reviewed-r27 (certificate-unit reading, GPT R25 Q93 / GPT R26 Q96 Q98)
+  release_status: MCx2-legacy-schema
+  role_reason: 'independent finite-order validation Phi_2(j(q), j(q^2)) = O(q^40): a finite check, tag MC-TEST as PHI2P_QEXP_O40 of CLAIMS_R27; not a theorem input (GPT R26 Q96 item 6)'
+- source_round: R20
+  source_claim_id: PHI2P_S_PAIR1
+  certificate: en_r20_phi2_prov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_S_PAIR2
+  certificate: en_r20_phi2_prov
+  role: load-bearing
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_S_MUT
+  certificate: en_r20_phi2_prov
+  role: control
+  role_source: heuristic-regex-r25 (statement/id matched control|planted|negctrl|selfctrl|sanity|fidelity|wrong target); to be reviewed per certificate
+  release_status: MCx2-legacy-schema

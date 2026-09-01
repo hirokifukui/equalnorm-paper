@@ -1,0 +1,15 @@
+EN-R18-K4SS sqrt(D)^2 == D: True ; D homogeneous of degree 4: True
+EN-R18-K4SS cubic over Q(i)(l0,l1,l2,x): factor degrees [1, 2] ; exactly one linear factor (T2): True
+EN-R18-K4SS 2-torsion form: xi root: True ; j preserved: True ; I,J degrees 4,6: True True ; a,b degrees 2,4: True True
+EN-R18-K4SS disc q_lambda == D: True
+EN-R18-K4SS both roots satisfy q_lambda: True
+EN-R18-K4SS ordering (0, 1) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True
+EN-R18-K4SS ordering (0, 1): (H1) r17 displayed m = 3i(l1/l0)^2(1-al)(x+i)^2 gives a = m^2 A, b = m^4 B: False (expect False) ; (H3) A, B invariant under l -> 2l: True ; m(2l) = 2 m(l): True ; m(2l) = m(l): False
+EN-R18-K4SS ordering (0, 1) scale c x2, m x1: invariant b/a^2 = B/A^2: False ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R18-K4SS ordering (0, 1) scale c x1, m x2: invariant b/a^2 = B/A^2: True ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R18-K4SS ordering (1, 0) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True
+EN-R18-K4SS ordering (1, 0): (H1) r17 displayed m = 3i(l1/l0)^2(1-al)(x+i)^2 gives a = m^2 A, b = m^4 B: False (expect False) ; (H3) A, B invariant under l -> 2l: True ; m(2l) = 2 m(l): True ; m(2l) = m(l): False
+EN-R18-K4SS ordering (1, 0) scale c x2, m x1: invariant b/a^2 = B/A^2: False ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R18-K4SS ordering (1, 0) scale c x1, m x2: invariant b/a^2 = B/A^2: True ; a = m^2 A: False ; b = m^4 B: False ; KS->our by substitution: False ; our->KS by substitution: False
+EN-R18-K4SS VERDICT: fully generic weight (l0,l1,l2 indeterminate), both orderings, homogeneous closed form m = 3 i l1^2/l0 (1 - al)(x + i)^2: invariant, a = m^2 A, b = m^4 B, both directions: True ; r17 displayed form holds: False (expect False) ; m(2l) = 2 m(l) with A, B invariant: True ; planted controls (c -> 2c, m -> 2m) pass 0 (expect 0)
+EN-R18-K4SS DONE

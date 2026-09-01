@@ -1,0 +1,17 @@
+Magma V2.29-7     Tue Aug 25 2026 15:46:15 on A9Mega   [Seed = 3025392391]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r2_picard_pilot3_p37.m"
+EN-R2-PIL START weight (1,3,7)
+EN-R2-PIL ===== p = 37
+EN-R2-PIL q= 37  N_q = 2036  good: 32  bad deg-1: 6  I8 split: true
+EN-R2-PIL q= 1369  N_q = 1904280  good: 1360  bad deg-1: 10  I8 split: true
+EN-R2-PIL q= 50653  N_q = 2566638164  good: 50648  bad deg-1: 6  I8 split: true
+
+In file "jobs/en_r2_picard_pilot3_p37.m", line 98, column 38:
+>>     sqfree := SquarefreeFactorization(Numerator(val*p)) ;
+                                        ^
+Runtime error in 'SquarefreeFactorization': Argument 1 is not non-zero
+
+
+Total time: 36.640 seconds, Total memory usage: 32.09MB

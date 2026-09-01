@@ -1,0 +1,23 @@
+Magma V2.29-7     Thu Aug 27 2026 21:31:24 on A9Mega   [Seed = 1821774588]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r17_k4_symbolic.m"
+EN-R17-K4S START
+EN-R17-K4S cubic X^3 - 27 I X - 27 J over Q(i)(m1,m2,x): factor degrees  [ 1, 2 ]
+EN-R17-K4S exactly one rational root xi (the 2-torsion section T2):  true
+EN-R17-K4S 2-torsion form Y^2 = X (X^2 + a X + b): a, b in R; shift check xi^3 - 27 I xi - 27 J = 0:  true  ; j preserved:  true
+EN-R17-K4S D = wall product is not a square in R (Q2 is a field):  true
+EN-R17-K4S disc q_lambda == D:  true
+EN-R17-K4S both roots satisfy q_lambda:  true
+EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : invariant b/a^2 = B/A^2:  true  ; N(a/A) square in R:  true  ; a/A = m^2 with m in Q(lambda)(i,sqrt(D))(x):  true
+EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : a = m^2 A, b = m^4 B, KS->our (m^2X,m^3Y) and our->KS (m^-2X,m^-3Y) by substitution:  true  ; m = p + q sqrt(D) with p =  3/2*i*m1^2*x^2 - 3*m1^2*x - 3/2*i*m1^2 - 3/2*i*m2^2*x^2 + 3*m2^2*x + 3/2*i*m2^2 + 3/2*i*x^2 - 3*x - 3/2*i  and q =  -3/2*i*x^2 + 3*x + 3/2*i
+EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : closed form m = +- 3 i (l1/l0)^2 (1 - al) (x + i)^2 (on the Theorem D1 model Y^2 = X^3 - 27 I X - 27 J):  true  ; identity (l0^2 + l1^2 - l2^2 - sqrt D)(l0^2 + l1^2 - l2^2 + sqrt D) = 4 l0^2 l1^2:  true
+EN-R17-K4S ordering  [ 1, 2 ]  scale  2 : invariant b/a^2 = B/A^2:  false  ; N(a/A) square in R:  true  ; a/A = m^2 with m in Q(lambda)(i,sqrt(D))(x):  false
+EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : invariant b/a^2 = B/A^2:  true  ; N(a/A) square in R:  true  ; a/A = m^2 with m in Q(lambda)(i,sqrt(D))(x):  true
+EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : a = m^2 A, b = m^4 B, KS->our (m^2X,m^3Y) and our->KS (m^-2X,m^-3Y) by substitution:  true  ; m = p + q sqrt(D) with p =  -3/2*i*m1^2*x^2 + 3*m1^2*x + 3/2*i*m1^2 + 3/2*i*m2^2*x^2 - 3*m2^2*x - 3/2*i*m2^2 - 3/2*i*x^2 + 3*x + 3/2*i  and q =  -3/2*i*x^2 + 3*x + 3/2*i
+EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : closed form m = +- 3 i (l1/l0)^2 (1 - al) (x + i)^2 (on the Theorem D1 model Y^2 = X^3 - 27 I X - 27 J):  true  ; identity (l0^2 + l1^2 - l2^2 - sqrt D)(l0^2 + l1^2 - l2^2 + sqrt D) = 4 l0^2 l1^2:  true
+EN-R17-K4S ordering  [ 2, 1 ]  scale  2 : invariant b/a^2 = B/A^2:  false  ; N(a/A) square in R:  true  ; a/A = m^2 with m in Q(lambda)(i,sqrt(D))(x):  false
+EN-R17-K4S VERDICT: generic weight, both orderings: b/a^2 = B/A^2, a = m^2 A, b = m^4 B with m in Q(lambda)(i, sqrt(D))(x):  true  ; planted control c -> 2c passes  0  (expect 0)
+EN-R17-K4S DONE
+
+Total time: 0.200 seconds, Total memory usage: 32.09MB

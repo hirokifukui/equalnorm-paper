@@ -1,0 +1,5 @@
+97962b19338674a2980449ecaa5e847e  en_r8_crep_inf.m
+09e6d2c4b44f4f12b40a8827bf71f4a5  en_r8_crep_inf_magma.log
+58746e7b18f0ab33030c6e6e474440f8  en_r8_crep_inf.sage
+1b0f77d81240dbdcf750136275205bb9  en_r8_crep_inf_sage.log
+2fe75be31c7c8c1dc3df64726d7202d2  README.md

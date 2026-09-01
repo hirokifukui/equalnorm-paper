@@ -1,0 +1,5 @@
+4d03fdddba5e15342af615b46083ac3a  README.md
+685b24cb4c24a347fef7ec00115a688d  en_r2_coreC_charts.log
+fd1375500f6693fae23a5929d3c4a1b8  en_r2_coreC_charts.m
+3d4e1b50ab0271138d698121e9f35850  en_r2_coreC_charts.meta
+# MD5S.txt regenerated 2026-08-29 (r25, README.md added for the reviewer artifact; certificate files unchanged since their session of origin, see .meta)

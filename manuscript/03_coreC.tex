@@ -1,0 +1,96 @@
+\section{The weighted Nikulin tower (Core C)}\label{sec:coreC}
+% Source: core/CORE_C_STATEMENT_v2.md (DRAFT v2) + core/CORE_C_proof.md draft 2 with Lemmas C-norm/C-node/C-fix/C-quot (r4). r5d: proof transcribed (GPT R4 items 58-60).
+\noindent\textbf{Notation (four surfaces, kept distinct).} $Y_\lambda$ is the singular bidouble cover of $\PP^1\times\PP^1$ inside $\operatorname{Tot}(L_+\oplus L_-)$, $L_\pm=\mathcal O(1,1)$:
+$u_+^2=\lambda_2D_+$, $u_-^2=\lambda_2D_-$, with Galois group $\{1,\sigma_+,\sigma_-,\delta\}$, $\sigma_\pm\colon u_\pm\mapsto-u_\pm$, $\delta=\sigma_+\sigma_-$; put $Z:=u_+u_-/\lambda_2$, $W:=u_+-u_-$.
+$\widetilde Y_\lambda$ is the minimal resolution of $Y_\lambda$; $Y_\lambda/\delta$ is the (singular) quotient; $\widetilde X_\lambda$ is the minimal resolution of $X_\lambda\colon Z^2=\Delta_\lambda$.
+The quotient statement of (c) is the exact isomorphism $Y_\lambda/\langle\delta\rangle\cong X_\lambda$ (\cref{lem:Cquot}); the minimal resolutions are compared in \Cref{cor:Cres}.
+\begin{theorem}[Theorem C, fixed fibre $\lambda\in(\Q^\times)^3$]\label{thm:C}
+\begin{enumerate}
+\item[(a)] $W^2=2\lambda_2(Q-Z)$ and $f_0f_1f_2=(QW/\lambda_2)^2$ in $K(Y_\lambda)$. Hence $K(Y_\lambda)=K(\sqrt{2\lambda_2(Q-Z)})$ is the unique quadratic subextension of
+the degree-$8$ extension $K(\sqrt{f_0},\sqrt{f_1},\sqrt{f_2})/K$ in which the diagonal class $[f_0f_1f_2]$ becomes a square, and the degree-$8$ cover factors as
+$\widetilde M\xrightarrow{4}Y_\lambda\xrightarrow{2}\widetilde X_\lambda$ (birationally). The statement is invariant under $\lambda\mapsto c\lambda$.
+\item[(a$'$)] $K(\sqrt{2(Q-Z)})=K(Y_\lambda)$ if and only if $\lambda_2\in K^{\times2}$, i.e.\ iff $+\lambda_2$ or $-\lambda_2$ is a square in $\Q$. Over $K^{\rm gen}$ the two
+quadratic extensions are distinct.
+\item[(b)] Every singular point of $Y_\lambda$ is an $A_1$ point: exactly four off the walls (over the tacnodes), exactly eight on a wall (four over the tacnodes, two over
+each branch node). $\widetilde Y_\lambda$ is a K3 surface.
+\item[(c)] $\delta$ lifts to a symplectic (Nikulin) involution of $\widetilde Y_\lambda$ with exactly eight isolated fixed points, two on each exceptional curve over a
+tacnode and none elsewhere (on a wall the exceptional curves over a branch node are interchanged); and the quotient of the singular cover is $X_\lambda$ itself:
+$Y_\lambda/\langle\delta\rangle:=\operatorname{Spec}_{\PP^1\times\PP^1}\big((\pi_*\mathcal O_{Y_\lambda})^\delta\big)\cong X_\lambda$ as double covers of $\PP^1\times\PP^1$, the induced map $Y_\lambda\to X_\lambda$ being the degree-$2$ leg of (a).
+\end{enumerate}
+\devtag{[P-draft, FROZEN: (a), (a$'$), (b) r7; (c) r10]}
+\end{theorem}
+\begin{corollary}[C(c$'$): minimal resolutions]\label{cor:Cres}
+$\widetilde Y_\lambda/\delta$ has exactly eight $A_1$ points and $K=0$; its minimal resolution is a K3 surface isomorphic to $\widetilde X_\lambda$ over $\Q$ (both resolve $X_\lambda=Y_\lambda/\langle\delta\rangle$, \cref{lem:min}(b)). \devtag{[P-draft, FROZEN r10]}
+\end{corollary}
+\begin{proof}[Proof of (a) and (a$'$)]
+Since $D_+$, $D_-$, $D_+D_-$ are non-squares in $F_0$ (Theorem~\ref{thm:A}(1)), none of $\lambda_2D_+$, $\lambda_2D_-$, $\lambda_2^2D_+D_-$ is a square in $F_0$, so $Y_\lambda$ is irreducible
+and $[K(Y_\lambda):F_0]=4$. In $K(Y_\lambda)$ fix the square root $u_+u_-=\lambda_2Z$ of $\lambda_2^2\Delta_\lambda$. Then $W^2=u_+^2+u_-^2-2u_+u_-=\lambda_2(D_++D_-)-2\lambda_2Z=2\lambda_2(Q-Z)$, and with
+$Q=\lambda_2f_0f_1$, $f_0f_1f_2=(Q/\lambda_2)\,2Q(Q-Z)=(Q/\lambda_2)^2\,2\lambda_2(Q-Z)=(QW/\lambda_2)^2$ \devtag{[MC en\_r1\_gpt\_rederive A; Sage SG-RD-A; Lean EqualNorm.central\_character\_identity]}.
+Let $M=K(\sqrt{f_0},\sqrt{f_1},\sqrt{f_2})$. By Theorem~\ref{thm:B}(1) $[M:K]=8$ and, by Kummer theory, the quadratic subextensions of $M/K$ are the $K(\sqrt c)$ for $c$ in the seven nonzero
+elements of the $\F_2$-span $\langle f_0,f_1,f_2\rangle$; the one in which $f_0f_1f_2$ becomes a square is $K(\sqrt{f_0f_1f_2})$ and no other. Since $f_0f_1f_2\equiv2\lambda_2(Q-Z)$ mod $K^{\times2}$
+and $W^2=2\lambda_2(Q-Z)$, $K(Y_\lambda)\supseteq K(\sqrt{f_0f_1f_2})$, both of degree $2$ over $K$, so they coincide. Over $K(Y_\lambda)$ the kernel of $\langle f_0,f_1,f_2\rangle\to K(Y_\lambda)^\times/K(Y_\lambda)^{\times2}$
+is exactly $\langle f_0f_1f_2\rangle$, so $M=K(Y_\lambda)(\sqrt{f_0},\sqrt{f_1})$ has degree $4$ over $K(Y_\lambda)$: the tower $M\xrightarrow{4}Y_\lambda\xrightarrow{2}\widetilde X_\lambda$.
+(a$'$): $K(\sqrt{2(Q-Z)})=K(Y_\lambda)$ iff $\lambda_2$ is a square in $K$; by \cref{lem:B1}(1) this holds iff $\lambda_2$ or $\lambda_2\Delta_\lambda$ is a square in $F_0$; $\lambda_2\Delta_\lambda$ is not, so iff
+$\lambda_2\in\Q(i)^{\times2}$ (constants of $F_0$), i.e.\ iff $\pm\lambda_2\in\Q^{\times2}$. Over $K^{\rm gen}$, $\lambda_2$ is an indeterminate, hence not a square.
+Scaling: under $\lambda\mapsto c\lambda$, $u_\pm\mapsto cu_\pm$ identifies $Y_{c\lambda}$ with $Y_\lambda$, $Z\mapsto cZ$, $W\mapsto cW$, $2\lambda_2(Q-Z)\mapsto c^2\cdot2\lambda_2(Q-Z)$.
+\end{proof}
+\begin{lemma}[C-norm: normality]\label{lem:Cnorm}
+$Y_\lambda$ is a complete intersection of two hypersurfaces in the smooth $4$-fold $\operatorname{Tot}(L_+\oplus L_-)$, hence Cohen--Macaulay and Gorenstein; its singular locus is finite (\cref{lem:Ccensus}),
+so it is regular in codimension one and normal (Serre's criterion \cite[10.157.4]{Stacks}). $K_{Y_\lambda}=0$: the $2$-form $\omega=dx_0\wedge dx_1/(u_+u_-)$ of \cref{lem:Cfix} is regular and nowhere vanishing on the smooth locus in every chart ($u_\pm'=x_0'x_1'u_\pm$).
+\end{lemma}
+\begin{proof}
+$Y_\lambda$ is cut out in the total space $\operatorname{Tot}(L_+\oplus L_-)$, a smooth $4$-fold, by the two equations $u_\pm^2=\lambda_2D_\pm$, and it has dimension two; it is therefore a complete intersection, hence Cohen--Macaulay, and in fact Gorenstein, since a complete intersection in a regular scheme is Gorenstein \cite[10.157.4, 10.170]{Stacks}. By \cref{lem:Ccensus} the singular locus of $Y_\lambda$ is finite; a two-dimensional scheme with finite singular locus is regular in codimension one, so $Y_\lambda$ satisfies $(R_1)$, and a Cohen--Macaulay scheme satisfies $(S_2)$; by Serre's criterion \cite[10.157.4]{Stacks} $Y_\lambda$ is normal.
+For the canonical class we use adjunction in the total space rather than a chart computation. Write $B=\PP^1\times\PP^1$, $E=L_+\oplus L_-$ with $L_\pm=\mathcal O(1,1)$, and $p\colon V=\operatorname{Tot}(E)\to B$; $V$ is smooth of dimension four, and its fibre coordinates $u_\pm$ are the tautological sections of $p^*L_\pm$. The relative cotangent sheaf is $\Omega_{V/B}=p^*E^\vee$ (the fibre coordinates are the linear forms on $E$), so $\omega_{V/B}=\det\Omega_{V/B}=p^*(L_+\otimes L_-)^{-1}$ and, $p$ being smooth, $\omega_V=p^*\omega_B\otimes\omega_{V/B}=p^*\bigl(\mathcal O(-2,-2)\otimes\mathcal O(-2,-2)\bigr)=p^*\mathcal O(-4,-4)$. The surface $Y_\lambda$ is the zero scheme of the section $(u_+^2-\lambda_2D_+,\;u_-^2-\lambda_2D_-)$ of $p^*(L_+^{2}\oplus L_-^{2})$, with $D_\pm\in H^0(B,L_\pm^{2})=H^0(\mathcal O(2,2))$ as in \cref{thm:A}. At every point of $Y_\lambda$ the local ring of $V$ is regular, hence Cohen--Macaulay, and the two equations cut out a subscheme of codimension two, so they form a regular sequence \cite[10.104.2]{Stacks}: the closed immersion $i\colon Y_\lambda\to V$ is Koszul-regular with normal sheaf $\mathcal N=i^*p^*(L_+^{2}\oplus L_-^{2})$. By the adjunction formula for Koszul-regular immersions \cite[48.15.6]{Stacks} the dualising sheaf is $\omega_{Y_\lambda}=i^*\omega_V\otimes\det\mathcal N=i^*p^*\bigl(\mathcal O(-4,-4)\otimes\mathcal O(2,2)\otimes\mathcal O(2,2)\bigr)=\mathcal O_{Y_\lambda}$. This proves $K_{Y_\lambda}=0$ on the whole surface at once, including the branch locus $\{D_+D_-=0\}$, the ramification locus $\{u_+u_-=0\}$, the charts at infinity and the $A_1$ points.
+It remains to identify a global generator $g$ of $\omega_{Y_\lambda}$ with the explicit form $\omega=dx_0\wedge dx_1/(u_+u_-)$ on the smooth locus, where $\omega_{Y_\lambda}=\Omega^2_{Y_\lambda}$ \cite[48.29.2]{Stacks}. On an affine chart of $V$ with coordinates $(x_0,x_1,u_+,u_-)$ and equations $F_+=u_+^2-\lambda_2D_+$, $F_-=u_-^2-\lambda_2D_-$, the residue formula \cite[3.1(4)]{Reid96} says that at a point where the minor $\partial(F_+,F_-)/\partial(a,b)$ is a unit, for some pair $(a,b)$ of the four coordinates, a local generator of $\omega_{Y_\lambda}$ is $dc\wedge dd/\bigl(\partial(F_+,F_-)/\partial(a,b)\bigr)$, $(c,d)$ the complementary pair, and any two such expressions agree up to sign. A smooth point of $Y_\lambda$ in the chart is of one of three kinds. (1) $u_+u_-\ne0$: the pair $(u_+,u_-)$ has minor $4u_+u_-$ and the generator is $dx_0\wedge dx_1/(4u_+u_-)=\omega/4$. (2) $u_+=0$, $u_-\ne0$: then $D_+=0$ and $D_-\ne0$ at the point, and smoothness of $Y_\lambda$ there means $dD_+\ne0$, say $\partial_1D_+:=\partial D_+/\partial x_1\ne0$; the pair $(x_1,u_-)$ has minor $\partial(F_+,F_-)/\partial(x_1,u_-)=(-\lambda_2\partial_1D_+)(2u_-)-0$, a unit, with generator $dx_0\wedge du_+/(-2\lambda_2u_-\partial_1D_+)$. On $Y_\lambda$, $2u_+\,du_+=\lambda_2(\partial_0D_+\,dx_0+\partial_1D_+\,dx_1)$, so $dx_0\wedge dx_1=2u_+\,dx_0\wedge du_+/(\lambda_2\partial_1D_+)$ and $\omega=dx_0\wedge dx_1/(u_+u_-)=2\,dx_0\wedge du_+/(\lambda_2u_-\partial_1D_+)$, which is $-4$ times the generator; the case $\partial_0D_+\ne0$ is the same with $(x_0,u_-)$ and $dx_1\wedge du_+$. (3) $u_-=0$, $u_+\ne0$: symmetric. The remaining points $u_+=u_-=0$ are the singular points (\cref{lem:Ccensus}). Hence on the smooth locus of every affine chart $\omega$ is a unit multiple of a local generator, i.e.\ regular and nowhere vanishing; under the chart transition $(x_0,x_1,u_\pm)\mapsto(x_0',x_1',u_\pm')$ with $x_i'=1/x_i$ and $u_\pm'=x_0'x_1'u_\pm$ one has $dx_0'\wedge dx_1'=(x_0'x_1')^2\,dx_0\wedge dx_1$ and $u_+'u_-'=(x_0'x_1')^2u_+u_-$, so the four chart expressions of $\omega$ glue to one rational $2$-form, regular and nowhere vanishing on the whole smooth locus. Therefore $\omega=f\,g$ with $f$ a rational function on the integral surface $Y_\lambda$ that is regular and invertible on the smooth locus, whose complement has codimension two; $Y_\lambda$ being normal, $f$ is a unit of $\mathcal O_{Y_\lambda}$, and $\omega$ is a global generator of $\omega_{Y_\lambda}$.
+\end{proof}
+
+\begin{lemma}[C-census: singular points]\label{lem:Ccensus}
+$\operatorname{Sing}(Y_\lambda)\subseteq\pi^{-1}(\{D_+=D_-=0\}\cup\operatorname{Sing}D_+\cup\operatorname{Sing}D_-)$. At a tacnode $p$, with local coordinates $x=x_0-p_0$, $y=D_+$ and $D_-=yv+x^2\widetilde w$ (\cref{lem:A5}),
+the germ of $Y_\lambda$ is the hypersurface $u_-^2-v(x,u_+^2/\lambda_2)u_+^2=\lambda_2\widetilde w(x)x^2$ in $(x,u_+,u_-)$, whose quadratic part $u_-^2+u_+^2-\lambda_2wx^2$ is nondegenerate
+(determinant $-\lambda_2w\ne0$ \devtag{[MC en\_r2\_coreC\_charts C3]}): an $A_1$ point with tangent-cone conic $C_p\colon u_-^2+u_+^2=\lambda_2wx^2$ in $\PP^2_{[x:u_+:u_-]}$.
+At the node $q$ of $D_+$ on an active wall (\cref{lem:A3}), $D_+=2\lambda_0s_0^2\pm2\lambda_1s_1^2+O(3)$ and $\lambda_2D_-(q)=8\lambda_2^2\ne0$ \devtag{[MC C4]}, so $u_-^2=\lambda_2D_-$ has two local sheets
+$u_-=\pm c$ ($c^2=8\lambda_2^2$) and on each sheet $Y_\lambda$ is $u_+^2=\lambda_2D_+(s_0,s_1)$, a nondegenerate quadratic form in $(u_+,s_0,s_1)$: two $A_1$ points over $q$, interchanged by $\delta$
+(which negates $u_-$); likewise over the node of $D_-$. Hence $\operatorname{Sing}(Y_\lambda)=4A_1$ off the walls and $4A_1+2A_1+2A_1$ on a wall, and the minimal resolution $\rho\colon\widetilde Y_\lambda\to Y_\lambda$ is crepant.
+\end{lemma}
+\begin{proof}[Proof of (b)]
+The census is \cref{lem:Ccensus}. K3: $K_{Y_\lambda}=0$ (\cref{lem:Cnorm}) and $\rho$ is crepant (the singular points are $A_1$, \cite[4.20]{Reid96}), so $K_{\widetilde Y_\lambda}=0$. By definition
+$Y_\lambda=\operatorname{Spec}_{\PP^1\times\PP^1}(\mathcal O\oplus L_+^{-1}\oplus L_-^{-1}\oplus(L_+\otimes L_-)^{-1})$ with $u_\pm^2=\lambda_2D_\pm$, so $\pi_*\mathcal O_Y=\mathcal O\oplus\mathcal O(-1,-1)^2\oplus\mathcal O(-2,-2)$
+and $H^1(\mathcal O_{Y_\lambda})=0$ by K\"unneth \cite[33.29.1]{Stacks}; the $A_1$ points are rational \cite[4.15 Ex.~(iii), 4.12]{Reid96}, so $H^1(\mathcal O_{\widetilde Y_\lambda})=H^1(\mathcal O_{Y_\lambda})=0$
+by Leray \cite[20.13.4]{Stacks}, and $\widetilde Y_\lambda$ is a K3 surface by definition \cite[Ch.~3]{Reid96}.
+\end{proof}
+\begin{lemma}[C-fix: fixed points of the lifted involution]\label{lem:Cfix}
+$\omega=dx_0\wedge dx_1/(u_+u_-)$ is a nowhere-vanishing regular $2$-form on the smooth locus of $Y_\lambda$, extends to a generator of $K_{\widetilde Y_\lambda}$ ($\rho$ crepant) and is $\delta$-invariant,
+so the lift of $\delta$ is symplectic. The fixed locus of $\delta$ on $Y_\lambda$ is $\{u_+=u_-=0\}=\pi^{-1}\{D_+=D_-=0\}$, the four tacnodes (in all charts, \devtag{[MC P1]}). On the conic $C_p$ over a tacnode
+$\delta$ acts as $[x:u_+:u_-]\mapsto[-x:u_+:u_-]$, whose fixed locus is the line $\{x=0\}$ and the point $[1:0:0]$; the point is not on $C_p$ ($\lambda_2w\ne0$) and the line meets $C_p$ in the two distinct points
+$[0:1:\pm i]$. Over a wall node $\delta$ interchanges the two exceptional curves (\cref{lem:Ccensus}), which therefore carry no fixed point. Hence $\operatorname{Fix}(\delta)$ on $\widetilde Y_\lambda$ is exactly
+$4\times2=8$ isolated points, for every $\lambda$.
+\end{lemma}
+\begin{proofarchitecture}
+\emph{Reduction.} Three assertions about explicit data: (i) the $2$-form $\omega=dx_0\wedge dx_1/(u_+u_-)$ is regular and nowhere vanishing on the smooth locus of every chart and is invariant under the chart transition $u'_\pm=x'_0x'_1u_\pm$; (ii) $\omega$ is $\delta$-invariant; (iii) the fixed locus of $\delta$ is $\{u_+=u_-=0\}$, and on the tangent-cone conic $C_p$ at each tacnode the induced action has the stated fixed points, none of them at $[1:0:0]$.
+\emph{Predicate checked.} (i) is the adjunction argument of \cref{lem:Cnorm} ($\omega_{Y_\lambda}\cong\mathcal O$ by adjunction in $\operatorname{Tot}(L_+\oplus L_-)$) together with its identification of $\omega$ with a global generator on the three kinds of smooth points, including the ramification locus $\{u_+u_-=0\}$, and the identity $\omega'=\omega$; (ii) is the sign count $u_+u_-\mapsto(-u_+)(-u_-)$; (iii) is the tangent-cone computation at the four tacnodes, which uses $\lambda_2w\ne0$ from \cref{lem:A5}.
+\emph{Why the lemma follows.} Extension of $\omega$ to a generator of $K_{\widetilde Y_\lambda}$ is the crepancy of the $A_1$ resolution (\cref{lem:Ccensus}); the fixed-point count is the count on the four conics.
+\emph{Certificate.} The chart predicates are P1 of \cert{A-1}; deposited artifact.
+\end{proofarchitecture}
+
+\begin{lemma}[C-quot: the quotient diagram]\label{lem:Cquot}
+$\delta$ acts on $\pi_*\mathcal O_Y=\mathcal O\oplus L_+^{-1}u_+\oplus L_-^{-1}u_-\oplus(L_+\otimes L_-)^{-1}u_+u_-$ by $(1,-1,-1,1)$; the invariant subalgebra is $\mathcal O\oplus\mathcal O(-2,-2)\cdot\lambda_2Z$ with
+$(\lambda_2Z)^2=\lambda_2^2\Delta_\lambda$, the double-cover algebra of $X_\lambda$. Hence $Y_\lambda/\delta=\operatorname{Spec}_{\PP^1\times\PP^1}(\pi_*\mathcal O_Y)^\delta\cong X_\lambda$ over $\PP^1\times\PP^1$, and the induced map
+$Y_\lambda\to X_\lambda$, $(u_+,u_-)\mapsto(x_0,x_1,u_+u_-/\lambda_2)$, is the degree-$2$ leg of (a). At each of the eight fixed points $\delta$ acts as $-1$ on the tangent space (symplectic, isolated fixed point),
+so $\widetilde Y_\lambda/\delta$ has exactly eight $A_1$ points, $K=0$ ($\omega$ descends) and $H^1(\mathcal O)=H^1(\mathcal O_{\widetilde Y_\lambda})^\delta=0$; its minimal resolution is crepant with $H^1(\mathcal O)=0$
+(\cite[4.20, 4.15, 4.12]{Reid96}, Leray), i.e.\ a K3 surface. The diagram is
+\[ \widetilde Y_\lambda\xrightarrow{\ \rho\ }Y_\lambda\xrightarrow{\ /\delta\ }Y_\lambda/\delta\ =\ X_\lambda\xleftarrow{\ \sigma\ }\widetilde X_\lambda,\qquad
+\widetilde{\widetilde Y_\lambda/\delta}\ \cong\ \widetilde X_\lambda, \]
+the last isomorphism by \cref{lem:min}(b): both are smooth projective surfaces over $\Q$ with $K=0$, birational over $\Q$ through $X_\lambda$.
+\end{lemma}
+\begin{proof}[Proof of (c) and of \cref{cor:Cres}]
+\Cref{lem:Cfix,lem:Cquot}; the isomorphism $Y_\lambda/\langle\delta\rangle\cong X_\lambda$ is the invariant-algebra computation of \cref{lem:Cquot}, and \cref{cor:Cres} is its consequence through \cref{lem:min}(b). The count of fixed points is consistent with Nikulin's theorem (a symplectic involution of a K3 surface has exactly eight fixed points) and does not use it.
+\end{proof}
+\begin{center}\footnotesize\setlength{\tabcolsep}{3pt}\begin{tabular}{p{5.6cm}p{4.0cm}p{2.3cm}}
+\multicolumn{3}{l}{\textbf{External theorem boundary (Core C).}}\\\hline
+statement used & source & where\\\hline
+normality (Serre's criterion); K\"unneth; Leray & Stacks \cite[10.157.4, 33.29.1, 20.13.4]{Stacks} & (b), \cref{lem:Cnorm}\\
+crepant minimal resolution of a Du~Val point; $A_1$ rational & Reid \cite[4.20; 4.15 Ex.~(iii), 4.12]{Reid96} & (b), \cref{lem:Cquot}\\
+K3 = $K=0$ and $H^1(\mathcal O)=0$ (definition) & Reid \cite[Ch.~3]{Reid96} & (b), \cref{lem:Cquot}\\
+splitting lemma for hypersurface singularities ($A_1$) & standard & \cref{lem:Ccensus}\\
+birational maps between surfaces with $K=0$ are isomorphisms & \cref{lem:min} (proved from \cite{Reid96}, \cite{Stacks}) & \cref{lem:Cquot}
+\end{tabular}\end{center}

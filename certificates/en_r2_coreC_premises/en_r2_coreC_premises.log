@@ -1,0 +1,115 @@
+EN-R2 START
+EN-R2-P1 chart 00 Res_x1(D+,D-) degree 8 factorization: [
+<u^2 + 1, 4>
+]
+EN-R2-P1 chart 00 roots only at x0=+-i with multiplicity 4 each: true
+EN-R2-P1 chart 00 dim(I)= 0 []
+ colength (total intersection number) = 8
+EN-R2-P1 chart 10 Res_x1(D+,D-) degree 8 factorization: [
+<u^2 + 1, 4>
+]
+EN-R2-P1 chart 10 roots only at x0=+-i with multiplicity 4 each: true
+EN-R2-P1 chart 10 dim(I)= 0 []
+ colength (total intersection number) = 8
+EN-R2-P1 chart 01 Res_x1(D+,D-) degree 8 factorization: [
+<u^2 + 1, 4>
+]
+EN-R2-P1 chart 01 roots only at x0=+-i with multiplicity 4 each: true
+EN-R2-P1 chart 01 dim(I)= 0 []
+ colength (total intersection number) = 8
+EN-R2-P1 chart 11 Res_x1(D+,D-) degree 8 factorization: [
+<u^2 + 1, 4>
+]
+EN-R2-P1 chart 11 roots only at x0=+-i with multiplicity 4 each: true
+EN-R2-P1 chart 11 dim(I)= 0 []
+ colength (total intersection number) = 8
+EN-R2-P2 D+ chart 00 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D+ chart 00 == wall product: true
+EN-R2-P2 D+ chart 10 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D+ chart 10 == wall product: true
+EN-R2-P2 D+ chart 01 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D+ chart 01 == wall product: true
+EN-R2-P2 D+ chart 11 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D+ chart 11 == wall product: true
+EN-R2-P2 D- chart 00 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D- chart 00 == wall product: true
+EN-R2-P2 D- chart 10 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D- chart 10 == wall product: true
+EN-R2-P2 D- chart 01 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D- chart 01 == wall product: true
+EN-R2-P2 D- chart 11 elimination ideal in lambda: [
+M0^4 - 2*M0^2*M1^2 - 2*M0^2*M2^2 + M1^4 - 2*M1^2*M2^2 + M2^4
+]
+EN-R2-P2 D- chart 11 == wall product: true
+EN-R2-P3 wall l2 = 1 *l0 + 1 *l1 : D+ affine singular points: [
+<-1, -1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <-1, -1>
+ other factor = 8*w0 + 8*w1
+ Hessian det = 16*w0*w1
+EN-R2-P3 wall l2 = 1 *l0 + 1 *l1 : D- affine singular points: [
+<1, 1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <1, 1>
+ other factor = 8*w0 + 8*w1
+ Hessian det = 16*w0*w1
+EN-R2-P3 wall l2 = 1 *l0 + -1 *l1 : D+ affine singular points: [
+<-1, 1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <-1, 1>
+ other factor = 8*w0 - 8*w1
+ Hessian det = -16*w0*w1
+EN-R2-P3 wall l2 = 1 *l0 + -1 *l1 : D- affine singular points: [
+<1, -1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <1, -1>
+ other factor = 8*w0 - 8*w1
+ Hessian det = -16*w0*w1
+EN-R2-P3 wall l2 = -1 *l0 + 1 *l1 : D+ affine singular points: [
+<1, -1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <1, -1>
+ other factor = -8*w0 + 8*w1
+ Hessian det = -16*w0*w1
+EN-R2-P3 wall l2 = -1 *l0 + 1 *l1 : D- affine singular points: [
+<-1, 1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <-1, 1>
+ other factor = -8*w0 + 8*w1
+ Hessian det = -16*w0*w1
+EN-R2-P3 wall l2 = -1 *l0 + -1 *l1 : D+ affine singular points: [
+<1, 1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <1, 1>
+ other factor = -8*w0 - 8*w1
+ Hessian det = 16*w0*w1
+EN-R2-P3 wall l2 = -1 *l0 + -1 *l1 : D- affine singular points: [
+<-1, -1>
+]
+ singular points at infinity: 0
+EN-R2-P3   node at <-1, -1>
+ other factor = -8*w0 - 8*w1
+ Hessian det = 16*w0*w1
+EN-R2-P3 VERDICT: on every wall, D+ and D- carry exactly one A1 node each (affine, at (+-1,+-1) type points), never on the other factor
+EN-R2 CORE C PREMISES DONE

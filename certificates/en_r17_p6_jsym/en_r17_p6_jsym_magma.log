@@ -1,0 +1,15 @@
+Magma V2.29-7     Thu Aug 27 2026 21:20:30 on A9Mega   [Seed = 1688084322]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r17_p6_jsym_magma.m"
+EN-R17-P6JSM START
+EN-R17-P6JSM j1+j2 and j1*j2 lie in Q(l0,l1,l2):  true
+EN-R17-P6JSM j1+j2 equals the closed form (Sage leg):  true
+EN-R17-P6JSM j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4:  true
+EN-R17-P6JSM (j1-j2)^2 = 65536 * (wall product) * prod_{i<j}(l_i^2 - l_j^2)^2 * (l0^2 l1^2 + l0^2 l2^2 + l1^2 l2^2)^2 / (l0 l1 l2)^8:  true
+EN-R17-P6JSM full S3 x (Z/2)^3 weight symmetry of j1+j2 and j1*j2:  true
+EN-R17-P6JSM NEGCTRL: (j1-j2)^2 with the hidden quartic replaced by l0^2 l1^2 + l0^2 l2^2 - l1^2 l2^2 (expect false):  false
+EN-R17-P6JSM specialisations: (1,1,1) j1+j2, j1j2 =  0 0  ; wall (1,2,3):  43904/9 481890304/81  = 2*21952/9, (21952/9)^2:  true  ; pair (3,1,1):  true
+EN-R17-P6JSM DONE
+
+Total time: 0.000 seconds, Total memory usage: 32.09MB

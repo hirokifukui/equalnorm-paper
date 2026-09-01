@@ -1,0 +1,5 @@
+c48f0758389f6b710276484610816a38  en_r20_phi2_prov.m
+84559dd4a0348e85459022685fc8bfa9  en_r20_phi2_prov.sage
+01b883721c42aa9b398b7368ad4a734c  en_r20_phi2_prov_magma.log
+09570c70ca6ea8564af5ac6d54e51f8f  en_r20_phi2_prov_sage.log
+d04a6eeb8bcb49b90ff1bb4a09845217 README.md

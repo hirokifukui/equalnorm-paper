@@ -1,0 +1,9 @@
+971a707637ddae747cc85e677f0a4ed2  en_r19_phi2.m
+352e3c043e14fd7d10e97d226e5cab66  en_r19_phi2_cmp.log
+039e32768fa1e7cac8c34d5e940ce9ab  en_r19_phi2_cmp.sage
+9673f9fe166e0487bb93628d76838cd1  en_r19_phi2_magma.log
+eac798d128e0611f795323ad85590af7  en_r19_phi2_orbits.log
+a7ac62a99f4b6943e295c68d0fa051ac  en_r19_phi2_orbits.sage
+e541cab7c7495539e3225cf01664b19a  en_r19_phi2_pilot.log
+51129adc0cd1196ea8c0dafd4f7203d6  en_r19_phi2_pilot.sage
+581731ed4d43c88ff6c2add77ee5f807 README.md

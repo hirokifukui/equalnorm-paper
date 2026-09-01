@@ -1,0 +1,37 @@
+# en_r5_gr_centres_compare.log — cross-leg comparison of the 30 blow-up centres (claude.ai, 2026-08-25). Command:
+#   Magma: grep 'blowing up' v8.log | strip '[ ... ]' | sort ;  Sage: grep 'blowing up' sage.log | strip '( ... ) mod' | sort ; diff
+EN-R5-GR-CMP magma centres: 30  sage centres: 30
+EN-R5-GR-CMP sorted exact (char 0) centre lists identical: true
+EN-R5-GR-CMP magma commutation lines true/false: 90 0
+EN-R5-GR-CMP sage commutation lines True/False: 90 0
+# sorted centre list (identical in both legs):
+-18432/59*i,0,0
+-236596608/29*i,0,0
+-2784*i,0,0
+-48,0,-i
+-48,0,i
+-589824/1141*i,0,0
+-96*i,0,0
+0,0,-1/2784*i
+0,0,-1/96*i
+0,0,-1141/589824*i
+0,0,-29/236596608*i
+0,0,-59/18432*i
+0,0,1/2784*i
+0,0,1/2832
+0,0,1/2832
+0,0,1/96*i
+0,0,1141/589824*i
+0,0,205379/12113805312
+0,0,205379/12113805312
+0,0,29/236596608*i
+0,0,59/18432*i
+12113805312/205379,0,0
+12113805312/205379,0,0
+18432/59*i,0,0
+236596608/29*i,0,0
+2784*i,0,0
+2832,0,0
+2832,0,0
+589824/1141*i,0,0
+96*i,0,0

@@ -1,0 +1,13 @@
+EN-R4-P13 inputs p= 13  N= [392, 31384, 4865096]
+EN-R4-P13 known-18 power sums s= [-12, -220, -1260]  e1= -12  e2= 182  e3= -2028
+EN-R4-P13 functional-equation sign consistent with N_3: eps in [1]  (predicate: exactly one sign)
+EN-R4-P13 quartic q(T) = T^4 + 12*T^3 + 182*T^2 + 2028*T + 28561  integral coefficients: True
+EN-R4-P13 forced-root method e= 1  reciprocity e3 == p^2 e1: True  quartic equals known-18 quartic: True
+EN-R4-P13 forced-root method e= -1  reciprocity e3 == p^2 e1: False  quartic equals known-18 quartic: False
+EN-R4-P13 predicate reciprocal (q(T) = T^4 q(p^2/T)/p^4): True
+EN-R4-P13 predicate irreducible over Q: True
+EN-R4-P13 predicate Weil polynomial (exact, Sage is_weil_polynomial): True
+EN-R4-P13 predicate no root p*zeta (q != p^4 Phi_n(T/p), n in {5,8,10,12}; degree < 4 excluded by irreducibility): True
+EN-R4-P13 normalised factor q(pT)/p^4 = T^4 + 12/13*T^3 + 14/13*T^2 + 12/13*T + 1  (reviewer's u^4 + 12/13 u^3 + 14/13 u^2 + 12/13 u + 1)
+EN-R4-P13 eigenvalues of Frob on H^2 of the form p*zeta: 18 (the known classes) + 0 (from q) = 18  => rho(X_F13bar) = 18 under the Tate conjecture for K3 surfaces over finite fields (Charles 2013 / Madapusi Pera 2015, p = 13 >= 5)
+EN-R4-P13 VERDICT: rho(X_(1,3,7), F13bar) = 18 (Tate) and hence rho(X_(1,3,7), Qbar) <= 18 given good reduction (en_r4_p13_good_reduction): True

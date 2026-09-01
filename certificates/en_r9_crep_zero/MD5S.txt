@@ -1,0 +1,5 @@
+7d11aa20d76495c71e52aefae723d05a  en_r9_crep_zero.m
+44c044e97eea5066a0720e523a5ffbce  en_r9_crep_zero_magma.log
+0885a8baf74c8b6c5ab4d35a0d495918  en_r9_crep_zero.sage
+1ad97eadbf724dc1e13aa7e3c6136b29  en_r9_crep_zero_sage.log
+b6de0dd81027efbe52bab5181a8ff49c  README.md

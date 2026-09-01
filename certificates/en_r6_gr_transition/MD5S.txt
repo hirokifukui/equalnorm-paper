@@ -1,0 +1,5 @@
+f4a12dcd993a9c85f7da0ffff2bf8a20  en_r6_gr_transition.m
+e430a21f058dcc9c12c9ec8484693fe3  en_r6_gr_transition.log
+37c5e701c5bff69dfe373a371dc4a8b3  en_r6_gr_transition.sage
+aa1c29f87d8833c756f2a5cdb73784d1  en_r6_gr_transition_sage.log
+20840b8f3a99d325509a49b4181c6b83  README.md

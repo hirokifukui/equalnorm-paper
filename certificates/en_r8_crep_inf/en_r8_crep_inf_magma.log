@@ -1,0 +1,25 @@
+Magma V2.29-7     Wed Aug 26 2026 19:52:53 on A9Mega   [Seed = 1669854516]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r8_crep_inf.m"
+EN-R8-CREPINF START magma
+EN-R8-CREPINF P1 coefficient of dXi^dw in dX^dx == -w^-6: true
+EN-R8-CREPINF P2 omega / (dXi^dw/(2Yi)) == -1: true
+EN-R8-CREPINF NEGCTRL weights (2,3): ratio == -1: false  ratio = -1/w
+EN-R8-CREPINF P3 generic deg_x I == 8 and deg_x J == 12: true
+EN-R8-CREPINF P3 leading coefficient of I factors: [
+l1^4 - l1^2*l2^2 + l2^4
+]
+EN-R8-CREPINF P3 leading coefficient of J factors: [
+l1^2 - 2*l2^2,
+l1^2 + l2^2,
+l1^2 - 1/2*l2^2
+]
+EN-R8-CREPINF P4 w^12(Y^2-X^3-A4 X-A6) == Yinf^2-Xinf^3-A4inf Xinf-A6inf (generic weights): true
+EN-R8-CREPINF P5 (1,3,7): deg A4inf = 8  deg A6inf = 12  Disc_inf(0) = 10837575820482969600  nonzero over Q: true  mod 13: 3  nonzero mod 13: true
+EN-R8-CREPINF P3 (1,3,7): deg I = 8  deg J = 12
+EN-R8-CREPINF ALL: true
+EN-R8-CREPINF DONE magma
+R8 EN_R8_CREP_INF DONE
+
+Total time: 0.000 seconds, Total memory usage: 32.09MB

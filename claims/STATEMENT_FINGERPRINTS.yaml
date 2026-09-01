@@ -1,0 +1,373 @@
+statements:
+  md:CORE_0_preliminaries.md:Lemma 0.1 (birational maps between surfaces with nef canonic:
+    file: core/CORE_0_preliminaries.md
+    heading: Lemma 0.1 (birational maps between surfaces with nef canonical class)
+    sha256: 763798fa3643d5014f97164635c7fe11932c049a3090e1bf7a4889d42489a3cf
+  md:CORE_A.md:Theorem A:
+    file: core/CORE_A.md
+    heading: Theorem A
+    sha256: dd93a49d1f0bb9f0bc6b5d9c5c8d03e8dcc2221f48b2da356c0e8d19ce2c43f7
+  md:CORE_B.md:Theorem B:
+    file: core/CORE_B.md
+    heading: Theorem B
+    sha256: bfbee0195e6ca36cf5296c20b025d37d5cb7c874b1bbdccb64399007bd7e581c
+  md:CORE_C_STATEMENT_FROZEN.md:Theorem C:
+    file: core/CORE_C_STATEMENT_FROZEN.md
+    heading: Theorem C
+    sha256: e266671cec92f00d61de0df5a1fde06d4e21dd12293f2bce73ee5da700616840
+  md:CORE_C_STATEMENT_v2.md:Theorem C:
+    file: core/CORE_C_STATEMENT_v2.md
+    heading: Theorem C
+    sha256: 6f972591f5552097ce2bc716234db07698778cb279d93150fc587a20d7c4702d
+  md:CORE_D1_symbolic_kodaira.md:Corollary D1-geom (geometric generic torsion; r10, E-R10-3 —:
+    file: core/CORE_D1_symbolic_kodaira.md
+    heading: Corollary D1-geom (geometric generic torsion; r10, E-R10-3 — the argument was proposed by GPT R9 §7 and is re-derived here from sources on the artifact)
+    sha256: 3a3b1c12cee0948ae2639ee93e098b5213f2a60be27348aa5562a0a64576fc97
+  'md:CORE_D1_symbolic_kodaira.md:Lemma D1-pair (pair-locus torsion: the specialisation chain ':
+    file: core/CORE_D1_symbolic_kodaira.md
+    heading: 'Lemma D1-pair (pair-locus torsion: the specialisation chain written out; r15, GPT R14 §9 / items 21–28 — the content is Theorem D1(vi) + Lemma D1-spec application (2), stated as a proof)'
+    sha256: cf404648640cd8c32dac85847801c8cc8362f62ac4076ee9b2c0d5699d3d0246
+  md:CORE_D1_symbolic_kodaira.md:Theorem D1:
+    file: core/CORE_D1_symbolic_kodaira.md
+    heading: Theorem D1
+    sha256: 18f736fd0589526a146e11309d73475cb71699d527f7455defd0260e9c75f33a
+  md:CORE_D2_contact_section.md:Lemma D2-GR′ (explicit relative resolution of the Weierstras:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-GR′ (explicit relative resolution of the Weierstrass model of J_(1,3,7) at 𝔭 | 13; GPT R4 P1 items 11–25, method A; restated r6 as four global rounds per section, GPT R5 §3.3)
+    sha256: 24128914b154f0c76037f3ac9745cb7334d70994565563307488e2413bebf637
+  md:CORE_D2_contact_section.md:Lemma D2-GR″ (a proper flat scheme over a DVR with smooth cl:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-GR″ (a proper flat scheme over a DVR with smooth closed fibre is smooth; 便5 design B)
+    sha256: e2ef59666c5c8788fb2ec3c83d4c82eb5d886c713fa964b1960c292421f51ed5
+  md:CORE_D2_contact_section.md:Lemma D2-KN (X̃_(1,3,7) is the Kodaira–Néron model of J_(1,3:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-KN (X̃_(1,3,7) is the Kodaira–Néron model of J_(1,3,7) over Q(i)(x); GPT R4 item 23)
+    sha256: cbec7ad0806ff8d5193af94d51fea48771b3a313a2df301afe093ddef776165c
+  md:CORE_D2_contact_section.md:Lemma D2-Sh (Shioda data of the sections T, S_a; GPT R3 item:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-Sh (Shioda data of the sections T, S_a; GPT R3 items 43–48)
+    sha256: 83abda7beb29391d75a8b254b8157460f8a69f0148518cae5fb41d18706f8e95
+  md:CORE_D2_contact_section.md:Lemma D2-crep (the four double-point blow-ups are crepant; t:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-crep (the four double-point blow-ups are crepant; the result is relatively minimal and the exceptional curves are (−2)-curves; r6, GPT R5 items 26–36)
+    sha256: f873345b8541a46c5e292755a50ad7fd120e6c096c55badd6136f0ad87761796
+  'md:CORE_D2_contact_section.md:Lemma D2-ext (the contact section in projective coordinates ':
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-ext (the contact section in projective coordinates and its extension; GPT R3 items 31–35)
+    sha256: 5de1b05bb5a6b9d59d02f0f9e868833fb8405cfe58d917121dfed09cdf7e9cbd
+  md:CORE_D2_contact_section.md:Lemma D2-glue (a chartwise iterated point blow-up is a globa:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-glue (a chartwise iterated point blow-up is a global iterated blow-up along sections; r6, GPT R5 §3, items 12–24, 41–46; r7 rewrite, GPT R6 §3, items 1–9, E-R7-1..4)
+    sha256: 0d4e717af8438c464e4a79df3a2f152544535c430da551a13cd573cf9876cc4c
+  'md:CORE_D2_contact_section.md:Lemma D2-ord (order lemma: the strict transform along a sect':
+    file: core/CORE_D2_contact_section.md
+    heading: 'Lemma D2-ord (order lemma: the strict transform along a section specialises to the strict transform of the special fibre; 便5)'
+    sha256: 29db17a98b944233f9bdb97464e282bace422571f3fdafc88c2a98bfed18b560
+  md:CORE_D2_contact_section.md:Lemma D2-scale (the Weierstrass family lives over the normal:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-scale (the Weierstrass family lives over the normalised weight space; 便5 (B0))
+    sha256: 5712182c1bfcd0b21ac130efb0854e77777ff6c9e223b791bf5bc3ec166218f7
+  md:CORE_D2_contact_section.md:Lemma D2-spec (specialisation of Mordell–Weil relations alon:
+    file: core/CORE_D2_contact_section.md
+    heading: Lemma D2-spec (specialisation of Mordell–Weil relations along a chain of discrete valuations of the function field; r6 rewrite, GPT R5 §9, items 51–54)
+    sha256: fd75de27b63fc1e8986e347613ee09138869cb91048ce77b48c539eeab28e3aa
+  md:CORE_D2_contact_section.md:Theorem D2-CS (contact section):
+    file: core/CORE_D2_contact_section.md
+    heading: Theorem D2-CS (contact section)
+    sha256: 6cde9369630754c236d97b144b3de47872479c43a29ed957bb00a17d038d9e7d
+  md:CORE_D2_contact_section.md:Theorem D2-ρ (generic Picard number) — id CORE_D2_contact_ge:
+    file: core/CORE_D2_contact_section.md
+    heading: Theorem D2-ρ (generic Picard number) — id CORE_D2_contact_generic_picard
+    sha256: f801f466ecde090fbe5fd0fd6d4390d555af540f17520c4449ba58e9e04c5ce4
+  md:CORE_D3_saturation_lattice.md:Lemma D-sat-Triv and Lemma D-sat-named:
+    file: core/CORE_D3_saturation_lattice.md
+    heading: Lemma D-sat-Triv and Lemma D-sat-named
+    sha256: 2fd15b86bf0046858eb9966d2b1910a9c8500426c0a447b94429b8c5791979ac
+  md:CORE_D3_saturation_lattice.md:Lemma D-sat-sq (equal-rank Néron–Severi specialisation):
+    file: core/CORE_D3_saturation_lattice.md
+    heading: Lemma D-sat-sq (equal-rank Néron–Severi specialisation)
+    sha256: 5fc7901dabd044a0d2c94753be9839fde6c4172bb9ea2bca7a7c8b6fe040efdb
+  md:CORE_D3_saturation_lattice.md:Proposition D-sat-0 (the fibre (1,3,7)):
+    file: core/CORE_D3_saturation_lattice.md
+    heading: Proposition D-sat-0 (the fibre (1,3,7))
+    sha256: 48f668d0fc46e749f54cafffa5b8f4573230a1409c936e1c4854ade50f9fe11f
+  md:CORE_D3_saturation_lattice.md:Theorem D-sat (generic saturation and the generic Néron–Seve:
+    file: core/CORE_D3_saturation_lattice.md
+    heading: Theorem D-sat (generic saturation and the generic Néron–Severi lattice)
+    sha256: 813dd8b4505384c2e1549ea1c60d140e31d8c63d991c0a0d86ef84e764df51e9
+  md:CORE_D3_saturation_lattice.md:Theorem NS–T (the lattices at the generic weight):
+    file: core/CORE_D3_saturation_lattice.md
+    heading: Theorem NS–T (the lattices at the generic weight)
+    sha256: 160a1d41773cf83aaa3873466604f80acccf4aca8efcd38a88c62fab664edad2
+  md:CORE_D4_product_kummer.md:Corollary K2 (Theorem K4 specialised at (1,3,7) and (2,5,11):
+    file: core/CORE_D4_product_kummer.md
+    heading: Corollary K2 (Theorem K4 specialised at (1,3,7) and (2,5,11); name and label kept, E-R18-4) — [P-draft-ext], FREEZE CANDIDATE r18 (GPT R17 §4 GO; in the manuscript now in the Examples subsection at the end of Core D, item 71) (after `en_r17_p5_stage2_v2` [MC×2], E-R17-1/2, and E-R17-8 for (c))
+    sha256: 67e5aaef6c2ef37cfc7ab4616e3ead25d25ddd5850500f26cc963394b227001b
+  md:CORE_D4_product_kummer.md:Corollary K4-norm (the normalised form) — [P-draft-ext], r18:
+    file: core/CORE_D4_product_kummer.md
+    heading: Corollary K4-norm (the normalised form) — [P-draft-ext], r18 (GPT R17 item 74; `en_r17_k4` [MC×2] at λ₀ = 1)
+    sha256: a2502ae47b28c42816e2085d24bca46c4dbf1c56f9f4ca1cb90111cbc0ef145d
+  md:CORE_D4_product_kummer.md:Proposition K3 (generic candidate parameters and their invar:
+    file: core/CORE_D4_product_kummer.md
+    heading: Proposition K3 (generic candidate parameters and their invariants) — [MC×2] on every displayed identity; candidate/discriminant statement, not an identification
+    sha256: db7016956b28d382d2e38f19fd80412c8c14e45c0d2208fbdd7b24d646aa3c70
+  md:CORE_D4_product_kummer.md:Theorem K1 (generic abstract product-Kummer) — [P-draft-ext]:
+    file: core/CORE_D4_product_kummer.md
+    heading: Theorem K1 (generic abstract product-Kummer) — [P-draft-ext], FROZEN r18 (Dr. Fukui 2026-08-28; external audits GPT R16 §3 GO, GPT R17 §3 FREEZE maintained; statement unchanged since r17)
+    sha256: e5d39b6370f6122644e83ba65722a90640be364128153d9305f878a14163aea1
+  md:CORE_D4_product_kummer.md:Theorem K4 (generic explicit J₁) — [P-draft-ext], FREEZE CAN:
+    file: core/CORE_D4_product_kummer.md
+    heading: 'Theorem K4 (generic explicit J₁) — [P-draft-ext], FREEZE CANDIDATE r18 (r18: UNFROZEN-ERRATUM → repaired, E-R18-1; `en_r18_k4_hom` [MC×2] at the fully generic weight with λ₀ indeterminate; `en_r17_k4` [MC×2] remains valid at the normalised weight λ₀ = 1; GPT R17 §2, Q58)'
+    sha256: 3561dd0204db1621c17bbf0bfa5ddbd7f4ca09541d2f6b3ea6faf22e0e4f63ba
+  md:CORE_D5_moduli.md:Lemma M-sign (sign changes of the weight) — [P-draft] FROZEN:
+    file: core/CORE_D5_moduli.md
+    heading: Lemma M-sign (sign changes of the weight) — [P-draft] FROZEN r23 (Dr. Fukui 2026-08-29; external audit GPT R22 §6 ACCEPT/FREEZE), NEW r21 (GPT R20 §2, P0 item 7)
+    sha256: cbed45c7b084b3dd84fb2dfe3976bee82ef2ac8d5c551291d9b8e205efca3ff2
+  md:CORE_D5_moduli.md:Lemma M0 (Néron–Severi of a product of elliptic curves) — [P:
+    file: core/CORE_D5_moduli.md
+    heading: Lemma M0 (Néron–Severi of a product of elliptic curves) — [P-draft-ext] (standard; written out because the artifact holds no primary source for it)
+    sha256: 3c9da34e602cd28c246905746e613f051dc13b530ab65bae3e6f6fcd330ba9ad
+  md:CORE_D5_moduli.md:Proposition M3 (the modular diagonal j₁ = j₂; = the r19 Theo:
+    file: core/CORE_D5_moduli.md
+    heading: 'Proposition M3 (the modular diagonal j₁ = j₂; = the r19 Theorem M3(a), split off r20 per GPT R19 Q72, E-R20-2) — [MC×2] `en_r18_moduli` (fingerprinted separately: r19, GPT item 28)'
+    sha256: 06612ed7cb8b3fd54ee6d4023d9e11bbdb4ac5485bc796d4e195db762de86303
+  md:CORE_D5_moduli.md:Theorem M1 (the squared-weight plane is the moduli of unorde:
+    file: core/CORE_D5_moduli.md
+    heading: Theorem M1 (the squared-weight plane is the moduli of unordered Legendre pairs) — [P-draft-ext], `en_r18_moduli` [MC×2]
+    sha256: 0d3fc9d3006ff8372d10ef20d7cca72fa0d9cf54b59fe072336a4d92b70d51c4
+  md:CORE_D5_moduli.md:Theorem M2 (symmetries and the modular quotient) — [P-draft-:
+    file: core/CORE_D5_moduli.md
+    heading: Theorem M2 (symmetries and the modular quotient) — [P-draft-ext]; equivariance `en_r18_moduli` [MC×2]; degrees [P-draft] + `en_r18_m2_degree` [MC] (Magma generic) + [MC-TEST] (Sage, three rational points; E-R19-2)
+    sha256: 9912331e829244eb2c8b00b25e4212f2dc4d64550d80e0f2bf203df1aa33242d
+  md:CORE_D5_moduli.md:Theorem M3′ (generic Picard number 19 on the diagonal diviso:
+    file: core/CORE_D5_moduli.md
+    heading: Theorem M3′ (generic Picard number 19 on the diagonal divisors; = the r19 Theorem M3(b), renamed r20, TeX label thm:M3 kept) — [P-draft-ext] with `en_r18_moduli`, `en_r18_ks21_divisors` [MC×2], Theorem K4, Lemma M0
+    sha256: c4eb42d556f8617747e8f0d745d8a0796be92833343f3b3f89584788438a222a
+  md:CORE_D5_moduli.md:Theorem M4 (the level-2 Hecke divisor) — [P-draft-ext] NEW r:
+    file: core/CORE_D5_moduli.md
+    heading: Theorem M4 (the level-2 Hecke divisor) — [P-draft-ext] NEW r20, statement and proof repaired r21 (GPT R20 §§2–4, P0/P1 items 1–17); FROZEN r23 (Dr. Fukui 2026-08-29; external audit GPT R22 Q83 GO on the formal freeze, §6 ACCEPT/FREEZE on the mathematics; statement bytes unchanged since r21)
+    sha256: 30863fb60fbf8b8ce44a32a7a77a605806a74aa42c7ea56b5d8b07dc8e18b81e
+  tex:cor:Cres:
+    env: corollary
+    file: core/tex/03_coreC.tex
+    sha256: 266aa39092bc2764bd1a1170ef08fbeaee9b9885e7b9e2555fe103a47036d732
+  tex:cor:D1geom:
+    env: corollary
+    file: core/tex/04_coreD.tex
+    sha256: 63a78cc6c17f05a80bcc6ae4c936772db6fb8bd228d37efa2dc625bcd75f856a
+  tex:cor:K4norm:
+    env: corollary
+    file: core/tex/04_coreD.tex
+    sha256: 5540c572402f4673d59d0b12e37ccbf7aa9c56e378784902e48095d0abbda3ad
+  tex:cor:sym:
+    env: corollary
+    file: core/tex/05_applications.tex
+    sha256: b6a577325aef8712143336d69aad46c91d5f5a92f0a89d879904984571b98f60
+  tex:def:U:
+    env: definition
+    file: core/tex/02_coreB.tex
+    sha256: 0e6623deacf541dcb997172bbc3ffc1c63297de2ebc70906ed50d94b2c6121e0
+  tex:lem:A1:
+    env: lemma
+    file: core/tex/01_coreA.tex
+    sha256: d4f18ccfee4a63847ce6cdfdf3480fdba5b4866b288c362a969806f4fec41ef2
+  tex:lem:A2:
+    env: lemma
+    file: core/tex/01_coreA.tex
+    sha256: 945ad83b4b528c806167750e22192741012fdab42902b698ba64ac6e872af661
+  tex:lem:A3:
+    env: lemma
+    file: core/tex/01_coreA.tex
+    sha256: 50d0ca94079c975d01959f44a9b4c372f98e6ff522c4ba4dc4193b9628960cfd
+  tex:lem:A4:
+    env: lemma
+    file: core/tex/01_coreA.tex
+    sha256: 834b98e0b6463f096e7d146e4cdbbe9e9dabb99174164329d2e21cf696a5ff26
+  tex:lem:A5:
+    env: lemma
+    file: core/tex/01_coreA.tex
+    sha256: 9556fcd345e40a58ad59e99cc874c7f5c49acba6b2bcb75b8931b8babd9e53d6
+  tex:lem:A6:
+    env: lemma
+    file: core/tex/01_coreA.tex
+    sha256: 63b973ebf5282c0e43ebb1bcf6bec563a9961d5c30bdf30a29f587c475416cd8
+  tex:lem:B1:
+    env: lemma
+    file: core/tex/02_coreB.tex
+    sha256: f5ca885c74ef4b843e797f10f85efeb5693be02ebba8558ef3136d44da602d4a
+  tex:lem:B2:
+    env: lemma
+    file: core/tex/02_coreB.tex
+    sha256: 4c88738b1771e55a71e3e672ff9b826d158e876f720ad61270bf0a177b0b8d65
+  tex:lem:B3:
+    env: lemma
+    file: core/tex/02_coreB.tex
+    sha256: bd60cedc6e6a693d74c49adcd0ea15f89a64c67577338810630f05cb65d5b538
+  tex:lem:B4:
+    env: lemma
+    file: core/tex/02_coreB.tex
+    sha256: 3db3531d0ab859135619a3b02f5e34d79fefb25a3ada2938dc8cadcfd20be8e9
+  tex:lem:B5:
+    env: lemma
+    file: core/tex/02_coreB.tex
+    sha256: b9d56d230fcfaefe13a7fd7c5a5947d02fd1cdfeecd5fbd0bf99facd0c1ffa58
+  tex:lem:Bcomp:
+    env: lemma
+    file: core/tex/02_coreB.tex
+    sha256: 05d3400ec85c50ef53e90b0ec49c7929c12031e31eb46bb7ab7d5b7da4551014
+  tex:lem:Ccensus:
+    env: lemma
+    file: core/tex/03_coreC.tex
+    sha256: e304a241e35367ddbfc1b2acfd0a7ea2e35df5b64152213ffa6a088742f5a7a5
+  tex:lem:Cfix:
+    env: lemma
+    file: core/tex/03_coreC.tex
+    sha256: dff70d11e3593b1d7554874506cd047293d0df113c492f201c0df38255d79185
+  tex:lem:Cnorm:
+    env: lemma
+    file: core/tex/03_coreC.tex
+    sha256: d6a0085c3b003160091af833a5bb280737f4ed90bddbc27765f0fd4dd4b6f3e6
+  tex:lem:Cquot:
+    env: lemma
+    file: core/tex/03_coreC.tex
+    sha256: 98083f39f890b9daf5dc83b6e71a32777d3680dad74e8a800625778595593078
+  tex:lem:D1pair:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 423c6b2aa96585a9d06c790b29176b64853aae2e356dcfd9e878b3ce5b4646c4
+  tex:lem:D2GR:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: b73ac2a05917659aa23ce8836fc582939f0fcd28ad370bcf89da62a3a7093e13
+  tex:lem:D2GR2:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 86ede7e4e64b52894b8239b5da5140b12d0323b603a576ea708412b4dcfe558d
+  tex:lem:D2KN:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 4808c840c6084fb8b0a909976a09b68f9c34c7597a1813f005d67ce45744d31c
+  tex:lem:D2Sh:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 9ea1e326fd030cc48ba6acd8f64ae3ef0d4845171a64923fba4660dd30cc702d
+  tex:lem:D2crep:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 9820c677fc2f3a5cfef69df63754659de83d28d353b33faec9c38c10d91d0af8
+  tex:lem:D2glue:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: ee1820f3dcac3dfe0b8f76ba2b67d5f15b126691e301cab94c599921acd79380
+  tex:lem:D2ord:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: b3457dca6c2ef19621686e3399374140a8e2d29a3f2099eb38adbf8ab275b03a
+  tex:lem:D2scale:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: cc04698b50631bea67b45c64b2f8c5dbe8503f09c5f3aa193d2410f50626dda0
+  tex:lem:D2spec:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: d280354c6efe19e98ccdca8b1e1bd8a80ee84810fea50caea318cd96532d387c
+  tex:lem:DsatTriv:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 3c088044f90af94ffe26c7269ca627bb774fcaad84a297db3c324438d1087285
+  tex:lem:Dsatsq:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: afe66235250da7ef20618d1ef83b9581b63244948fb9aefa0d530b8117f18107
+  tex:lem:K2isog:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 1513c5f74517d7cdd9901a69b0d8140bc625658f37db994ba1e16bb319beee82
+  tex:lem:M0:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: 22e9ca95c381a009f7643b0ca9aeeac7b6603e13fd345ae795dd88652f811580
+  tex:lem:Msign:
+    env: lemma
+    file: core/tex/04_coreD.tex
+    sha256: c97a33d31c4a5c946d1dcec07efc2bdafb3994a1985de2e3a4e7264406c9c54b
+  tex:lem:min:
+    env: lemma
+    file: core/tex/00_notation.tex
+    sha256: 7d71e6d65a1e80dd0ed28e14df8127cfb67aaefe1d7f5f84659af362e8dc2a68
+  tex:prop:Dsat0:
+    env: proposition
+    file: core/tex/04_coreD.tex
+    sha256: 2eae87f37e410d10240895406b225293acbc8f00b6a350b98be4d2dca725da3c
+  tex:prop:K3:
+    env: proposition
+    file: core/tex/04_coreD.tex
+    sha256: c7a6ec4bd6a9a94a0c6db21b0f33831b7484cd12e4102812f4f5645a88dd22de
+  tex:prop:M3fact:
+    env: proposition
+    file: core/tex/04_coreD.tex
+    sha256: b7aa8f6167a188b5c29f3d550b542e8471fb288ed987b924817d7a454cc2a2d3
+  tex:subsec:roadmap:
+    env: roadmap
+    file: core/tex/main.tex
+    sha256: d613b7d71055bbcd095b52f6af064e7d2f33bb6c94cb1ec0a1395fba2c371f40
+  tex:thm:A:
+    env: theorem
+    file: core/tex/01_coreA.tex
+    sha256: a6b652d74671e849d4df32a59a4425524d0693a39881038f7dfca8d19b1768cd
+  tex:thm:B:
+    env: theorem
+    file: core/tex/02_coreB.tex
+    sha256: 53645ff560fa04b67f792a04b3076f63b98fa8ec624a210529863215297ab27b
+  tex:thm:C:
+    env: theorem
+    file: core/tex/03_coreC.tex
+    sha256: 45f73df8c50d78fe0194916b39125d8d3e599226a09d204a97ee8bbe0e4fb20e
+  tex:thm:D1:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: d45a02cea0adb3fe034ef4d34a52e92f13b91997d210d649feece1f7e3d1ae7b
+  tex:thm:D2CS:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: a11abedf51e52a6f7058a7c1a2049bfbe1196677658094f342947c1fa1b5e10f
+  tex:thm:D2rho:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: 43c49802c251b45e2d81604aaa840f3a4be39a6040e3f41af04d2e6db04f2d62
+  tex:thm:Dsat:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: 7cc85e7b577fa8ef8d75b1f0938c5e346a5663273c4aa2f43bd54a5fea9fd844
+  tex:thm:K1:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: 013c18ff6698032dc6f8fd0614bdab915aec41ecb06d7460a3fd3cecb10f3a89
+  tex:thm:K2:
+    env: corollary
+    file: core/tex/04_coreD.tex
+    sha256: 1382b272654c34195c44142546fb443bade337ed75152973f0664975d257f9e5
+  tex:thm:K4:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: 3b82e4f3af8cfc04cb6f47ff1be39d9bc3432f46cdb888271eb1e2ac1b4e69ed
+  tex:thm:M1:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: e5441e0ab25052da03ef66155cbd83491b7dfdf801823e9b2289ba4836068ed2
+  tex:thm:M2:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: 6dcd864b9fcbbeb7da5037dfe167fea7582385b196aee4ee9166c5fc7e0b8e6c
+  tex:thm:M3:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: bdc88c40bc43d02f86089cd3063aa6817e0e2ab7f41fb371bd911ecb6788eea0
+  tex:thm:M4:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: cd947269252a419c60262bb3e8b65ca5a6287b3e2948ca08fa93b1ecac0df68f
+  tex:thm:NST:
+    env: theorem
+    file: core/tex/04_coreD.tex
+    sha256: 98e46a6fa7f355dec3b79dc3d04fc18a2e7b7584601767f08baf758435ec63ae

@@ -1,0 +1,9 @@
+EN-R9-CREPZERO START sage
+EN-R9-CREPZERO P1 jacobian d(X,Y)/d(s,t) == -t^-3: True
+EN-R9-CREPZERO P2 f*t^3 == g (polynomial chart equation): True
+EN-R9-CREPZERO P3 dg/dt == 1 - 2 A4 s t - 3 A6 t^2 and == 1 at O: True
+EN-R9-CREPZERO P4 threeform factor J*t^3 == -1: True
+EN-R9-CREPZERO P5 O on V(g) and V(g) smooth at O: True
+EN-R9-CREPZERO NEGCTRL wrong chart (s/t, 1/t^2): origin not on surface: True  f*t^3 not polynomial: True
+EN-R9-CREPZERO ALL: True
+EN-R9-CREPZERO DONE sage

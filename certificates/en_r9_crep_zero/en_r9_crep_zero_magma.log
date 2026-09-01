@@ -1,0 +1,10 @@
+EN-R9-CREPZERO START magma
+EN-R9-CREPZERO P1 jacobian d(X,Y)/d(s,t) == -t^-3: true
+EN-R9-CREPZERO P2 f*t^3 == g (polynomial chart equation): true
+EN-R9-CREPZERO P3 dg/dt == 1 - 2 A4 s t - 3 A6 t^2 and == 1 at O: true
+EN-R9-CREPZERO P4 threeform factor J*t^3 == -1: true
+EN-R9-CREPZERO P5 O on V(g) and V(g) smooth at O: true
+EN-R9-CREPZERO NEGCTRL wrong chart (s/t, 1/t^2): origin not on surface: true  f*t^3 not polynomial: true
+EN-R9-CREPZERO ALL: true
+EN-R9-CREPZERO DONE magma
+R9 EN_R9_CREP_ZERO DONE

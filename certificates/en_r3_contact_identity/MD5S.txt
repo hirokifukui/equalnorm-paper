@@ -1,0 +1,9 @@
+b8de69e73cfb5915b8b6983c386d058a  README.md
+2e4f4d95194f6ff1d42bbec12e0c8034  en_r3_contact_identity.log
+873e0984d213973eacb264c365115dda  en_r3_contact_identity.m
+6f582a497304bd38311c8e73a09d8e91  en_r3_contact_identity.meta
+de942da93a1e1a7858b41fccc1cdbf63  en_r3_contact_identity_check.log
+d0b2155117a74c2285d965af0e8c9674  en_r3_contact_identity_check.sage
+939087d6c9f2c6997c6822fb953088ab  en_r3_contact_identity_check_b.log
+c75ffc7baa32f4cff0d5dfa7c7fdbb2d  en_r3_contact_identity_check_b.sage
+# MD5S.txt regenerated 2026-08-29 (r25, README.md added for the reviewer artifact; certificate files unchanged since their session of origin, see .meta)

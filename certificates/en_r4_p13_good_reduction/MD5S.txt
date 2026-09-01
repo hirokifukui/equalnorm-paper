@@ -1,0 +1,4 @@
+108f603295c37b10e98a07f3e354ed4c  en_r4_p13_good_reduction.m
+014d56fc92935ac5da831eefdd49d17b  en_r4_p13_good_reduction.log
+1c2e562b1e43f198b503548f15c0f65f  en_r4_p13_good_reduction.meta
+9bcccd191435948c65dc1e9af55d5368  README.md

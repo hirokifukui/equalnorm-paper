@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this artifact, cite the manuscript and the artifact. Version DOI and commit are assigned at release time (release metadata / Zenodo), not here."
+type: software
+title: "Weighted equal-norm K3 surfaces: verification artifact (certificates, claim ledgers, checkers, Lean 4 cores)"
+authors:
+  - family-names: Fukui
+    given-names: Hiroki
+    orcid: "https://orcid.org/0009-0008-7122-522X"
+    affiliation: "Research Institute of Criminal Psychiatry / Sex Offender Medical Center, Tokyo, Japan; Department of Neuropsychiatry, Kyoto University, Kyoto, Japan"
+version: "v1.0.0-submission"
+# r29 (E-R29-4, GPT R28 §6.1): the version is the tag of the submission release, not the review round; the round is recorded in
+# STATUS.yaml / ZENODO_MANIFEST.md and the artifact identity is the zip SHA-256 in STATUS.yaml.
+doi: "10.5281/zenodo.NNNNNNN"
+# No `license` field on purpose (r27): the CFF 1.2.0 schema reads a list of licences as alternatives (either one), which would
+# not express the per-path split of this artifact -- code (checkers, scripts, Lean sources) MIT, prose (manuscript, dossier,
+# blueprint, Markdown documents) CC BY 4.0. The split is declared in LICENSES/README.md and in the Zenodo record description.
+repository-code: "https://github.com/hirokifukui/equalnorm-paper"
+keywords:
+  - K3 surfaces
+  - Kummer surfaces
+  - elliptic fibrations
+  - Picard number
+  - Neron-Severi lattice
+  - computer-assisted proof
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Weighted equal-norm K3 surfaces: multiquadratic reconstruction, a Nikulin tower, and a level-2 product-Kummer moduli cover"
+  authors:
+    - family-names: Fukui
+      given-names: Hiroki
+      orcid: "https://orcid.org/0009-0008-7122-522X"
+  year: 2026
+  status: in-preparation
+  notes: "manuscript in this package (MSC 2020 primary 14J28; secondary 14J27, 14D20, 14K10); the DOI of the verification artifact is reserved on Zenodo before submission and inserted in the doi field above; the journal reference is added on acceptance"

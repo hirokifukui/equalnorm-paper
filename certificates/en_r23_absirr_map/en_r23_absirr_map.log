@@ -1,0 +1,12 @@
+EN-R23-MAP START
+EN-R23-MAP sage leg PNFs pairwise distinct: True
+EN-R23-MAP C0 = sage index 0 : True
+EN-R23-MAP C1 = sage index 2 : True
+EN-R23-MAP C2 = sage index 1 : True
+EN-R23-MAP Q0 = sage index 3 : True
+EN-R23-MAP Q1 = sage index 5 : True
+EN-R23-MAP Q2 = sage index 4 : True
+EN-R23-MAP all six components matched to a unique sage index: True
+EN-R23-MAP NEGCTRL naive index-aligned quartic pairing Qk = index 3+k (expect false): False
+EN-R23-MAP NEGCTRL perturbed Q0 matches some sage index (expect false): False
+R23 ABSIRR MAP DONE

@@ -1,0 +1,11 @@
+GATE2 SYMMETRY: True
+GATE5 Phi2(j(q), j(q^2)) vanishes to O(q^40): True
+GATE6a j(E1) == 1728: True
+GATE6b derived 2-isogenous j from y^2=x^3-x: [1728, 287496]
+GATE6c j(E0) == 0: True
+GATE6d derived 2-isogenous j from y^2=x^3+1: [54000]
+GATE6e Phi2(1728, t) = 0 for all derived t: True
+GATE6f Phi2(0, t) = 0 for all derived t: True
+GATE7 mutated series vanishing (expected False): False
+GATE8 kohel DB absent (not an error): FileNotFoundError
+R20 PHI2PROV SAGE DONE

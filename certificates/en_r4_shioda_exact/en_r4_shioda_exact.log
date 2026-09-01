@@ -1,0 +1,113 @@
+Magma V2.29-7     Tue Aug 25 2026 20:19:07 on A9Mega   [Seed = 2722466550]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r4_shioda_exact.m"
+EN-R4-SHIODA START
+EN-R4-SHIODA  generic137  lam= [ 1, 3, 7 ]
+ a^2= -11/15
+ A- a^2 + A+ = 0
+ i^2= -1
+EN-R4-SHIODA  generic137  aInvariants(E)= [
+(1/4*(15*C.1^3 + 56*C.1)*x^2 + 4/3*x + 1/4*(15*C.1^3 + 56*C.1))/(x^2 + 1),
+(98/9*x^2 + 1/6*(-15*C.1^3 - 56*C.1)*x + 98/9)/(x^2 + 1),
+196/27*x/(x^2 + 1),
+(1960/81*x^2 + 1/54*(-735*C.1^3 - 2744*C.1)*x + 1960/81)/(x^2 + 1),
+0
+]
+EN-R4-SHIODA  generic137  KodairaSymbols= [ <I1, 2>, <I1, 2>, <I8, 1>, <I1, 2>, <I8, 1>, <I1, 2> ]
+EN-R4-SHIODA  generic137  LocalInformation= [ <(x^2 - 1/5*x + 1), 1, 1, 1, I1, false>, <(x^2 + 1/2*x + 1), 1, 1, 1, I1, false>, <(x + 1/8*(15*C.1^3 + 56*C.1)), 8, 1, 8, I8, true>, <(x^2 - 1/2*x + 1), 1, 1, 1, I1, false>, <(x + 1/8*(-15*C.1^3 - 56*C.1)), 8, 1, 8, I8, true>, <(x^2 + 1/5*x + 1), 1, 1, 1, I1, false> ]
+EN-R4-SHIODA  generic137  h(T)= 1
+EN-R4-SHIODA  generic137  S on curve: true
+EN-R4-SHIODA  generic137  h(S)= 2
+EN-R4-SHIODA  generic137  Gram(T,S)= 
+[1 1]
+[1 2]
+EN-R4-SHIODA  generic137  det Gram(T,S)= 1
+EN-R4-SHIODA  generic137  <T,S>= 1
+EN-R4-SHIODA  generic137  h(S-T)= 1
+EN-R4-SHIODA  generic137  <T,S-T>= 0
+EN-R4-SHIODA  generic137  IsLinearlyIndependent([T,S]): true
+EN-R4-SHIODA  generic137  Order(T)= 0  Order(S)= 0  Order(S-T)= 0
+EN-R4-SHIODA  generic2511  lam= [ 2, 5, 11 ]
+ a^2= -9/14
+ A- a^2 + A+ = 0
+ i^2= -1
+EN-R4-SHIODA  generic2511  aInvariants(E)= [
+(1/5*(14*C.1^3 + 51*C.1)*x^2 + 8/5*x + 1/5*(14*C.1^3 + 51*C.1))/(x^2 + 1),
+(242/25*x^2 + 1/25*(-56*C.1^3 - 204*C.1)*x + 242/25)/(x^2 + 1),
+968/125*x/(x^2 + 1),
+(11616/625*x^2 + 1/625*(-6776*C.1^3 - 24684*C.1)*x + 11616/625)/(x^2 + 1),
+0
+]
+EN-R4-SHIODA  generic2511  KodairaSymbols= [ <I1, 2>, <I1, 2>, <I1, 2>, <I8, 1>, <I1, 2>, <I8, 1> ]
+EN-R4-SHIODA  generic2511  LocalInformation= [ <(x^2 + 2/3*x + 1), 1, 1, 1, I1, false>, <(x^2 - 2/3*x + 1), 1, 1, 1, I1, false>, <(x^2 + 1/4*x + 1), 1, 1, 1, I1, false>, <(x + 1/10*(14*C.1^3 + 51*C.1)), 8, 1, 8, I8, true>, <(x^2 - 1/4*x + 1), 1, 1, 1, I1, false>, <(x + 1/10*(-14*C.1^3 - 51*C.1)), 8, 1, 8, I8, true> ]
+EN-R4-SHIODA  generic2511  h(T)= 1
+EN-R4-SHIODA  generic2511  S on curve: true
+EN-R4-SHIODA  generic2511  h(S)= 2
+EN-R4-SHIODA  generic2511  Gram(T,S)= 
+[1 1]
+[1 2]
+EN-R4-SHIODA  generic2511  det Gram(T,S)= 1
+EN-R4-SHIODA  generic2511  <T,S>= 1
+EN-R4-SHIODA  generic2511  h(S-T)= 1
+EN-R4-SHIODA  generic2511  <T,S-T>= 0
+EN-R4-SHIODA  generic2511  IsLinearlyIndependent([T,S]): true
+EN-R4-SHIODA  generic2511  Order(T)= 0  Order(S)= 0  Order(S-T)= 0
+EN-R4-SHIODA  pair311  lam= [ 3, 1, 1 ]
+ a^2= -5
+ A- a^2 + A+ = 0
+ i^2= -1
+EN-R4-SHIODA  pair311  aInvariants(E)= [
+(1/4*(-C.1^3 - 8*C.1)*x^2 + 12*x + 1/4*(-C.1^3 - 8*C.1))/(x^2 + 1),
+(2*x^2 + 1/2*(3*C.1^3 + 24*C.1)*x + 2)/(x^2 + 1),
+12*x/(x^2 + 1),
+1/2*(3*C.1^3 + 24*C.1)*x/(x^2 + 1),
+0
+]
+EN-R4-SHIODA  pair311  KodairaSymbols= [ <I8, 1>, <I1, 1>, <I8, 1>, <I1, 1>, <I1, 1>, <I1, 1>, <I2, 1>, <I2, 1> ]
+EN-R4-SHIODA  pair311  LocalInformation= [ <(x + 1/8*(-C.1^3 - 8*C.1)), 8, 1, 8, I8, true>, <(x + 1/4*(-C.1^2 - 12)), 1, 1, 1, I1, true>, <(x + 1/8*(C.1^3 + 8*C.1)), 8, 1, 8, I8, true>, <(x + 1/4*(C.1^2 + 12)), 1, 1, 1, I1, true>, <(x - 1/4*C.1^2), 1, 1, 1, I1, true>, <(x + 1/4*C.1^2), 1, 1, 1, I1, true>, <(x), 2, 1, 2, I2, true>, <(1/x), 2, 1, 2, I2, true> ]
+EN-R4-SHIODA  pair311  h(T)= 0
+EN-R4-SHIODA  pair311  S on curve: true
+EN-R4-SHIODA  pair311  h(S)= 1
+EN-R4-SHIODA  pair311  Gram(T,S)= 
+[0 0]
+[0 1]
+EN-R4-SHIODA  pair311  det Gram(T,S)= 0
+EN-R4-SHIODA  pair311  <T,S>= 0
+EN-R4-SHIODA  pair311  h(S-T)= 1
+EN-R4-SHIODA  pair311  <T,S-T>= 0
+EN-R4-SHIODA  pair311  IsLinearlyIndependent([T,S]): false (1 0)
+EN-R4-SHIODA  pair311  Order(T)= 4  Order(S)= 0  Order(S-T)= 0
+EN-R4-SHIODA  wall123  lam= [ 1, 2, 3 ]
+ a^2= 0  A- a^2 + A+ = 0  i^2= -1
+EN-R4-SHIODA  wall123  aInvariants(E)= [
+(2*ii*x^2 + 2*x + 2*ii)/(x^2 + 1),
+(9/2*x^2 - 2*ii*x + 9/2)/(x^2 + 1),
+9/2*x/(x^2 + 1),
+(45/16*x^2 - 9/2*ii*x + 45/16)/(x^2 + 1),
+0
+]
+EN-R4-SHIODA  wall123  KodairaSymbols= [ <I2, 1>, <I1, 2>, <I1, 2>, <I8, 1>, <I2, 1>, <I8, 1> ]
+EN-R4-SHIODA  wall123  LocalInformation= [ <(x + 1), 2, 1, 2, I2, false>, <(x^2 + 2/5*x + 1), 1, 1, 1, I1, true>, <(x^2 - 2/5*x + 1), 1, 1, 1, I1, true>, <(x - ii), 8, 1, 8, I8, true>, <(x - 1), 2, 1, 2, I2, false>, <(x + ii), 8, 1, 8, I8, true> ]
+EN-R4-SHIODA  wall123  h(T)= 1
+EN-R4-SHIODA  wall123  S0 on curve: true
+EN-R4-SHIODA  wall123  h(S)= 1
+EN-R4-SHIODA  wall123  Gram(T,S)= 
+[1 1]
+[1 1]
+EN-R4-SHIODA  wall123  det Gram(T,S)= 0
+EN-R4-SHIODA  wall123  <T,S>= 1
+EN-R4-SHIODA  wall123  h(S-T)= 0
+EN-R4-SHIODA  wall123  <T,S-T>= 0
+EN-R4-SHIODA  wall123  IsLinearlyIndependent([T,S]): false ( 1 -1)
+EN-R4-SHIODA  wall123  Order(T)= 0  Order(S)= 0  Order(S-T)= 4
+EN-R4-SHIODA generic-check u^2 + a^2 v^2 - (1+a^2) = 0
+EN-R4-SHIODA  genericW  lam= [
+(-ag^2*sg - sg)/(ag^2*sg^2 + 1),
+(ag^2*sg^2 - ag^2*sg + sg - 1)/(ag^2*sg^2 + 1),
+1
+]
+ a^2= ag^2
+ A- a^2 + A+ = 0
+ i^2= -1
+EN-R4-SHIODA genericW: KILLED by claude.ai after 32 min (worker limit; fixed-fibre blocks complete, generic block not certified)

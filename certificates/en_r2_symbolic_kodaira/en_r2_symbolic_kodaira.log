@@ -1,0 +1,73 @@
+EN-R2-K START
+EN-R2-K deg I = 8  deg J = 12  I = (16*l1^4 - 16*l1^2*l2^2 + 16*l2^4)*x^8 + (-128*l0^2*l1^2 - 128*l0^2*l2^2 + 64*l1^4 - 64*l1^2*l2^2 + 64*l2^4)*x^6 + (256*l0^4 - 256*l0^2*l1^2 - 256*l0^2*l2^2 + 96*l1^4 - 96*l1^2*l2^2 + 96*l2^4)*x^4 + (-128*l0^2*l1^2 - 128*l0^2*l2^2 + 64*l1^4 - 64*l1^2*l2^2 + 64*l2^4)*x^2 + 16*l1^4 - 16*l1^2*l2^2 + 16*l2^4
+EN-R2-K69 Res_x(I, r (+,+) ) = [
+<l2, 4>,
+<l1, 4>,
+<l0, 8>
+]
+EN-R2-K69 Res_x(I, r (-,+) ) = [
+<l2, 4>,
+<l1, 4>,
+<l0, 8>
+]
+EN-R2-K69 Res_x(I, r (+,-) ) = [
+<l2, 4>,
+<l1, 4>,
+<l0, 8>
+]
+EN-R2-K69 Res_x(I, r (-,-) ) = [
+<l2, 4>,
+<l1, 4>,
+<l0, 8>
+]
+EN-R2-K70 I(i) = 256*m0^4
+  I(-i) = 256*m0^4
+  nonzero: true
+EN-R2-K71 wall l2 = 1 l0 + 1 l1 : residual (e,d)=( 1 , -1 ) has double root x = 1
+  I(root) = 256*w0^2*w1^2 + 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = 1 l0 + 1 l1 : residual (e,d)=( -1 , -1 ) has double root x = -1
+  I(root) = 256*w0^2*w1^2 + 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = 1 l0 + -1 l1 : residual (e,d)=( 1 , 1 ) has double root x = -1
+  I(root) = 256*w0^2*w1^2 - 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = 1 l0 + -1 l1 : residual (e,d)=( -1 , 1 ) has double root x = 1
+  I(root) = 256*w0^2*w1^2 - 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = -1 l0 + 1 l1 : residual (e,d)=( 1 , -1 ) has double root x = -1
+  I(root) = 256*w0^2*w1^2 - 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = -1 l0 + 1 l1 : residual (e,d)=( -1 , -1 ) has double root x = 1
+  I(root) = 256*w0^2*w1^2 - 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = -1 l0 + -1 l1 : residual (e,d)=( 1 , 1 ) has double root x = 1
+  I(root) = 256*w0^2*w1^2 + 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K71 wall l2 = -1 l0 + -1 l1 : residual (e,d)=( -1 , 1 ) has double root x = -1
+  I(root) = 256*w0^2*w1^2 + 512*w0*w1^3 + 256*w1^4
+ nonzero: true  => I2
+EN-R2-K72 pair locus l2 = -1 l1 : deg I = 8  I(0) = 16*w1^4
+ leading coeff = 16*w1^4
+ (I(0) != 0 and deg I = 8 => c4 nonzero at 0 and at infinity): true
+EN-R2-K72   degenerate residual factors: (l1 + d*l2) = 0
+ -> r = 2 e l0 x (root x = 0) and total degree of Delta drops by 2 => root at infinity
+EN-R2-K72 pair locus l2 = 1 l1 : deg I = 8  I(0) = 16*w1^4
+ leading coeff = 16*w1^4
+ (I(0) != 0 and deg I = 8 => c4 nonzero at 0 and at infinity): true
+EN-R2-K72   degenerate residual factors: (l1 + d*l2) = 0
+ -> r = 2 e l0 x (root x = 0) and total degree of Delta drops by 2 => root at infinity
+EN-R2-K73 factorization of X^3 - 27 I X - 27 J over Q(lambda)(x):
+   degree 1  mult 1  : XX + (12*l1^2 + 12*l2^2)*$.1^4 + (-48*l0^2 + 24*l1^2 + 24*l2^2)*$.1^2 + 12*l1^2 + 12*l2^2
+   degree 2  mult 1  : XX^2 + ((-12*l1^2 - 12*l2^2)*$.1^4 + (48*l0^2 - 24*l1^2 - 24*l2^2)*$.1^2 - 12*l1^2 - 12*l2^2)*XX + (-288*l1^4 + 720*l1^2*l2^2 - 288*l2^4)*$.1^8 + (2304*l0^2*l1^2 + 2304*l0^2*l2^2 - 1152*l1^4 + 2880*l1^2*l2^2 - 1152*l2^4)*$.1^6 + (-4608*l0^4 + 4608*l0^2*l1^2 + 4608*l0^2*l2^2 - 1728*l1^4 + 4320*l1^2*l2^2 - 1728*l2^4)*$.1^4 + (2304*l0^2*l1^2 + 2304*l0^2*l2^2 - 1152*l1^4 + 2880*l1^2*l2^2 - 1152*l2^4)*$.1^2 - 288*l1^4 + 720*l1^2*l2^2 - 288*l2^4
+EN-R2-K75 discriminant of the quadratic 2-division factor (numerator factorization): [
+<x^2 - 2*l0/(l1 - l2)*x + 1, 1>,
+<x^2 + 2*l0/(l1 - l2)*x + 1, 1>,
+<x^2 - 2*l0/(l1 + l2)*x + 1, 1>,
+<x^2 + 2*l0/(l1 + l2)*x + 1, 1>
+]
+ denominator: []
+EN-R2-K75 odd-multiplicity part of disc (must be nonconstant for 'not a square generically'): x^8 + (-8*l0^2*l1^2 - 8*l0^2*l2^2 + 4*l1^4 - 8*l1^2*l2^2 + 4*l2^4)/(l1^4 - 2*l1^2*l2^2 + l2^4)*x^6 + (16*l0^4 - 16*l0^2*l1^2 - 16*l0^2*l2^2 + 6*l1^4 - 12*l1^2*l2^2 + 6*l2^4)/(l1^4 - 2*l1^2*l2^2 + l2^4)*x^4 + (-8*l0^2*l1^2 - 8*l0^2*l2^2 + 4*l1^4 - 8*l1^2*l2^2 + 4*l2^4)/(l1^4 - 2*l1^2*l2^2 + l2^4)*x^2 + 1
+ degree: 8
+EN-R2-K73 VERDICT: generic 2-torsion of the Jacobian over Q(lambda)(x) is exactly Z/2 from the linear factor; full 2-torsion (Z/2)^2 iff the odd part above becomes a square in Q(lambda)(x), i.e. never for the generic point (degree > 0)
+EN-R2-K75b (Z/4 symbolic) moved to en_r2_pair_Z4 (1-variable normalisation); 3-variable run terminated by claude.ai

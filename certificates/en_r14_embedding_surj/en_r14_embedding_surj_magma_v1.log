@@ -1,0 +1,14 @@
+Magma V2.29-7     Thu Aug 27 2026 16:16:48 on A9Mega   [Seed = 4279913282]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r14_embedding_surj_magma_v1.m"
+EN-R14-SURJM 11 generators (2 permutations, -1, 8 Eichler transvections) are integral isometries of Gram(U(2)+U(2))  == true: true
+EN-R14-SURJM |GL_4(F_2)| = 20160, |O(q_T)| (brute force, q = ab+cd) = 72  == (20160, 72): true
+EN-R14-SURJM image of <generators> mod 2: order 72, contained in O(q_T): true, equal to O(q_T): true  == (72, true, true): true
+EN-R14-SURJM hence O(U(2)+U(2)) -> O(q_T) is surjective  == true: true
+EN-R14-SURJM O(q_T) group order 72 and non-abelian, |center| = 1  == (true, 1): true
+EN-R14-SURJM NEGCTRL NC1 |O(q_minus)| = 120 (O^-_4(2)), #image elements preserving q_minus = 12  == (120, <72): true
+EN-R14-SURJM NEGCTRL NC2 image of {P, Q, -1} mod 2 has order 8  == < 72: true
+R14 EN-R14-SURJM DONE
+
+Total time: 0.710 seconds, Total memory usage: 32.09MB

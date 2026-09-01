@@ -1,0 +1,287 @@
+Magma V2.29-7     Wed Aug 26 2026 01:11:40 on A9Mega   [Seed = 1021038684]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r5_ws_weight2_v5.m"
+EN-R5-W2 START weight2 v5 (G = Q(i)(m1,m2), lambda = (1,m1,m2); special fibre m2 = 7 over F = Q(i)(u), u = m1 - 3; two opens U+ / U-); MAXSTAGE = 8
+EN-R5-W2 model W = Y^2 - X^3 - A4(x) X - A6(x); deg I, J over G: 8 12  over F: 8 12
+EN-R5-W2 census G  Disc == 2^4*3^9*(4I^3-J^2): true  deg Disc = 24
+EN-R5-W2 census G  (4I^3-J^2) divisible by 110592*m1^4*m2^4*(x^2+1)^8: true  residual degree: 8  residual squarefree over G: true  Res(residual, x^2+1): 256
+EN-R5-W2 census G  leading coefficient of Disc (fibre at x = infinity), factorisation over K[m1,m2]: [<n2,4>;<n1,4>;<n1 - n2,2>;<n1 + n2,2>]  value on C (m1=3+u, m2=7): 83623270219776*u^8 + 2006958485274624*u^7 + 12877983613845504*u^6 - 21073064095383552*u^5 - 431412451063824384*u^4 - 878044337307648000*u^3 + 2591986883732176896*u^2 + 11198828347832401920*u + 10837575820482969600  nonzero on C: true
+EN-R5-W2 census G  I(i), I(-i): 256 256
+EN-R5-W2 census G  stage0 chart(x,X,Y) singular subscheme dim= 0  points [[-48,0,-i];[-48,0,i]]  all G-rational: true  t= 1.720
+EN-R5-W2 census F  stage0 chart(x,X,Y) singular subscheme dim= 0  points [[-48,0,-i];[-48,0,i]]
+EN-R5-W2 census    spec(G points) == F points: true
+EN-R5-W2 census G  stage0 chart(x,X,Z;Y=1)  singular subscheme dim= -1  points []  all G-rational: true  t= 12.850
+EN-R5-W2 census G  stage0 chart(w,X,Y)  singular subscheme dim= 0  points [[-48,0,-i];[-48,0,i]]  all G-rational: true  t= 13.900
+EN-R5-W2 census G  stage0 chart(w,X,Z;Y=1)  singular subscheme dim= -1  points []  all G-rational: true  t= 25.310
+EN-R5-W2 census time 25.310
+EN-R5-W2 ===== section x = 1 * i : open U = { x + 1 * i != 0 } =====
+EN-R5-W2 section 1  stage0 points in U: G [[-48,0,i]]  F [[-48,0,i]]
+EN-R5-W2 CENTRE sec= 1  stage= 1  chart= C  pt= [-48,0,i]
+EN-R5-W2 section 1  stage 1  chart C  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [-48,0,i]
+EN-R5-W2 section 1  stage 1  chart C  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 0.010
+EN-R5-W2 section 1  stage 1  chart C1  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.010
+EN-R5-W2 section 1  stage 1  chart C1  denominator factors: []
+EN-R5-W2 section 1  stage 1  chart C1  sing points G: [[0,0,-1/96*i]]  F: [[0,0,-1/96*i]]  specialisations match: true
+EN-R5-W2 section 1  stage 1  chart C2  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 0.010
+EN-R5-W2 section 1  stage 1  chart C2  denominator factors: []
+EN-R5-W2 section 1  stage 1  chart C3  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.010
+EN-R5-W2 section 1  stage 1  chart C3  denominator factors: []
+EN-R5-W2 section 1  stage 1  chart C3  sing points G: [[96*i,0,0]]  F: [[96*i,0,0]]  specialisations match: true
+EN-R5-W2 section 1  stage 1  done: charts still singular in U (F side): [C1,C3]  leaf charts so far: 1  t= 0.010
+EN-R5-W2 CENTRE sec= 1  stage= 2  chart= C1  pt= [0,0,-1/96*i]
+EN-R5-W2 section 1  stage 2  chart C1  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,-1/96*i]
+EN-R5-W2 section 1  stage 2  chart C1  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 0.020
+EN-R5-W2 section 1  stage 2  chart C11  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.030
+EN-R5-W2 section 1  stage 2  chart C11  denominator factors: []
+EN-R5-W2 section 1  stage 2  chart C11  sing points G: [[0,0,-1/18432*i*m1^2 - 1/18432*i*m2^2 - 1/18432*i]]  F: [[0,0,-1/18432*i*u^2 - 1/3072*i*u - 59/18432*i]]  specialisations match: true
+EN-R5-W2 section 1  stage 2  chart C12  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 0.030
+EN-R5-W2 section 1  stage 2  chart C12  denominator factors: []
+EN-R5-W2 section 1  stage 2  chart C13  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.040
+EN-R5-W2 section 1  stage 2  chart C13  denominator factors: []
+EN-R5-W2 section 1  stage 2  chart C13  sing points G: [[18432*i/(m1^2 + m2^2 + 1),0,0]]  F: [[18432*i/(u^2 + 6*u + 59),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= 1  stage= 2  chart= C3  pt= [96*i,0,0]
+EN-R5-W2 section 1  stage 2  chart C3  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [96*i,0,0]
+EN-R5-W2 section 1  stage 2  chart C3  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 0.040
+EN-R5-W2 section 1  stage 2  chart C31  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.040
+EN-R5-W2 section 1  stage 2  chart C31  denominator factors: []
+EN-R5-W2 section 1  stage 2  chart C31  sing points G: [[0,0,1/48/(m1^2 + m2^2 + 1)]]  F: [[0,0,1/48/(u^2 + 6*u + 59)]]  specialisations match: true
+EN-R5-W2 section 1  stage 2  chart C32  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 0.050
+EN-R5-W2 section 1  stage 2  chart C32  denominator factors: []
+EN-R5-W2 section 1  stage 2  chart C33  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.050
+EN-R5-W2 section 1  stage 2  chart C33  denominator factors: []
+EN-R5-W2 section 1  stage 2  chart C33  sing points G: [[48*m1^2 + 48*m2^2 + 48,0,0]]  F: [[48*u^2 + 288*u + 2832,0,0]]  specialisations match: true
+EN-R5-W2 section 1  stage 2  done: charts still singular in U (F side): [C11,C13,C31,C33]  leaf charts so far: 3  t= 0.050
+EN-R5-W2 CENTRE sec= 1  stage= 3  chart= C11  pt= [0,0,-1/18432*i*m1^2 - 1/18432*i*m2^2 - 1/18432*i]
+EN-R5-W2 section 1  stage 3  chart C11  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,-1/18432*i*u^2 - 1/3072*i*u - 59/18432*i]
+EN-R5-W2 section 1  stage 3  chart C11  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 0.120
+EN-R5-W2 section 1  stage 3  chart C111  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.190
+EN-R5-W2 section 1  stage 3  chart C111  denominator factors: []
+EN-R5-W2 section 1  stage 3  chart C111  sing points G: [[0,0,-1/1769472*i*m1^4 - 1/884736*i*m1^2*m2^2 - 1/1769472*i*m1^2 - 1/1769472*i*m2^4 - 1/1769472*i*m2^2 - 1/1769472*i]]  F: [[0,0,-1/1769472*i*u^4 - 1/147456*i*u^3 - 17/196608*i*u^2 - 13/32768*i*u - 1141/589824*i]]  specialisations match: true
+EN-R5-W2 section 1  stage 3  chart C112  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 0.220
+EN-R5-W2 section 1  stage 3  chart C112  denominator factors: []
+EN-R5-W2 section 1  stage 3  chart C113  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 0.260
+EN-R5-W2 section 1  stage 3  chart C113  denominator factors: []
+EN-R5-W2 section 1  stage 3  chart C113  sing points G: [[1769472*i/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1),0,0]]  F: [[1769472*i/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= 1  stage= 3  chart= C13  pt= [18432*i/(m1^2 + m2^2 + 1),0,0]
+EN-R5-W2 section 1  stage 3  chart C13  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [18432*i/(u^2 + 6*u + 59),0,0]
+EN-R5-W2 section 1  stage 3  chart C13  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 0.760
+EN-R5-W2 section 1  stage 3  chart C131  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 2.540
+EN-R5-W2 section 1  stage 3  chart C131  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section 1  stage 3  chart C131  sing points G: [[0,0,(1/3538944*m1^6 + 1/1179648*m1^4*m2^2 + 1/1179648*m1^4 + 1/1179648*m1^2*m2^4 + 1/589824*m1^2*m2^2 + 1/1179648*m1^2 + 1/3538944*m2^6 + 1/1179648*m2^4 + 1/1179648*m2^2 + 1/3538944)/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1)]]  F: [[0,0,(1/3538944*u^6 + 1/196608*u^5 + 95/1179648*u^4 + 65/98304*u^3 + 5605/1179648*u^2 + 3481/196608*u + 205379/3538944)/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423)]]  specialisations match: true
+EN-R5-W2 section 1  stage 3  chart C132  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 3.820
+EN-R5-W2 section 1  stage 3  chart C132  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section 1  stage 3  chart C133  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 5.190
+EN-R5-W2 section 1  stage 3  chart C133  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section 1  stage 3  chart C133  sing points G: [[(3538944*m1^4 + 7077888*m1^2*m2^2 + 3538944*m1^2 + 3538944*m2^4 + 3538944*m2^2 + 3538944)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1),0,0]]  F: [[(3538944*u^4 + 42467328*u^3 + 541458432*u^2 + 2484338688*u + 12113805312)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= 1  stage= 3  chart= C31  pt= [0,0,1/48/(m1^2 + m2^2 + 1)]
+EN-R5-W2 section 1  stage 3  chart C31  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,1/48/(u^2 + 6*u + 59)]
+EN-R5-W2 section 1  stage 3  chart C31  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 5.280
+EN-R5-W2 section 1  stage 3  chart C311  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 5.590
+EN-R5-W2 section 1  stage 3  chart C311  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section 1  stage 3  chart C311  sing points G: [[0,0,(1/2304*i*m1^2 + 1/2304*i*m2^2)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1)]]  F: [[0,0,(1/2304*i*u^2 + 1/384*i*u + 29/1152*i)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379)]]  specialisations match: true
+EN-R5-W2 section 1  stage 3  chart C312  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 5.710
+EN-R5-W2 section 1  stage 3  chart C312  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section 1  stage 3  chart C313  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 5.840
+EN-R5-W2 section 1  stage 3  chart C313  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section 1  stage 3  chart C313  sing points G: [[(-2304*i*m1^6 - 6912*i*m1^4*m2^2 - 6912*i*m1^4 - 6912*i*m1^2*m2^4 - 13824*i*m1^2*m2^2 - 6912*i*m1^2 - 2304*i*m2^6 - 6912*i*m2^4 - 6912*i*m2^2 - 2304*i)/(m1^2 + m2^2),0,0]]  F: [[(-2304*i*u^6 - 41472*i*u^5 - 656640*i*u^4 - 5391360*i*u^3 - 38741760*i*u^2 - 144364032*i*u - 473193216*i)/(u^2 + 6*u + 58),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= 1  stage= 3  chart= C33  pt= [48*m1^2 + 48*m2^2 + 48,0,0]
+EN-R5-W2 section 1  stage 3  chart C33  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [48*u^2 + 288*u + 2832,0,0]
+EN-R5-W2 section 1  stage 3  chart C33  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 5.840
+EN-R5-W2 section 1  stage 3  chart C331  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 5.840
+EN-R5-W2 section 1  stage 3  chart C331  denominator factors: []
+EN-R5-W2 section 1  stage 3  chart C331  sing points G: [[0,0,1/48*i/(m1^2 + m2^2)]]  F: [[0,0,1/48*i/(u^2 + 6*u + 58)]]  specialisations match: true
+EN-R5-W2 section 1  stage 3  chart C332  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 5.840
+EN-R5-W2 section 1  stage 3  chart C332  denominator factors: []
+EN-R5-W2 section 1  stage 3  chart C333  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 5.850
+EN-R5-W2 section 1  stage 3  chart C333  denominator factors: []
+EN-R5-W2 section 1  stage 3  chart C333  sing points G: [[-48*i*m1^2 - 48*i*m2^2,0,0]]  F: [[-48*i*u^2 - 288*i*u - 2784*i,0,0]]  specialisations match: true
+EN-R5-W2 section 1  stage 3  done: charts still singular in U (F side): [C111,C113,C131,C133,C311,C313,C331,C333]  leaf charts so far: 7  t= 5.850
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C111  pt= [0,0,-1/1769472*i*m1^4 - 1/884736*i*m1^2*m2^2 - 1/1769472*i*m1^2 - 1/1769472*i*m2^4 - 1/1769472*i*m2^2 - 1/1769472*i]
+EN-R5-W2 section 1  stage 4  chart C111  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,-1/1769472*i*u^4 - 1/147456*i*u^3 - 17/196608*i*u^2 - 13/32768*i*u - 1141/589824*i]
+EN-R5-W2 section 1  stage 4  chart C111  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 6.130
+EN-R5-W2 section 1  stage 4  chart C1111  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 6.130
+EN-R5-W2 section 1  stage 4  chart C1112  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 6.130
+EN-R5-W2 section 1  stage 4  chart C1113  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 6.130
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C113  pt= [1769472*i/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1),0,0]
+EN-R5-W2 section 1  stage 4  chart C113  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [1769472*i/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423),0,0]
+EN-R5-W2 section 1  stage 4  chart C113  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 17.750
+EN-R5-W2 section 1  stage 4  chart C1131  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 17.750
+EN-R5-W2 section 1  stage 4  chart C1132  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 17.750
+EN-R5-W2 section 1  stage 4  chart C1133  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 17.760
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C131  pt= [0,0,(1/3538944*m1^6 + 1/1179648*m1^4*m2^2 + 1/1179648*m1^4 + 1/1179648*m1^2*m2^4 + 1/589824*m1^2*m2^2 + 1/1179648*m1^2 + 1/3538944*m2^6 + 1/1179648*m2^4 + 1/1179648*m2^2 + 1/3538944)/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1)]
+EN-R5-W2 section 1  stage 4  chart C131  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,(1/3538944*u^6 + 1/196608*u^5 + 95/1179648*u^4 + 65/98304*u^3 + 5605/1179648*u^2 + 3481/196608*u + 205379/3538944)/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423)]
+EN-R5-W2 section 1  stage 4  chart C131  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 105.370
+EN-R5-W2 section 1  stage 4  chart C1311  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 105.370
+EN-R5-W2 section 1  stage 4  chart C1312  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 105.370
+EN-R5-W2 section 1  stage 4  chart C1313  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 105.370
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C133  pt= [(3538944*m1^4 + 7077888*m1^2*m2^2 + 3538944*m1^2 + 3538944*m2^4 + 3538944*m2^2 + 3538944)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1),0,0]
+EN-R5-W2 section 1  stage 4  chart C133  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [(3538944*u^4 + 42467328*u^3 + 541458432*u^2 + 2484338688*u + 12113805312)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379),0,0]
+EN-R5-W2 section 1  stage 4  chart C133  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 115.640
+EN-R5-W2 section 1  stage 4  chart C1331  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 115.640
+EN-R5-W2 section 1  stage 4  chart C1332  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 115.640
+EN-R5-W2 section 1  stage 4  chart C1333  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 115.640
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C311  pt= [0,0,(1/2304*i*m1^2 + 1/2304*i*m2^2)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1)]
+EN-R5-W2 section 1  stage 4  chart C311  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,(1/2304*i*u^2 + 1/384*i*u + 29/1152*i)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379)]
+EN-R5-W2 section 1  stage 4  chart C311  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 117.410
+EN-R5-W2 section 1  stage 4  chart C3111  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 117.410
+EN-R5-W2 section 1  stage 4  chart C3112  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 117.410
+EN-R5-W2 section 1  stage 4  chart C3113  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 117.410
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C313  pt= [(-2304*i*m1^6 - 6912*i*m1^4*m2^2 - 6912*i*m1^4 - 6912*i*m1^2*m2^4 - 13824*i*m1^2*m2^2 - 6912*i*m1^2 - 2304*i*m2^6 - 6912*i*m2^4 - 6912*i*m2^2 - 2304*i)/(m1^2 + m2^2),0,0]
+EN-R5-W2 section 1  stage 4  chart C313  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [(-2304*i*u^6 - 41472*i*u^5 - 656640*i*u^4 - 5391360*i*u^3 - 38741760*i*u^2 - 144364032*i*u - 473193216*i)/(u^2 + 6*u + 58),0,0]
+EN-R5-W2 section 1  stage 4  chart C313  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 119.320
+EN-R5-W2 section 1  stage 4  chart C3131  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.320
+EN-R5-W2 section 1  stage 4  chart C3132  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.320
+EN-R5-W2 section 1  stage 4  chart C3133  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.320
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C331  pt= [0,0,1/48*i/(m1^2 + m2^2)]
+EN-R5-W2 section 1  stage 4  chart C331  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,1/48*i/(u^2 + 6*u + 58)]
+EN-R5-W2 section 1  stage 4  chart C331  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 119.370
+EN-R5-W2 section 1  stage 4  chart C3311  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.370
+EN-R5-W2 section 1  stage 4  chart C3312  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.370
+EN-R5-W2 section 1  stage 4  chart C3313  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.370
+EN-R5-W2 CENTRE sec= 1  stage= 4  chart= C333  pt= [-48*i*m1^2 - 48*i*m2^2,0,0]
+EN-R5-W2 section 1  stage 4  chart C333  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [-48*i*u^2 - 288*i*u - 2784*i,0,0]
+EN-R5-W2 section 1  stage 4  chart C333  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 119.370
+EN-R5-W2 section 1  stage 4  chart C3331  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.370
+EN-R5-W2 section 1  stage 4  chart C3332  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.370
+EN-R5-W2 section 1  stage 4  chart C3333  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 119.370
+EN-R5-W2 section 1  stage 4  done: charts still singular in U (F side): []  leaf charts so far: 31  t= 119.380
+EN-R5-W2 section 1  final: blow-ups 15  charts still singular: 0  leaf charts: 31  (complete = 15 / 0 / 31)
+EN-R5-W2 ===== section x = -1 * i : open U = { x + -1 * i != 0 } =====
+EN-R5-W2 section -1  stage0 points in U: G [[-48,0,-i]]  F [[-48,0,-i]]
+EN-R5-W2 CENTRE sec= -1  stage= 1  chart= C  pt= [-48,0,-i]
+EN-R5-W2 section -1  stage 1  chart C  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [-48,0,-i]
+EN-R5-W2 section -1  stage 1  chart C  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 119.380
+EN-R5-W2 section -1  stage 1  chart C1  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.390
+EN-R5-W2 section -1  stage 1  chart C1  denominator factors: []
+EN-R5-W2 section -1  stage 1  chart C1  sing points G: [[0,0,1/96*i]]  F: [[0,0,1/96*i]]  specialisations match: true
+EN-R5-W2 section -1  stage 1  chart C2  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 119.390
+EN-R5-W2 section -1  stage 1  chart C2  denominator factors: []
+EN-R5-W2 section -1  stage 1  chart C3  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.390
+EN-R5-W2 section -1  stage 1  chart C3  denominator factors: []
+EN-R5-W2 section -1  stage 1  chart C3  sing points G: [[-96*i,0,0]]  F: [[-96*i,0,0]]  specialisations match: true
+EN-R5-W2 section -1  stage 1  done: charts still singular in U (F side): [C1,C3]  leaf charts so far: 1  t= 119.390
+EN-R5-W2 CENTRE sec= -1  stage= 2  chart= C1  pt= [0,0,1/96*i]
+EN-R5-W2 section -1  stage 2  chart C1  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,1/96*i]
+EN-R5-W2 section -1  stage 2  chart C1  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 119.400
+EN-R5-W2 section -1  stage 2  chart C11  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.410
+EN-R5-W2 section -1  stage 2  chart C11  denominator factors: []
+EN-R5-W2 section -1  stage 2  chart C11  sing points G: [[0,0,1/18432*i*m1^2 + 1/18432*i*m2^2 + 1/18432*i]]  F: [[0,0,1/18432*i*u^2 + 1/3072*i*u + 59/18432*i]]  specialisations match: true
+EN-R5-W2 section -1  stage 2  chart C12  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 119.410
+EN-R5-W2 section -1  stage 2  chart C12  denominator factors: []
+EN-R5-W2 section -1  stage 2  chart C13  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.410
+EN-R5-W2 section -1  stage 2  chart C13  denominator factors: []
+EN-R5-W2 section -1  stage 2  chart C13  sing points G: [[-18432*i/(m1^2 + m2^2 + 1),0,0]]  F: [[-18432*i/(u^2 + 6*u + 59),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= -1  stage= 2  chart= C3  pt= [-96*i,0,0]
+EN-R5-W2 section -1  stage 2  chart C3  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [-96*i,0,0]
+EN-R5-W2 section -1  stage 2  chart C3  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 119.420
+EN-R5-W2 section -1  stage 2  chart C31  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.420
+EN-R5-W2 section -1  stage 2  chart C31  denominator factors: []
+EN-R5-W2 section -1  stage 2  chart C31  sing points G: [[0,0,1/48/(m1^2 + m2^2 + 1)]]  F: [[0,0,1/48/(u^2 + 6*u + 59)]]  specialisations match: true
+EN-R5-W2 section -1  stage 2  chart C32  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 119.420
+EN-R5-W2 section -1  stage 2  chart C32  denominator factors: []
+EN-R5-W2 section -1  stage 2  chart C33  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.420
+EN-R5-W2 section -1  stage 2  chart C33  denominator factors: []
+EN-R5-W2 section -1  stage 2  chart C33  sing points G: [[48*m1^2 + 48*m2^2 + 48,0,0]]  F: [[48*u^2 + 288*u + 2832,0,0]]  specialisations match: true
+EN-R5-W2 section -1  stage 2  done: charts still singular in U (F side): [C11,C13,C31,C33]  leaf charts so far: 3  t= 119.420
+EN-R5-W2 CENTRE sec= -1  stage= 3  chart= C11  pt= [0,0,1/18432*i*m1^2 + 1/18432*i*m2^2 + 1/18432*i]
+EN-R5-W2 section -1  stage 3  chart C11  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,1/18432*i*u^2 + 1/3072*i*u + 59/18432*i]
+EN-R5-W2 section -1  stage 3  chart C11  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 119.490
+EN-R5-W2 section -1  stage 3  chart C111  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.570
+EN-R5-W2 section -1  stage 3  chart C111  denominator factors: []
+EN-R5-W2 section -1  stage 3  chart C111  sing points G: [[0,0,1/1769472*i*m1^4 + 1/884736*i*m1^2*m2^2 + 1/1769472*i*m1^2 + 1/1769472*i*m2^4 + 1/1769472*i*m2^2 + 1/1769472*i]]  F: [[0,0,1/1769472*i*u^4 + 1/147456*i*u^3 + 17/196608*i*u^2 + 13/32768*i*u + 1141/589824*i]]  specialisations match: true
+EN-R5-W2 section -1  stage 3  chart C112  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 119.590
+EN-R5-W2 section -1  stage 3  chart C112  denominator factors: []
+EN-R5-W2 section -1  stage 3  chart C113  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 119.630
+EN-R5-W2 section -1  stage 3  chart C113  denominator factors: []
+EN-R5-W2 section -1  stage 3  chart C113  sing points G: [[-1769472*i/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1),0,0]]  F: [[-1769472*i/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= -1  stage= 3  chart= C13  pt= [-18432*i/(m1^2 + m2^2 + 1),0,0]
+EN-R5-W2 section -1  stage 3  chart C13  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [-18432*i/(u^2 + 6*u + 59),0,0]
+EN-R5-W2 section -1  stage 3  chart C13  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 120.140
+EN-R5-W2 section -1  stage 3  chart C131  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 121.950
+EN-R5-W2 section -1  stage 3  chart C131  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section -1  stage 3  chart C131  sing points G: [[0,0,(1/3538944*m1^6 + 1/1179648*m1^4*m2^2 + 1/1179648*m1^4 + 1/1179648*m1^2*m2^4 + 1/589824*m1^2*m2^2 + 1/1179648*m1^2 + 1/3538944*m2^6 + 1/1179648*m2^4 + 1/1179648*m2^2 + 1/3538944)/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1)]]  F: [[0,0,(1/3538944*u^6 + 1/196608*u^5 + 95/1179648*u^4 + 65/98304*u^3 + 5605/1179648*u^2 + 3481/196608*u + 205379/3538944)/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423)]]  specialisations match: true
+EN-R5-W2 section -1  stage 3  chart C132  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 123.250
+EN-R5-W2 section -1  stage 3  chart C132  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section -1  stage 3  chart C133  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 124.630
+EN-R5-W2 section -1  stage 3  chart C133  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section -1  stage 3  chart C133  sing points G: [[(3538944*m1^4 + 7077888*m1^2*m2^2 + 3538944*m1^2 + 3538944*m2^4 + 3538944*m2^2 + 3538944)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1),0,0]]  F: [[(3538944*u^4 + 42467328*u^3 + 541458432*u^2 + 2484338688*u + 12113805312)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= -1  stage= 3  chart= C31  pt= [0,0,1/48/(m1^2 + m2^2 + 1)]
+EN-R5-W2 section -1  stage 3  chart C31  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,1/48/(u^2 + 6*u + 59)]
+EN-R5-W2 section -1  stage 3  chart C31  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 124.720
+EN-R5-W2 section -1  stage 3  chart C311  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 125.030
+EN-R5-W2 section -1  stage 3  chart C311  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section -1  stage 3  chart C311  sing points G: [[0,0,(-1/2304*i*m1^2 - 1/2304*i*m2^2)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1)]]  F: [[0,0,(-1/2304*i*u^2 - 1/384*i*u - 29/1152*i)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379)]]  specialisations match: true
+EN-R5-W2 section -1  stage 3  chart C312  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 125.150
+EN-R5-W2 section -1  stage 3  chart C312  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section -1  stage 3  chart C313  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 1  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 125.280
+EN-R5-W2 section -1  stage 3  chart C313  denominator factors: [n1^2 + n2^2 + 1]
+EN-R5-W2 section -1  stage 3  chart C313  sing points G: [[(2304*i*m1^6 + 6912*i*m1^4*m2^2 + 6912*i*m1^4 + 6912*i*m1^2*m2^4 + 13824*i*m1^2*m2^2 + 6912*i*m1^2 + 2304*i*m2^6 + 6912*i*m2^4 + 6912*i*m2^2 + 2304*i)/(m1^2 + m2^2),0,0]]  F: [[(2304*i*u^6 + 41472*i*u^5 + 656640*i*u^4 + 5391360*i*u^3 + 38741760*i*u^2 + 144364032*i*u + 473193216*i)/(u^2 + 6*u + 58),0,0]]  specialisations match: true
+EN-R5-W2 CENTRE sec= -1  stage= 3  chart= C33  pt= [48*m1^2 + 48*m2^2 + 48,0,0]
+EN-R5-W2 section -1  stage 3  chart C33  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [48*u^2 + 288*u + 2832,0,0]
+EN-R5-W2 section -1  stage 3  chart C33  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): false  t= 125.280
+EN-R5-W2 section -1  stage 3  chart C331  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 125.280
+EN-R5-W2 section -1  stage 3  chart C331  denominator factors: []
+EN-R5-W2 section -1  stage 3  chart C331  sing points G: [[0,0,-1/48*i/(m1^2 + m2^2)]]  F: [[0,0,-1/48*i/(u^2 + 6*u + 58)]]  specialisations match: true
+EN-R5-W2 section -1  stage 3  chart C332  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim -1  #F sing pts in U: 0  #G sing pts in U: 0  (G Jacobian not computed = -9): -9  t= 125.280
+EN-R5-W2 section -1  stage 3  chart C332  denominator factors: []
+EN-R5-W2 section -1  stage 3  chart C333  m G/F: 2 2  denominator factors of Wt_G nonzero on C: true  #factors 0  spec(Wt_G) nonzero: true  spec(Wt_G) == Wt_F (commutation): true  F sing on E dim 0  #F sing pts in U: 1  #G sing pts in U: 1  (G Jacobian not computed = -9): 0  t= 125.290
+EN-R5-W2 section -1  stage 3  chart C333  denominator factors: []
+EN-R5-W2 section -1  stage 3  chart C333  sing points G: [[48*i*m1^2 + 48*i*m2^2,0,0]]  F: [[48*i*u^2 + 288*i*u + 2784*i,0,0]]  specialisations match: true
+EN-R5-W2 section -1  stage 3  done: charts still singular in U (F side): [C111,C113,C131,C133,C311,C313,C331,C333]  leaf charts so far: 7  t= 125.290
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C111  pt= [0,0,1/1769472*i*m1^4 + 1/884736*i*m1^2*m2^2 + 1/1769472*i*m1^2 + 1/1769472*i*m2^4 + 1/1769472*i*m2^2 + 1/1769472*i]
+EN-R5-W2 section -1  stage 4  chart C111  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,1/1769472*i*u^4 + 1/147456*i*u^3 + 17/196608*i*u^2 + 13/32768*i*u + 1141/589824*i]
+EN-R5-W2 section -1  stage 4  chart C111  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 125.580
+EN-R5-W2 section -1  stage 4  chart C1111  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 125.580
+EN-R5-W2 section -1  stage 4  chart C1112  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 125.580
+EN-R5-W2 section -1  stage 4  chart C1113  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 125.580
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C113  pt= [-1769472*i/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1),0,0]
+EN-R5-W2 section -1  stage 4  chart C113  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [-1769472*i/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423),0,0]
+EN-R5-W2 section -1  stage 4  chart C113  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 137.470
+EN-R5-W2 section -1  stage 4  chart C1131  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 137.470
+EN-R5-W2 section -1  stage 4  chart C1132  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 137.470
+EN-R5-W2 section -1  stage 4  chart C1133  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 137.470
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C131  pt= [0,0,(1/3538944*m1^6 + 1/1179648*m1^4*m2^2 + 1/1179648*m1^4 + 1/1179648*m1^2*m2^4 + 1/589824*m1^2*m2^2 + 1/1179648*m1^2 + 1/3538944*m2^6 + 1/1179648*m2^4 + 1/1179648*m2^2 + 1/3538944)/(m1^4 + 2*m1^2*m2^2 + m1^2 + m2^4 + m2^2 + 1)]
+EN-R5-W2 section -1  stage 4  chart C131  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,(1/3538944*u^6 + 1/196608*u^5 + 95/1179648*u^4 + 65/98304*u^3 + 5605/1179648*u^2 + 3481/196608*u + 205379/3538944)/(u^4 + 12*u^3 + 153*u^2 + 702*u + 3423)]
+EN-R5-W2 section -1  stage 4  chart C131  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 225.550
+EN-R5-W2 section -1  stage 4  chart C1311  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 225.550
+EN-R5-W2 section -1  stage 4  chart C1312  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 225.550
+EN-R5-W2 section -1  stage 4  chart C1313  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 225.550
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C133  pt= [(3538944*m1^4 + 7077888*m1^2*m2^2 + 3538944*m1^2 + 3538944*m2^4 + 3538944*m2^2 + 3538944)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1),0,0]
+EN-R5-W2 section -1  stage 4  chart C133  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [(3538944*u^4 + 42467328*u^3 + 541458432*u^2 + 2484338688*u + 12113805312)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379),0,0]
+EN-R5-W2 section -1  stage 4  chart C133  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 235.870
+EN-R5-W2 section -1  stage 4  chart C1331  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 235.870
+EN-R5-W2 section -1  stage 4  chart C1332  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 235.870
+EN-R5-W2 section -1  stage 4  chart C1333  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 235.870
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C311  pt= [0,0,(-1/2304*i*m1^2 - 1/2304*i*m2^2)/(m1^6 + 3*m1^4*m2^2 + 3*m1^4 + 3*m1^2*m2^4 + 6*m1^2*m2^2 + 3*m1^2 + m2^6 + 3*m2^4 + 3*m2^2 + 1)]
+EN-R5-W2 section -1  stage 4  chart C311  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,(-1/2304*i*u^2 - 1/384*i*u - 29/1152*i)/(u^6 + 18*u^5 + 285*u^4 + 2340*u^3 + 16815*u^2 + 62658*u + 205379)]
+EN-R5-W2 section -1  stage 4  chart C311  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 237.640
+EN-R5-W2 section -1  stage 4  chart C3111  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 237.640
+EN-R5-W2 section -1  stage 4  chart C3112  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 237.640
+EN-R5-W2 section -1  stage 4  chart C3113  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 237.640
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C313  pt= [(2304*i*m1^6 + 6912*i*m1^4*m2^2 + 6912*i*m1^4 + 6912*i*m1^2*m2^4 + 13824*i*m1^2*m2^2 + 6912*i*m1^2 + 2304*i*m2^6 + 6912*i*m2^4 + 6912*i*m2^2 + 2304*i)/(m1^2 + m2^2),0,0]
+EN-R5-W2 section -1  stage 4  chart C313  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [(2304*i*u^6 + 41472*i*u^5 + 656640*i*u^4 + 5391360*i*u^3 + 38741760*i*u^2 + 144364032*i*u + 473193216*i)/(u^2 + 6*u + 58),0,0]
+EN-R5-W2 section -1  stage 4  chart C313  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 239.560
+EN-R5-W2 section -1  stage 4  chart C3131  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.560
+EN-R5-W2 section -1  stage 4  chart C3132  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.560
+EN-R5-W2 section -1  stage 4  chart C3133  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.560
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C331  pt= [0,0,-1/48*i/(m1^2 + m2^2)]
+EN-R5-W2 section -1  stage 4  chart C331  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [0,0,-1/48*i/(u^2 + 6*u + 58)]
+EN-R5-W2 section -1  stage 4  chart C331  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 239.610
+EN-R5-W2 section -1  stage 4  chart C3311  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.610
+EN-R5-W2 section -1  stage 4  chart C3312  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.610
+EN-R5-W2 section -1  stage 4  chart C3313  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.610
+EN-R5-W2 CENTRE sec= -1  stage= 4  chart= C333  pt= [48*i*m1^2 + 48*i*m2^2,0,0]
+EN-R5-W2 section -1  stage 4  chart C333  blowing up G-centre; spec(G-centre) == F-centre (curve v3 side): true  F-centre: [48*i*u^2 + 288*i*u + 2784*i,0,0]
+EN-R5-W2 section -1  stage 4  chart C333  ORDER-LEMMA premises: G-centre is a singular point of the G-chart (f = f_X = f_Y = f_x = 0 by evaluation): true  centre coordinates regular along C: true  s(centre) == F-centre: true  F-side m = 2 in all three charts: true  leaf triple (no F singular point in any chart): true  t= 239.610
+EN-R5-W2 section -1  stage 4  chart C3331  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.610
+EN-R5-W2 section -1  stage 4  chart C3332  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.610
+EN-R5-W2 section -1  stage 4  chart C3333  LEAF (order lemma): m G/F = 2 2, Wt_G in R_1[T,v], s(Wt_G) == Wt_F, s(Wt_G) != 0 -- all implied by the premises above; F sing on E dim -1  #F sing pts in U: 0  t= 239.610
+EN-R5-W2 section -1  stage 4  done: charts still singular in U (F side): []  leaf charts so far: 31  t= 239.620
+EN-R5-W2 section -1  final: blow-ups 15  charts still singular: 0  leaf charts: 31  (complete = 15 / 0 / 31)
+EN-R5-W2 irreducible denominator factors over K[m1,m2] met in all charts (define U-prime): [n1^2 + n2^2 + 1]
+EN-R5-W2 their values on C (m1=3+u, m2=7): [u^2 + 6*u + 59]  all nonzero: true
+EN-R5-W2 ALL PREDICATES (both opens; stages 1-3 direct + leaves by the order lemma: flat model over R_1 with special fibre = curve-v3 F-charts; F-fibre smooth): true  total blow-ups 30  leaf charts 62  MAXSTAGE 8  total time 239.620
+EN-R5-W2 WEIGHT2 V5 DONE
+
+Total time: 264.930 seconds, Total memory usage: 150.12MB

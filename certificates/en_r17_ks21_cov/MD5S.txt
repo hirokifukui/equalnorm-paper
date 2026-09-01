@@ -1,0 +1,5 @@
+63ca23c2cc4f3164d086a754b1843c12 README.md
+e1b1158dfa5946ae8b0e17f408e295fb en_r17_ks21_cov_sage.sage
+65b90258922d0b79ed6c62bcee1f265b en_r17_ks21_cov_sage.log
+bada8f0444c0d8e97fc5283dc7f137dc en_r17_ks21_cov_magma.m
+3a0938d43ac92f7810895968642c58b9 en_r17_ks21_cov_magma.log

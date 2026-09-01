@@ -1,0 +1,5 @@
+e5dbbe94b90d26a4184dcfcadddf3bfc README.md
+f4575c2c01d883f98fa6aff6f25ecdb8 en_r18_moduli_sage.log
+133b2fee53a5b64965dc85e7eb17682e en_r18_moduli_sage.sage
+11faefa7de152c84404dd4207b0794ac en_r18_moduli_v2.log
+edf08d4c70ce20d589569a972c1e39d8 en_r18_moduli_v2.m

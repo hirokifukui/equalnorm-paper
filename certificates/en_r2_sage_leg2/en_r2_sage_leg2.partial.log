@@ -1,0 +1,33 @@
+EN-R2 SAGE LEG2 START
+SG-P1 chart 00 Res factor: ((16*L1^2*L2^2)) * (y0^2 + 1)^4  colength: 8
+SG-P1 chart 00 OK
+SG-P1 chart 10 Res factor: ((16*L1^2*L2^2)) * (y0^2 + 1)^4  colength: 8
+SG-P1 chart 10 OK
+SG-P1 chart 01 Res factor: ((16*L1^2*L2^2)) * (y0^2 + 1)^4  colength: 8
+SG-P1 chart 01 OK
+SG-P1 chart 11 Res factor: ((16*L1^2*L2^2)) * (y0^2 + 1)^4  colength: 8
+SG-P1 chart 11 OK
+SG-P2 D+ chart 00 elim: [l0^4 - 2*l0^2*l1^2 - 2*l0^2*l2^2 + l1^4 - 2*l1^2*l2^2 + l2^4]
+SG-P2 D+ chart 00 OK
+SG-P2 D+ chart 11 elim: [l0^4 - 2*l0^2*l1^2 - 2*l0^2*l2^2 + l1^4 - 2*l1^2*l2^2 + l2^4]
+SG-P2 D+ chart 11 OK
+SG-P2 D- chart 00 elim: [l0^4 - 2*l0^2*l1^2 - 2*l0^2*l2^2 + l1^4 - 2*l1^2*l2^2 + l2^4]
+SG-P2 D- chart 00 OK
+SG-P2 D- chart 11 elim: [l0^4 - 2*l0^2*l1^2 - 2*l0^2*l2^2 + l1^4 - 2*l1^2*l2^2 + l2^4]
+SG-P2 D- chart 11 OK
+SG-P3/C4 wall(1,1) D+ node (-1, -1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(1,1) D- node (1, 1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(1,-1) D+ node (-1, 1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(1,-1) D- node (1, -1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(-1,1) D+ node (1, -1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(-1,1) D- node (-1, 1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(-1,-1) D+ node (1, 1) other=8l2 Hess!=0 quad nondeg OK
+SG-P3/C4 wall(-1,-1) D- node (-1, -1) other=8l2 Hess!=0 quad nondeg OK
+SG-C1 tacnode (i, i) grad ratio -1 OK
+SG-C2 tacnode (i, i) D-|D+=0 = w s^2, w=(-618970019642690137449562112*M1*M2)/(-77371252455336267181195264*M0) OK
+SG-C1 tacnode (i, -i) grad ratio -1 OK
+SG-C2 tacnode (i, -i) D-|D+=0 = w s^2, w=(-618970019642690137449562112*M1*M2)/(77371252455336267181195264*M0) OK
+SG-C1 tacnode (-i, i) grad ratio -1 OK
+SG-C2 tacnode (-i, i) D-|D+=0 = w s^2, w=(-618970019642690137449562112*M1*M2)/(77371252455336267181195264*M0) OK
+SG-C1 tacnode (-i, -i) grad ratio -1 OK
+SG-C2 tacnode (-i, -i) D-|D+=0 = w s^2, w=(-618970019642690137449562112*M1*M2)/(-77371252455336267181195264*M0) OK

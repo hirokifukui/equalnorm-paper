@@ -1,0 +1,57 @@
+EN-R14-LF start: candidate lattices for NS(X_etabar) and T(X_etabar), r14 first leg (Sage)
+EN-R14-LF blocks: det E8 = 1, det D4 = 4, E8 even+pos.def = True, D4 pos.def = True  == (1, 4, True, True): True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 rank = 18  == 18: True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 even = True  == True: True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 signature (pos,neg,zero) = (1, 17, 0)  == (1, 17, 0): True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 det = -16  == -16: True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 Smith nontrivial invariants = [2, 2, 2, 2]  == [2, 2, 2, 2]: True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 l = 4, 2-elementary = True  == (4, True): True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 #isotropic = 10  == 10: True
+EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 hyperbolic basis of the discriminant form found: pairing matrix rows [[0, 1/2, 0, 0], [1/2, 0, 0, 0], [0, 0, 0, 1/2], [0, 0, 1/2, 0]] (u(2)+u(2)), q = [0, 0, 0, 0]  == True: True
+EN-R14-LF T_cand=U(2)+U(2) rank = 4  == 4: True
+EN-R14-LF T_cand=U(2)+U(2) even = True  == True: True
+EN-R14-LF T_cand=U(2)+U(2) signature (pos,neg,zero) = (2, 2, 0)  == (2, 2, 0): True
+EN-R14-LF T_cand=U(2)+U(2) det = 16  == 16: True
+EN-R14-LF T_cand=U(2)+U(2) Smith nontrivial invariants = [2, 2, 2, 2]  == [2, 2, 2, 2]: True
+EN-R14-LF T_cand=U(2)+U(2) l = 4, 2-elementary = True  == (4, True): True
+EN-R14-LF T_cand=U(2)+U(2) #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True
+EN-R14-LF T_cand=U(2)+U(2) #isotropic = 10  == 10: True
+EN-R14-LF T_cand=U(2)+U(2) hyperbolic basis of the discriminant form found: pairing matrix rows [[0, 1/2, 0, 0], [1/2, 0, 0, 0], [0, 0, 0, 1/2], [0, 0, 1/2, 0]] (u(2)+u(2)), q = [0, 0, 0, 0]  == True: True
+EN-R14-LF -q_T == q_T classwise on all 16 classes of U(2)^2 (so -u(2)+u(2) = u(2)+u(2))  == True: True
+EN-R14-LF multiset of values of -q_NS_cand = [0, 1] ; of q_T_cand = [0, 1] ; equal  == True: True
+EN-R14-LF (D4) conditions 1..7 for NS (1,17,4,0): [True, True, True, True, True, True, True] ; all satisfied and indefinite (tp,tm >= 1)  == True: True
+EN-R14-LF (D4) conditions 1..7 for T (2,2,4,0): [True, True, True, True, True, True, True] ; all satisfied and indefinite (tp,tm >= 1)  == True: True
+EN-R14-LF NEGCTRL NC1 = U+E8(-1)+A1(-1)^4 (det -16, l = 4 but delta = 1):
+EN-R14-LF NEGCTRL NC1 rank = 14  == 14: True
+EN-R14-LF NEGCTRL NC1 even = True  == True: True
+EN-R14-LF NEGCTRL NC1 signature (pos,neg,zero) = (1, 13, 0)  == (1, 13, 0): True
+EN-R14-LF NEGCTRL NC1 det = -16  == -16: True
+EN-R14-LF NEGCTRL NC1 Smith nontrivial invariants = [2, 2, 2, 2]  == [2, 2, 2, 2]: True
+EN-R14-LF NEGCTRL NC1 l = 4, 2-elementary = True  == (4, True): True
+EN-R14-LF NEGCTRL NC1 #classes = 16, q-values (Q/2Z) = [0, 1/2, 1, 3/2], delta = 1  == delta 1: True
+EN-R14-LF NEGCTRL NC1 #isotropic = 2  == 2: True
+EN-R14-LF NEGCTRL NC1 fails the delta = 0 predicate (delta = 1)  == True: True
+EN-R14-LF NEGCTRL NC2 = U(2)+U (l = 2 != 4):
+EN-R14-LF NEGCTRL NC2 rank = 4  == 4: True
+EN-R14-LF NEGCTRL NC2 even = True  == True: True
+EN-R14-LF NEGCTRL NC2 signature (pos,neg,zero) = (2, 2, 0)  == (2, 2, 0): True
+EN-R14-LF NEGCTRL NC2 det = 4  == 4: True
+EN-R14-LF NEGCTRL NC2 Smith nontrivial invariants = [2, 2]  == [2, 2]: True
+EN-R14-LF NEGCTRL NC2 l = 2, 2-elementary = True  == (2, True): True
+EN-R14-LF NEGCTRL NC2 #classes = 4, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True
+EN-R14-LF NEGCTRL NC2 #isotropic = 3  == 3: True
+EN-R14-LF NEGCTRL NC2 fails the l = 4 predicate (l = 2)  == True: True
+EN-R14-LF NEGCTRL NC3 = U+E8(-1)+D4(+1)^2 (wrong signature):
+EN-R14-LF NEGCTRL NC3 rank = 18  == 18: True
+EN-R14-LF NEGCTRL NC3 even = True  == True: True
+EN-R14-LF NEGCTRL NC3 signature (pos,neg,zero) = (9, 9, 0)  == (9, 9, 0): True
+EN-R14-LF NEGCTRL NC3 det = -16  == -16: True
+EN-R14-LF NEGCTRL NC3 Smith nontrivial invariants = [2, 2, 2, 2]  == [2, 2, 2, 2]: True
+EN-R14-LF NEGCTRL NC3 l = 4, 2-elementary = True  == (4, True): True
+EN-R14-LF NEGCTRL NC3 #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True
+EN-R14-LF NEGCTRL NC3 #isotropic = 10  == 10: True
+EN-R14-LF NEGCTRL NC3 fails the signature (1,17) predicate (sig = (9, 9, 0))  == True: True
+EN-R14-LF SELFCTRL IntegralLattice signature/discriminant_group/det agree with the hand computation: (True, True, True, True, True, True)  == all True: True
+EN-R14-LF SELFCTRL discriminant_group q-values NS [0, 1] T [0, 1]  == [0, 1] both: True
+EN-R14-LF DONE

@@ -1,0 +1,5 @@
+EN-R2-Z4 START
+EN-R2-Z4 pair locus (a,1, 1 ): 2T == O ? false   4T == O ? true
+EN-R2-Z4 pair locus (a,1, -1 ): 2T == O ? false   4T == O ? true
+EN-R2-Z4 VERDICT: T has exact order 4 at the generic point of each component l1 = l2, l1 = -l2 of the pair locus (hence on the whole locus by specialisation of torsion, except possibly where it grows)
+EN-R2 PAIR Z4 DONE

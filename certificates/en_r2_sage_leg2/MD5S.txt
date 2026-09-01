@@ -1,0 +1,5 @@
+dc6cad88291e19e2c6a6b295a3a9a48a en_r2_sage_leg2/README.md
+65b2ab652a61086cf370d88595a504f6 en_r2_sage_leg2/en_r2_sage_leg2.partial.log
+f5ef5e968a70491b827b5a07c3d0799f en_r2_sage_leg2/en_r2_sage_leg2.sage
+7c80cf2bef3b1fda9f08faad256be3ea en_r2_sage_leg2/en_r2_sage_leg2_v2.log
+66a9ee37be50e7438f717226c5e8a6c3 en_r2_sage_leg2/en_r2_sage_leg2_v2.sage

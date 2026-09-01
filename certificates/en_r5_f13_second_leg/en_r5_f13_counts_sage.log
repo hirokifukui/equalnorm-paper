@@ -1,0 +1,10 @@
+EN-R5-F13-CNT START
+EN-R5-F13-CNT deg I, J, Delta over F_13: 6 12 24
+EN-R5-F13-CNT Delta factorisation over F_13[x]: [('x + 5', 8), ('x + 8', 8), ('x^2 + 5*x + 1', 1), ('x^2 + 6*x + 1', 1), ('x^2 + 7*x + 1', 1), ('x^2 + 8*x + 1', 1)]
+EN-R5-F13-CNT every bad finite place is multiplicative (c4 nonzero there): True  I8 places: x = +-i i.e. x+8, x+5: True  sum of I1 degrees = 8: True
+EN-R5-F13-CNT fibre at x = infinity good (Disc(w=0) nonzero): True  value 3  (stage01: 3 mod 13)  A4inf(0), A6inf(0): 0 5
+EN-R5-F13-CNT q= 13  N_q = 392  good fibres (incl. infinity): 12  bad degree-1 places: 2  bad fibres (a, n, split, count): [('5', 8, True, 104), ('8', 8, True, 104)]
+EN-R5-F13-CNT q= 169  N_q = 31384  good fibres (incl. infinity): 160  bad degree-1 places: 10  bad fibres (a, n, split, count): [('.', 1, True, 169), ('.', 1, True, 169), ('.', 8, True, 1352), ('.', 1, True, 169), ('.', 1, True, 169), ('.', 1, True, 169), ('.', 1, True, 169), ('.', 8, True, 1352), ('.', 1, True, 169), ('.', 1, True, 169)]
+EN-R5-F13-CNT q= 2197  N_q = 4865096  good fibres (incl. infinity): 2196  bad degree-1 places: 2  bad fibres (a, n, split, count): (2 places)
+EN-R5-F13-CNT N_13, N_169, N_2197 = 392 31384 4865096  == Magma en_r2_picard_pilot3 (392, 31384, 4865096): True
+EN-R5-F13-CNT DONE

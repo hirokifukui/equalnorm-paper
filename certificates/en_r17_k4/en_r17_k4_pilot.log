@@ -1,0 +1,48 @@
+Magma V2.29-7     Thu Aug 27 2026 21:24:23 on A9Mega   [Seed = 3776683292]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r17_k4_pilot.m"
+EN-R17-K4P START
+EN-R17-K4P weight ( 2 , 3 , 9 ) D = 4480  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 2 , 3 , 9 ) D = 4480  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 2 , 3 , 9 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 5 , 2 , 4 ) D = -231  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 5 , 2 , 4 ) D = -231  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 5 , 2 , 4 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 1 , 2 , 5 ) D = 384  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 1 , 2 , 5 ) D = 384  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 1 , 2 , 5 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 3 , 1 , 7 ) D = 1485  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 3 , 1 , 7 ) D = 1485  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 3 , 1 , 7 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 2 , 7 , 3 ) D = 1152  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 2 , 7 , 3 ) D = 1152  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 2 , 7 , 3 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 4 , 9 , 7 ) D = -2880  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 4 , 9 , 7 ) D = -2880  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 4 , 9 , 7 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 1 , -3 , 7 ) D = 1485  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 1 , -3 , 7 ) D = 1485  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 1 , -3 , 7 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P weight ( 11 , 4 , 3 ) D = 8640  ordering  [ 1, 2 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 11 , 4 , 3 ) D = 8640  ordering  [ 2, 1 ]
+: invariant b/a^2 = B/A^2:  true  ; a/A square in L(x):  true  ; a = m^2 A, b = m^4 B, KS->our by substitution:  true
+EN-R17-K4P weight ( 11 , 4 , 3 ) VERDICT: closed-form candidate gives the explicit isomorphism for both orderings:  true  ; planted control c -> 2c passes  0  (expect 0) ; 2-torsion form ok:  true
+EN-R17-K4P DONE
+
+Total time: 0.240 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,9 @@
+# en_r7_nonc_compare.log -- produced by en_r7_nonc_compare.py (see its header)
+
+EN-R7-NC-CMP chain gr  magma tuples 140  sage tuples 140  sorted tuple lists identical (verdict and nonregular components): true  md5 ff681728e1399d3a4eaf23195b0fa4bb  count == 140 both: true  sibling 28  untouched 112
+EN-R7-NC-CMP chain gr  all verdicts true in both legs: true
+EN-R7-NC-CMP chain ws_curve  magma tuples 140  sage tuples 140  sorted tuple lists identical (verdict and nonregular components): true  md5 ff681728e1399d3a4eaf23195b0fa4bb  count == 140 both: true  sibling 28  untouched 112
+EN-R7-NC-CMP chain ws_curve  all verdicts true in both legs: true
+EN-R7-NC-CMP chain ws_weight2  magma tuples 140  sage tuples 140  sorted tuple lists identical (verdict and nonregular components): true  md5 ff681728e1399d3a4eaf23195b0fa4bb  count == 140 both: true  sibling 28  untouched 112
+EN-R7-NC-CMP chain ws_weight2  all verdicts true in both legs: true
+EN-R7-NC-CMP ALL THREE CHAINS IDENTICAL IN BOTH LEGS: true

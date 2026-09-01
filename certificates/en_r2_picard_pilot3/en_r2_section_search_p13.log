@@ -1,0 +1,36 @@
+EN-R2-SS START
+EN-R2-SS p= 13  section t = (x + 1)/(x + 12)
+  NEW
+EN-R2-SS p= 13  section t = (12*x + 1)/(x + 1)
+  NEW
+EN-R2-SS p= 13  section t = 5
+  t=-i (known)
+EN-R2-SS p= 13  section t = (5*x^2 + 12*x + 5)/(x^2 + 8*x + 1)
+  NEW
+EN-R2-SS p= 13  section t = 8
+  t=+i (known)
+EN-R2-SS p= 13  section t = (8*x^2 + 12*x + 8)/(x^2 + 5*x + 1)
+  NEW
+EN-R2-SS p= 13  section t = (x + 12)/(x + 1)
+  NEW
+EN-R2-SS p= 13  section t = (12*x + 12)/(x + 12)
+  NEW
+EN-R2-SS p= 13  checked 371293  candidates (deg a, deg b <= 2), found 8
+EN-R2-SS p= 29  section t = (6*x + 1)/(x + 23)
+  NEW
+EN-R2-SS p= 29  section t = (23*x + 1)/(x + 6)
+  NEW
+EN-R2-SS p= 29  section t = 12
+  t=+i (known)
+EN-R2-SS p= 29  section t = (12*x^2 + 9*x + 12)/(x^2 + 21*x + 1)
+  NEW
+EN-R2-SS p= 29  section t = 17
+  t=-i (known)
+EN-R2-SS p= 29  section t = (17*x^2 + 9*x + 17)/(x^2 + 8*x + 1)
+  NEW
+EN-R2-SS p= 29  section t = (5*x + 28)/(x + 5)
+  NEW
+EN-R2-SS p= 29  section t = (24*x + 28)/(x + 24)
+  NEW
+EN-R2-SS p= 29  checked 20511149  candidates (deg a, deg b <= 2), found 8
+EN-R2 SECTION SEARCH DONE

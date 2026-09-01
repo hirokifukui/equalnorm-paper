@@ -1,0 +1,9 @@
+EN-R18-M2D START
+EN-R18-M2D j1+j2, j1 j2 rational in (x0, x2):  true
+EN-R18-M2D fibre over generic (s1,s2) in U: dimension  0  ; length (number of points with multiplicity)  36
+EN-R18-M2D generic fibre is reduced (radical = J):  true  ; length of the radical  36
+EN-R18-M2D generic fibre meets the fixed locus  x0 - x2  of a transposition (expect false):  false
+EN-R18-M2D generic fibre meets the fixed locus  x2 - 1  of a transposition (expect false):  false
+EN-R18-M2D generic fibre meets the fixed locus  x0 - 1  of a transposition (expect false):  false
+EN-R18-M2D VERDICT: U -> Sym^2 A^1_j has degree 36 (reduced generic fibre of length 36), the diagonal S3 acts freely on it, hence U/S3 -> Sym^2 A^1_j has degree 6:  true
+EN-R18-M2D DONE

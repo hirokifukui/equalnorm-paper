@@ -1,0 +1,5 @@
+f02ded9a1a662bc72ed04ee2cad36ac6  README.md
+3424fb1b14fe2d96aafe84303afcafbb  en_r11_sat_quartic_v3.m
+9b49fb1481dbef475f062e983cb11349  en_r11_sat_quartic_v3.log
+342dfbdf5d0983a8ebe0b9b9cb796ce9  en_r11_sat_quartic_sage_v3.sage
+2ec21f98fb836b1b63bab81f1bc3ceef  en_r11_sat_quartic_sage_v3.log

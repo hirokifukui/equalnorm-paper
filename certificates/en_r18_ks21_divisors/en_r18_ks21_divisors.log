@@ -1,0 +1,9 @@
+EN-R18-KS21D START
+EN-R18-KS21D  walls l2 = l1 : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true
+EN-R18-KS21D  line w1=w2: l2 = 1/l1 : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true
+EN-R18-KS21D  line w0=w2: l2 = 1-l1 : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true
+EN-R18-KS21D  line w0=w1: l2 = l1/(l1-1) : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true
+EN-R18-KS21D  conic: l2 = 1/(1-l1) : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true
+EN-R18-KS21D  conic: l2 = (l1-1)/l1 : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true
+EN-R18-KS21D VERDICT: KS 2.1 identity and degree 1 at the generic point of every diagonal divisor (walls, three lines, conic both branches):  true  ( 6  of 6)
+EN-R18-KS21D DONE

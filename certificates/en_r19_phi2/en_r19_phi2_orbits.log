@@ -1,0 +1,12 @@
+HOMOG deg 2 : -W0^2 + 16*W1*W2
+HOMOG deg 2 : -16*W0*W1 + W2^2
+HOMOG deg 2 : -W1^2 + 16*W0*W2
+HOMOG deg 4 : -16*W0^4 + 48*W0^3*W1 - 48*W0^2*W1^2 + 16*W0*W1^3 + 48*W0^3*W2 + 208*W0^2*W1*W2 - 48*W0^2*W2^2 + W1^2*W2^2 + 16*W0*W2^3
+HOMOG deg 4 : -W0^2*W1^2 - 16*W0^3*W2 - 16*W1^3*W2 + 48*W0^2*W2^2 - 208*W0*W1*W2^2 + 48*W1^2*W2^2 - 48*W0*W2^3 - 48*W1*W2^3 + 16*W2^4
+HOMOG deg 4 : 16*W0^3*W1 - 48*W0^2*W1^2 + 48*W0*W1^3 - 16*W1^4 + 208*W0*W1^2*W2 + 48*W1^3*W2 + W0^2*W2^2 - 48*W1^2*W2^2 + 16*W1*W2^3
+S3 ORBITS (indices): [[0, 1, 2], [3, 4, 5]]
+CONIC ORBIT is {W_i^2 = 16 W_j W_k}: True
+QUARTIC 3 abs-irreducible over QQbar: True
+QUARTIC 4 abs-irreducible over QQbar: True
+QUARTIC 5 abs-irreducible over QQbar: True
+EN-R19-PHI2-ORB DONE

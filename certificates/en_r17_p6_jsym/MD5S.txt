@@ -1,0 +1,5 @@
+d1cd7cd1db5a51478dc88ce362aa616c README.md
+f0665a2441bf0f19c87c7853904278a7 en_r17_p6_jsym_sage.sage
+15a9f9c7be2a2134991d0b600f729f18 en_r17_p6_jsym_sage.log
+5b73ae431feedbc25fc2cb40148198ea en_r17_p6_jsym_magma.m
+e6140b4d34eadc51c2069b05a24ec1bb en_r17_p6_jsym_magma.log

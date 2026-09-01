@@ -1,0 +1,7 @@
+CONIC FIDELITY symbolic: True
+QUARTIC sqrt(D) exact symbolic: True
+QUARTIC FIDELITY symbolic: True
+EN-R20-KS21HS conic w0^2=16w1w2: (I) identity: True ; NEGCTRL (expect False): False ; (II) three m-points: fibre dim 0, length 1, recovers the point: True
+EN-R20-KS21HS quartic Q0: (I) identity: True ; NEGCTRL (expect False): False ; (II) three m-points: fibre dim 0, length 1, recovers the point: True
+EN-R20-KS21HS VERDICT: fidelity + KS 2.1 identity symbolic and length-1 fibres at points of both H2 representatives: True
+R20 KS21HS DONE

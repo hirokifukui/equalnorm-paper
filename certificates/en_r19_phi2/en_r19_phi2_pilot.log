@@ -1,0 +1,22 @@
+EN-R19-PHI2 START
+PHI2 SOURCE: hardcode (builtin unavailable: ModuleNotFoundError)
+PHI2 SYMMETRY Phi2(X,Y)==Phi2(Y,X): True
+PHI2 NUMERIC FIDELITY |Phi2(j(t),j(2t))|/scale < 1e-30: True
+K3(b) FIDELITY (j1-j2)^2 formula on the chart: True
+SYMMETRISATION CHECK: True
+NUMERATOR total degree: 18  DENOM factors: ['w2', 'w0']
+FACTORISATION (unit -4096):
+  deg 2  mult 1 : -w0^2 + 16*w2
+  deg 2  mult 1 : w2^2 - 16*w0
+  deg 2  mult 1 : 16*w0*w2 - 1
+  deg 4  mult 1 : -16*w0^4 + 48*w0^3*w2 - 48*w0^2*w2^2 + 16*w0*w2^3 + 48*w0^3 + 208*w0^2*w2 - 48*w0^2 + w2^2 + 16*w0
+  deg 4  mult 1 : -16*w0^3*w2 + 48*w0^2*w2^2 - 48*w0*w2^3 + 16*w2^4 - 208*w0*w2^2 - 48*w2^3 - w0^2 + 48*w2^2 - 16*w2
+  deg 4  mult 1 : w0^2*w2^2 + 16*w0^3 + 16*w2^3 - 48*w0^2 + 208*w0*w2 - 48*w2^2 + 48*w0 + 48*w2 - 16
+KNOWN FACTOR walls disc divides numerator: False
+KNOWN FACTOR L01 w0-1 divides numerator: False
+KNOWN FACTOR L02 w0-w2 divides numerator: False
+KNOWN FACTOR L12 1-w2 divides numerator: False
+KNOWN FACTOR conic sum divides numerator: False
+KNOWN FACTOR coord w0 divides numerator: False
+KNOWN FACTOR coord w2 divides numerator: False
+EN-R19-PHI2 DONE

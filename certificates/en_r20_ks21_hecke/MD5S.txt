@@ -1,0 +1,9 @@
+afd7c5eece830c6c76d4684660ce1be7  README.md
+047ef30f506060667214399156e8c0a7  en_r20_ks21_hecke.m
+b053b07a915c6e51dbc722946ea9b933  en_r20_ks21_hecke_magma.log
+579d0fd2251a45148770ad59a14baed1  en_r20_ks21_hecke_sage.log
+579901a4dcc0ea56583c27487d4c80e1  en_r20_ks21_hecke_sage.sage
+87ae5bde5880400951c66a3fd56d9698  en_r20_ks21_hecke_sage_v3.log
+f00a4dc7898eb4f11d131e26c542f5ac  en_r20_ks21_hecke_sage_v3.sage
+acf3814e770ca0176dd9e4a14421f23c  en_r20_ks21_hecke_v3.m
+e674b09dba509dbb5a5af4b4b75a57d3  en_r20_ks21_hecke_v3_magma.log

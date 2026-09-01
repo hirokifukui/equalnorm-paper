@@ -1,0 +1,18 @@
+EN-R18-K4S START
+EN-R18-K4S cubic factor degrees over Q(i)(l0,l1,l2,x):  [ 1, 2 ]
+EN-R18-K4S exactly one rational root xi (T2):  true
+EN-R18-K4S shift check xi^3 - 27 I xi - 27 J = 0:  true  ; j preserved:  true
+EN-R18-K4S I, J homogeneous of degree 4, 6:  true true  ; a, b homogeneous of degree 2, 4:  true true  ; D homogeneous of degree 4:  true
+EN-R18-K4S D not a square in R:  true
+EN-R18-K4S disc q_lambda == D:  true
+EN-R18-K4S both roots satisfy q_lambda:  true
+EN-R18-K4S ordering  [ 1, 2 ]  scale  1 : invariant b/a^2 = B/A^2:  true  ; N(a/A) square:  true  ; a/A = m^2, m in Q(lambda)(i,sqrt D)(x):  true
+EN-R18-K4S ordering  [ 1, 2 ]  scale  1 : a = m^2 A, b = m^4 B, both substitutions:  true  ; m = p + q sqrt(D), p =  (3/2*i*l0^2*x^2 - 3*l0^2*x - 3/2*i*l0^2 + 3/2*i*l1^2*x^2 - 3*l1^2*x - 3/2*i*l1^2 - 3/2*i*l2^2*x^2 + 3*l2^2*x + 3/2*i*l2^2)/l0  ; q =  (-3/2*i*x^2 + 3*x + 3/2*i)/l0
+EN-R18-K4S ordering  [ 1, 2 ]  scale  1 : (H1) r17 displayed m = +-3i(l1/l0)^2(1-al)(x+i)^2:  false  ; (H2) homogeneous m = +-3i l1^2/l0 (1-al)(x+i)^2:  true  ; (H3) A, B invariant under lambda -> 2 lambda:  true  ; m(2 lambda) = +-2 m(lambda):  true  ; m(2 lambda) = +-m(lambda):  false
+EN-R18-K4S ordering  [ 1, 2 ]  scale  2 : invariant b/a^2 = B/A^2:  false  ; N(a/A) square:  true  ; a/A = m^2, m in Q(lambda)(i,sqrt D)(x):  false
+EN-R18-K4S ordering  [ 2, 1 ]  scale  1 : invariant b/a^2 = B/A^2:  true  ; N(a/A) square:  true  ; a/A = m^2, m in Q(lambda)(i,sqrt D)(x):  true
+EN-R18-K4S ordering  [ 2, 1 ]  scale  1 : a = m^2 A, b = m^4 B, both substitutions:  true  ; m = p + q sqrt(D), p =  (-3/2*i*l0^2*x^2 + 3*l0^2*x + 3/2*i*l0^2 - 3/2*i*l1^2*x^2 + 3*l1^2*x + 3/2*i*l1^2 + 3/2*i*l2^2*x^2 - 3*l2^2*x - 3/2*i*l2^2)/l0  ; q =  (-3/2*i*x^2 + 3*x + 3/2*i)/l0
+EN-R18-K4S ordering  [ 2, 1 ]  scale  1 : (H1) r17 displayed m = +-3i(l1/l0)^2(1-al)(x+i)^2:  false  ; (H2) homogeneous m = +-3i l1^2/l0 (1-al)(x+i)^2:  true  ; (H3) A, B invariant under lambda -> 2 lambda:  true  ; m(2 lambda) = +-2 m(lambda):  true  ; m(2 lambda) = +-m(lambda):  false
+EN-R18-K4S ordering  [ 2, 1 ]  scale  2 : invariant b/a^2 = B/A^2:  false  ; N(a/A) square:  true  ; a/A = m^2, m in Q(lambda)(i,sqrt D)(x):  false
+EN-R18-K4S VERDICT: fully generic weight (l0,l1,l2 indeterminate), both orderings: a = m^2 A, b = m^4 B:  true  ; r17 displayed closed form holds:  false  (expect false) ; homogeneous closed form m = +-3i l1^2/l0 (1-al)(x+i)^2 holds:  true  (expect true) ; m(2 lambda) = +-2 m(lambda):  true  ; planted control c -> 2c passes  0  (expect 0)
+EN-R18-K4S DONE

@@ -1,0 +1,13 @@
+EN-R20-KS21H-V2 START
+CONIC cover relation s^2 = t^2-6t+1: true
+CONIC on conic: true
+CONIC root check: true
+CONIC FIDELITY Phi2(j(alpha), j(beta)) = 0: true
+QUARTIC on quartic: true
+QUARTIC sqrt(D) exact: true
+QUARTIC root check: true
+QUARTIC FIDELITY Phi2(j(alpha), j(beta)) = 0: true
+EN-R20-KS21H  conic w0^2=16w1w2 : (I) identity:  true  ; NEGCTRL (expect false):  false  ; (II) fibre degree 1:  true
+EN-R20-KS21H  quartic Q0 : (I) identity:  true  ; NEGCTRL (expect false):  false  ; (II) fibre degree 1:  true
+EN-R20-KS21H-V2 VERDICT: fidelity + KS 2.1 identity + degree 1 at the generic point of both H2 orbit representatives:  true  ( 2  of 2)
+R20 KS21H V2 DONE

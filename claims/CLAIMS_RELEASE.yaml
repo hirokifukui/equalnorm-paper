@@ -1,0 +1,2292 @@
+note: 'CLAIMS_RELEASE -- r24 overlay (GPT R23 Q87 / P2 items 17-22). One record per legacy single-leg MCx2 claim of CLAIMS_R12..R20 (sealed files, never edited). release_status = migrated (explicit leg2_log/leg2_anchor, both anchors verified as line-start strings in the logs) or MCx2-legacy-schema (not yet migrated; not usable as load-bearing evidence for a current theorem). reachable = the certificate is cited by the core manuscript, or is the second leg of a cited certificate, or is added by hand with a stated reason. Release rule (tools/claims_release_gate.py): release_ready may be YES only when every reachable record is migrated.'
+round: r27
+counts:
+  legacy_total: 194
+  migrated: 149
+  pending: 45
+  reachable: 194
+  reachable_pending: 45
+records:
+- source_round: R13
+  source_claim_id: GLUEMG_L_DET
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG L det = -64  == -64: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE L det = -64  == -64: True'
+  pairing: 'r26 certificate review: identical predicate (det L = -64)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_COEFF
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 coefficients on C1..C7: [ -1/2, -1, -3/2, -2, -3/2, -1, -1/2 ]  == -1/2*(1,2,3,4,3,2,1): true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 coefficients on C1..C7: [-1/2, -1, -3/2, -2, -3/2, -1, -1/2]  == -1/2*(1,2,3,4,3,2,1): True'
+  pairing: 'r26 certificate review: identical predicate (P2 coefficients -1/2(1,2,3,4,3,2,1))'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_SELF
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2.P2 == -2 : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2.P2 == -2 : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_F
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2.F == 1 : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2.F == 1 : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_O
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2.O == 0 : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2.O == 0 : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_THETA4
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2.C4 == 1 and P2.D4 == 1 : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2.C4 == 1 and P2.D4 == 1 : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_OTHER
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2.Cj == 0 and P2.Dj == 0 for j != 4 : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2.Cj == 0 and P2.Dj == 0 for j != 4 : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_TS
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2.T == 0 and P2.S == 0 (divisor intersection numbers) : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2.T == 0 and P2.S == 0 (divisor intersection numbers from the displayed relation and the component indices T on Theta_2, S on Theta_0/Theta_4; NOT the Shioda pairing) : True'
+  pairing: 'r26 certificate review: same predicate (P2.T = P2.S = 0 as divisor intersection numbers); the Sage line carries a longer parenthetical explanation of the same computation'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_NOTINL
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 P2 not in L (a denominator 2) : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 P2 not in L (a denominator 2) : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_P2_2INL
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG P2 2*P2 in L : true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE P2 2*P2 in L : True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_C1_RELATION
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG C1 = -2 P2 + 2 O + 4 F - (2C2+3C3+4C4+3C5+2C6+C7) - (D1+2D2+3D3+4D4+3D5+2D6+D7): true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE C1 = -2 P2 + 2 O + 4 F - (2C2+3C3+4C4+3C5+2C6+C7) - (D1+2D2+3D3+4D4+3D5+2D6+D7): True'
+  pairing: 'r26 certificate review: identical relation, verified in both systems'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_N_INTEGRAL
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG N integral Gram: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE N integral Gram: True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_N_EVEN
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG N even: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE N even: True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_N_DET
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG det N = -16  == -16: true  index [N:L] = 2'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE det N = -16  == -16: True  index [N:L] = 2'
+  pairing: 'r26 certificate review: identical predicate (det N = -16, index 2)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_N_SMITH
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG Smith invariants of N (entries != 1): [ 2, 2, 2, 2 ]  == [2,2,2,2]: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE Smith invariants of N (entries != 1): [2, 2, 2, 2]  == [2,2,2,2]: True'
+  pairing: 'r26 certificate review: identical predicate (A_N = (Z/2)^4)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_AN_16
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG #classes of A_N = 16  distinct canonical classes = 16  == 16: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN #classes of A_N = 16  == 16: True  all classes in (1/2)N: True'
+  pairing: 'r26 certificate review: same predicate (16 classes of A_N; the Sage v4 leg computes them as classes in (1/2)N, Magma via the Smith normal form)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_QN_DELTA0
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG q-values on A_N (Q/2Z): [ 0, 1 ]  all integral => delta = 0: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN q-values on A_N (Q/2Z): [0, 1]  all integral => delta = 0: True'
+  pairing: 'r26 certificate review: identical predicate (q-values {0,1}, delta = 0)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_QN_ISOTROPIC
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG #isotropic = 10  == 10: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN #isotropic = 10  == 10: True'
+  pairing: 'r26 certificate review: identical predicate (10 isotropic classes)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_QN_HYPERBOLIC
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG hyperbolic basis of A_N found (q=0 on e1,f1,e2,f2; b(e1,f1)=b(e2,f2)=1/2; others 0; span 16): true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN basis A (r11 search): classes in N^vee: True  q(e1,f1,e2,f2) = [0, 0, 0, 0]  == [0,0,0,0]: True'
+  pairing: 'r26 certificate review: same predicate (a basis e1,f1,e2,f2 of A_N with q = 0 on all four); Sage basis A is the independent r11 search, basis B (GPT) is not used for pairing'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_QN_PAIRING
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG pairing matrix == [[0,1/2,0,0],[1/2,0,0,0],[0,0,0,1/2],[0,0,1/2,0]]: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN basis A (r11 search): pairing matrix == hyperbolic u(2)+u(2) form [[0,1/2],[1/2,0]]^2: True  span size = 16  == 16: True'
+  pairing: 'r26 certificate review: same predicate (pairing matrix of the exhibited basis is the u(2)+u(2) block form)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_QN_U2U2
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG q_N isometric to u(2)+u(2) (delta = 0, hyperbolic basis exhibited): true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN q_N isometric to u(2)+u(2) (delta = 0, hyperbolic basis of A_N exhibited): True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_NEGCTRL_M2
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG NEGCTRL m=2 glue: P.P = -1  != -2 (not the class of a torsion section): true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R10-GLUE NEGCTRL m=2 glue: P.P = -1  != -2 (not the class of a torsion section): True'
+  pairing: 'r26 certificate review: identical planted control'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_NEGCTRL_AL
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG NEGCTRL A_L invariants: [ 2, 2, 4, 4 ]  != [2,2,2,2]: true'
+  release_status: migrated
+  leg2_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_v4.log
+  leg2_anchor: 'EN-R11-QN NEGCTRL A_L invariants: (2, 2, 4, 4)  != (2,2,2,2): True'
+  pairing: 'r26 certificate review: identical control (A_L invariants (2,2,4,4) distinguished from A_N)'
+  migrated_round: r26
+- source_round: R13
+  source_claim_id: GLUEMG_NEGCTRL_PLANTED
+  certificate: en_r10_torsion_glue
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r10_torsion_glue/en_r10_torsion_glue_magma_v2.log
+  leg1_anchor: 'EN-R10-GLUE-MG NEGCTRL planted S on D3 instead of D4: P2.S = 1/2  not an integer (P2 would not be a class of the lattice generated with this S): true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the planted control (S placed on D3 instead of D4, P2.S = 1/2 non-integral) exists only in the Magma leg; no Sage counterpart
+  reviewed_round: r26
+- source_round: R12
+  source_claim_id: SATSG_FIDELITY_CURVE
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG fidelity S on curve: True  O,T on curve: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: Sage-only fidelity line (S, O, T on the quartic model); the Magma leg checks fidelity by heights (h(T)=1, h(S)=2, <T,S>=1), a different predicate -- not paired
+  reviewed_round: r26
+- source_round: R12
+  source_claim_id: SATSG_INVOLUTION
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG involution test iota(S) == T - S: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: involution test iota(S) = T - S exists only in the Sage leg (it fixes the sign convention of the from-scratch model); no Magma counterpart
+  reviewed_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TORSION_KX
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG 2-torsion x-coordinates over K(x): 1  == 1 (torsion Z/2 over K(x)): True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT 2-torsion points over K(x): 1  == 1 (torsion Z/2 over K(x)): true'
+  pairing: 'r26 certificate review: same predicate (exactly one nonzero 2-torsion x-coordinate over K(x)) in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_DUP_FORMULA
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG duplication formula verified on 4 points: True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT duplication formula verified on 4 points: true'
+  pairing: 'r26 certificate review: same predicate (duplication quartic vanishes at x(P) for the four points P) in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_SELFCTRL_SPLIT
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG SELFCTRL split-only-over-Kbar: factor degrees [2, 2]  <deg,[K'':K],genus> (ECF) [(2, 2, 0), (2, 2, 0)]  nlin 0  Hensel/Pade roots in Kbar(x) 2  (degrees of K(u0) over K: [2, 2] ) == (0, 2: one lift per Galois orbit) and ECF every factor (2,2,0): True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT SELFCTRL split-only-over-Kbar: factor degrees [ 2, 2 ]  <deg,[K'':K],genus> [ <2, 2, 0>, <2, 2, 0> ]  nlin 0  nsplit 2  == (0, 2) and every factor <2,2,0>: true'
+  pairing: 'r26 certificate review: same planted control (product of two quadratics splitting only over quadratic constant extensions; factor degrees [2,2], ECF (2,2,0) twice); Magma counts splits, Sage counts Hensel/Pade roots -- same predicate on the same planted input'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_SELFCTRL_NONSPLIT
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG SELFCTRL non-split genus-1: <deg,[K'':K],genus> (ECF) [(2, 1, 1)]  Hensel/Pade roots 0  == 0 and factor (2,1,1): True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT SELFCTRL non-split genus-1: <deg,[K'':K],genus> [ <2, 1, 1> ]  nsplit 0  == 0 and factor <2,1,1>: true'
+  pairing: 'r26 certificate review: same planted control (non-split quadratic, ECF (2,1,1), no root)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_SELFCTRL_MIXED
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG SELFCTRL mixed: factor degrees [1, 2, 2]  <deg,[K'':K],genus> (ECF) [(1, 1, 0), (2, 2, 0), (2, 1, 1)]  nlin 1  Hensel/Pade roots 2  == (1, 2): True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT SELFCTRL mixed: factor degrees [ 1, 2, 2 ]  <deg,[K'':K],genus> [ <1, 1, 0>, <2, 2, 0>, <2, 1, 1> ]  nlin 1  nsplit 2  == (1, 2): true'
+  pairing: 'r26 certificate review: same planted control (mixed product; one K(x)-linear factor and two split quadratics)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T  half-section over Kbar(x) exists: False  (linear factors over K(x): 0 )'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T  half-section over Kbar(x) exists: false  (linear factors over K(x): 0 )'
+  pairing: 'r26 certificate review: identical predicate line (target T, no half-section over Kbar(x), no K(x)-linear factor) in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_FAC
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T  factor degrees over K(x): [2, 2]  <deg, [K'':K], genus> per factor (ECF, deg<=2 only): [(2, 1, 1), (2, 1, 1)]  Hensel/Pade roots in Kbar(x): 0'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T  factor degrees over K(x): [ 2, 2 ]  <deg, [K'':K], genus> per factor: [ <2, 1, 1>, <2, 1, 1> ]'
+  pairing: 'r26 certificate review: same predicate for the factor-degree pattern over K(x) ([2,2]) and the ECF data of the quadratic factors; the root count is by Hensel/Pade in Sage and by DivisionPoints (next Magma line, 0) in Magma -- two methods for the same conclusion (no root)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_T2
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T+T2  half-section over Kbar(x) exists: False  (linear factors over K(x): 0 )'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T+T2  half-section over Kbar(x) exists: false  (linear factors over K(x): 0 )'
+  pairing: 'r26 certificate review: identical predicate line in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_T2_FAC
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T+T2  factor degrees over K(x): [2, 2]  <deg, [K'':K], genus> per factor (ECF, deg<=2 only): [(2, 1, 1), (2, 1, 1)]  Hensel/Pade roots in Kbar(x): 0'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T+T2  factor degrees over K(x): [ 2, 2 ]  <deg, [K'':K], genus> per factor: [ <2, 1, 1>, <2, 1, 1> ]'
+  pairing: 'r26 certificate review: same factor-degree/ECF predicate; root count by two methods (see SATSG_TARGET_T_FAC)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target S  half-section over Kbar(x) exists: False  (linear factors over K(x): 0 )'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target S  half-section over Kbar(x) exists: false  (linear factors over K(x): 0 )'
+  pairing: 'r26 certificate review: identical predicate line in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S_FAC
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target S  factor degrees over K(x): [4]  <deg, [K'':K], genus> per factor (ECF, deg<=2 only): [(4, None, None)]  Hensel/Pade roots in Kbar(x): 0'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target S  factor degrees over K(x): [ 4 ]  <deg, [K'':K], genus> per factor: [ <4, 2, 1> ]'
+  pairing: 'r26 certificate review: same factor-degree predicate ([4], irreducible quartic); Magma additionally reports ECF <4,2,1> which the Sage leg restricts to degree <= 2 factors -- the shared predicate is the factor pattern; root count by two methods'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S_T2
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target S+T2  half-section over Kbar(x) exists: False  (linear factors over K(x): 0 )'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target S+T2  half-section over Kbar(x) exists: false  (linear factors over K(x): 0 )'
+  pairing: 'r26 certificate review: identical predicate line in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_S_T2_FAC
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target S+T2  factor degrees over K(x): [4]  <deg, [K'':K], genus> per factor (ECF, deg<=2 only): [(4, None, None)]  Hensel/Pade roots in Kbar(x): 0'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target S+T2  factor degrees over K(x): [ 4 ]  <deg, [K'':K], genus> per factor: [ <4, 2, 1> ]'
+  pairing: 'r26 certificate review: same factor-degree predicate ([4]); see SATSG_TARGET_S_FAC'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T+S  half-section over Kbar(x) exists: False  (linear factors over K(x): 0 )'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T+S  half-section over Kbar(x) exists: false  (linear factors over K(x): 0 )'
+  pairing: 'r26 certificate review: identical predicate line in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S_FAC
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T+S  factor degrees over K(x): [4]  <deg, [K'':K], genus> per factor (ECF, deg<=2 only): [(4, None, None)]  Hensel/Pade roots in Kbar(x): 0'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T+S  factor degrees over K(x): [ 4 ]  <deg, [K'':K], genus> per factor: [ <4, 2, 1> ]'
+  pairing: 'r26 certificate review: same factor-degree predicate ([4]); see SATSG_TARGET_S_FAC'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S_T2
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T+S+T2  half-section over Kbar(x) exists: False  (linear factors over K(x): 0 )'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T+S+T2  half-section over Kbar(x) exists: false  (linear factors over K(x): 0 )'
+  pairing: 'r26 certificate review: identical predicate line in the Magma leg'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_TARGET_T_S_T2_FAC
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG target T+S+T2  factor degrees over K(x): [4]  <deg, [K'':K], genus> per factor (ECF, deg<=2 only): [(4, None, None)]  Hensel/Pade roots in Kbar(x): 0'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT target T+S+T2  factor degrees over K(x): [ 4 ]  <deg, [K'':K], genus> per factor: [ <4, 2, 1> ]'
+  pairing: 'r26 certificate review: same factor-degree predicate ([4]); see SATSG_TARGET_S_FAC'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_VERDICT
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG targets with a half-section over Kbar(x): 0  of 6'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT targets with a half-section over Kbar(x): 0  of 6'
+  pairing: 'r26 certificate review: identical predicate (0 of 6 targets has a half-section; d = 1 at (1,3,7))'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_POSCTRL_2T
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG POSCTRL R = 2T : F_R(x(P)) = 0: True  linear factors over K(x): 2  >= 2 (P and P+T2): True  Hensel/Pade roots: 2  >= 2: True  division_points: 2  == 2: True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT POSCTRL R = 2T : F_R(x(P)) = 0: true  linear factors over K(x): 2  >= 2 (P and P+T2): true  DivisionPoints: 2  == 2: true'
+  pairing: 'r26 certificate review: same positive control (R = 2T; F_R(x(P)) = 0, two K(x)-linear factors, two division points / two Hensel-Pade roots)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_POSCTRL_2S
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG POSCTRL R = 2S : F_R(x(P)) = 0: True  linear factors over K(x): 2  >= 2 (P and P+T2): True  Hensel/Pade roots: 2  >= 2: True  division_points: 2  == 2: True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT POSCTRL R = 2S : F_R(x(P)) = 0: true  linear factors over K(x): 2  >= 2 (P and P+T2): true  DivisionPoints: 2  == 2: true'
+  pairing: 'r26 certificate review: same positive control (R = 2S)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_B6
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG NEGCTRL planted +2 b6 U : F_{2T}(x(T)) = 0: False  F_{2S}(x(S)) = 0: False  detected on at least one control: True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT NEGCTRL planted +2 b6 U : F_{2T}(x(T)) = 0: true  F_{2S}(x(S)) = 0: false  detected on at least one control: true'
+  pairing: 'r26 certificate review: same planted control; the shared predicate is ''detected on at least one control: true''. The two legs differ in the sub-results (Magma F_{2T}(x(T))=0 stays true because x(T)=0 on the Magma model, E-R11-7; the Sage model has x(T) != 0 and detects on both) -- disclosed, not a discrepancy in the predicate'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_B4
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG NEGCTRL planted +b4 U^2 : F_{2T}(x(T)) = 0: False  F_{2S}(x(S)) = 0: False  detected on at least one control: True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT NEGCTRL planted +b4 U^2 : F_{2T}(x(T)) = 0: true  F_{2S}(x(S)) = 0: false  detected on at least one control: true'
+  pairing: 'r26 certificate review: same planted control; shared predicate ''detected on at least one control: true'' (sub-results differ as for B6, x(T)=0 on the Magma model)'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_B8
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG NEGCTRL planted +b8 : F_{2T}(x(T)) = 0: False  F_{2S}(x(S)) = 0: False  detected on at least one control: True'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT NEGCTRL planted +b8 : F_{2T}(x(T)) = 0: false  F_{2S}(x(S)) = 0: false  detected on at least one control: true'
+  pairing: 'r26 certificate review: same planted control, detected on at least one control in both legs'
+  migrated_round: r26
+- source_round: R12
+  source_claim_id: SATSG_NEGCTRL_WRONGTARGET
+  certificate: en_r11_sat_quartic
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_sage_v3.log
+  leg1_anchor: 'EN-R11-SATSG NEGCTRL wrong target: F_{2T}(x(S)) = 0: False  F_{2S}(x(T)) = 0: False  (both must be false)'
+  release_status: migrated
+  leg2_log: certificates/en_r11_sat_quartic/en_r11_sat_quartic_v3.log
+  leg2_anchor: 'EN-R11-SAT NEGCTRL wrong target: F_{2T}(x(S)) = 0: false  F_{2S}(x(T)) = 0: false  (both must be false)'
+  pairing: 'r26 certificate review: identical wrong-target control (both evaluations false in both legs)'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: SURJ_OQ72_SAGE
+  certificate: en_r14_embedding_surj
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_v1.log
+  leg1_anchor: 'EN-R14-SURJ |GL_4(F_2)| = 20160, |O(q_T)| (brute force, q = ab+cd) = 72  == (20160, 72): True'
+  leg2_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_magma_v1.log
+  leg2_anchor: 'EN-R14-SURJM |GL_4(F_2)| = 20160, |O(q_T)| (brute force, q = ab+cd) = 72  == (20160, 72): true'
+  leg2_source_claim_id: SURJ_OQ72_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: SURJ_IMAGE_SAGE
+  certificate: en_r14_embedding_surj
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_v1.log
+  leg1_anchor: 'EN-R14-SURJ image of <generators> mod 2: order 72, contained in O(q_T): True, equal to O(q_T): True  == (72, True, True): True'
+  leg2_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_magma_v1.log
+  leg2_anchor: 'EN-R14-SURJM image of <generators> mod 2: order 72, contained in O(q_T): true, equal to O(q_T): true  == (72, true, true): true'
+  leg2_source_claim_id: SURJ_IMAGE_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: SURJ_NC1_SAGE
+  certificate: en_r14_embedding_surj
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_v1.log
+  leg1_anchor: 'EN-R14-SURJ NEGCTRL NC1 |O(q_minus)| = 120 (O^-_4(2)), #image elements preserving q_minus = 12  == (120, <72): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R14
+  source_claim_id: SURJ_OQ72_MAGMA
+  certificate: en_r14_embedding_surj
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_magma_v1.log
+  leg1_anchor: 'EN-R14-SURJM |GL_4(F_2)| = 20160, |O(q_T)| (brute force, q = ab+cd) = 72  == (20160, 72): true'
+  leg2_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_v1.log
+  leg2_anchor: 'EN-R14-SURJ |GL_4(F_2)| = 20160, |O(q_T)| (brute force, q = ab+cd) = 72  == (20160, 72): True'
+  leg2_source_claim_id: SURJ_OQ72_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: SURJ_IMAGE_MAGMA
+  certificate: en_r14_embedding_surj
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_magma_v1.log
+  leg1_anchor: 'EN-R14-SURJM image of <generators> mod 2: order 72, contained in O(q_T): true, equal to O(q_T): true  == (72, true, true): true'
+  leg2_log: certificates/en_r14_embedding_surj/en_r14_embedding_surj_v1.log
+  leg2_anchor: 'EN-R14-SURJ image of <generators> mod 2: order 72, contained in O(q_T): True, equal to O(q_T): True  == (72, True, True): True'
+  leg2_source_claim_id: SURJ_IMAGE_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_INV_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM NS_cand=U+E8(-1)+D4(-1)^2 #classes = 16, q-values (Q/2Z) = [ 0, 1 ], delta = 0  == delta 0: true'
+  leg2_source_claim_id: LF_NS_INV_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_SIG_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 signature (pos,neg,zero) = (1, 17, 0)  == (1, 17, 0): True'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM NS_cand=U+E8(-1)+D4(-1)^2 signature (pos,neg,zero) = [ 1, 17, 0 ]  == [ 1, 17, 0 ]: true'
+  leg2_source_claim_id: LF_NS_SIG_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_SMITH_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 Smith nontrivial invariants = [2, 2, 2, 2]  == [2, 2, 2, 2]: True'
+  release_status: migrated
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM NS_cand=U+E8(-1)+D4(-1)^2 Smith nontrivial invariants = [ 2, 2, 2, 2 ]  == [ 2, 2, 2, 2 ]: true'
+  pairing: 'r26 certificate review: identical predicate (Smith invariants of the Gram matrix of U + E8(-1) + D4(-1)^2)'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: LF_T_INV_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF T_cand=U(2)+U(2) #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM T_cand=U(2)+U(2) #classes = 16, q-values (Q/2Z) = [ 0, 1 ], delta = 0  == delta 0: true'
+  leg2_source_claim_id: LF_T_INV_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_T_SIG_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF T_cand=U(2)+U(2) signature (pos,neg,zero) = (2, 2, 0)  == (2, 2, 0): True'
+  release_status: migrated
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM T_cand=U(2)+U(2) signature (pos,neg,zero) = [ 2, 2, 0 ]  == [ 2, 2, 0 ]: true'
+  pairing: 'r26 certificate review: identical predicate (signature of U(2) + U(2))'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: LF_NEGQ_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF -q_T == q_T classwise on all 16 classes of U(2)^2 (so -u(2)+u(2) = u(2)+u(2))  == True: True'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM -q_T == q_T classwise on all 16 classes of U(2)^2 (so -u(2)+u(2) = u(2)+u(2))  == true: true'
+  leg2_source_claim_id: LF_NEGQ_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_NS_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF (D4) conditions 1..7 for NS (1,17,4,0): [True, True, True, True, True, True, True] ; all satisfied and indefinite (tp,tm >= 1)  == True: True'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM (D4) conditions 1..7 for NS (1,17,4,0): [ true, true, true, true, true, true, true ] ; all satisfied and indefinite  == true: true'
+  leg2_source_claim_id: LF_D4_NS_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_T_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF (D4) conditions 1..7 for T (2,2,4,0): [True, True, True, True, True, True, True] ; all satisfied and indefinite (tp,tm >= 1)  == True: True'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg2_anchor: 'EN-R14-LFM (D4) conditions 1..7 for T (2,2,4,0): [ true, true, true, true, true, true, true ] ; all satisfied and indefinite  == true: true'
+  leg2_source_claim_id: LF_D4_T_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NC1_SAGE
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg1_anchor: 'EN-R14-LF NEGCTRL NC1 fails the delta = 0 predicate (delta = 1)  == True: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R14
+  source_claim_id: LF_NS_INV_MAGMA
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg1_anchor: 'EN-R14-LFM NS_cand=U+E8(-1)+D4(-1)^2 #classes = 16, q-values (Q/2Z) = [ 0, 1 ], delta = 0  == delta 0: true'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg2_anchor: 'EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True'
+  leg2_source_claim_id: LF_NS_INV_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NS_SIG_MAGMA
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg1_anchor: 'EN-R14-LFM NS_cand=U+E8(-1)+D4(-1)^2 signature (pos,neg,zero) = [ 1, 17, 0 ]  == [ 1, 17, 0 ]: true'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg2_anchor: 'EN-R14-LF NS_cand=U+E8(-1)+D4(-1)^2 signature (pos,neg,zero) = (1, 17, 0)  == (1, 17, 0): True'
+  leg2_source_claim_id: LF_NS_SIG_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_T_INV_MAGMA
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg1_anchor: 'EN-R14-LFM T_cand=U(2)+U(2) #classes = 16, q-values (Q/2Z) = [ 0, 1 ], delta = 0  == delta 0: true'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg2_anchor: 'EN-R14-LF T_cand=U(2)+U(2) #classes = 16, q-values (Q/2Z) = [0, 1], delta = 0  == delta 0: True'
+  leg2_source_claim_id: LF_T_INV_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_NEGQ_MAGMA
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg1_anchor: 'EN-R14-LFM -q_T == q_T classwise on all 16 classes of U(2)^2 (so -u(2)+u(2) = u(2)+u(2))  == true: true'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg2_anchor: 'EN-R14-LF -q_T == q_T classwise on all 16 classes of U(2)^2 (so -u(2)+u(2) = u(2)+u(2))  == True: True'
+  leg2_source_claim_id: LF_NEGQ_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_NS_MAGMA
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg1_anchor: 'EN-R14-LFM (D4) conditions 1..7 for NS (1,17,4,0): [ true, true, true, true, true, true, true ] ; all satisfied and indefinite  == true: true'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg2_anchor: 'EN-R14-LF (D4) conditions 1..7 for NS (1,17,4,0): [True, True, True, True, True, True, True] ; all satisfied and indefinite (tp,tm >= 1)  == True: True'
+  leg2_source_claim_id: LF_D4_NS_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: LF_D4_T_MAGMA
+  certificate: en_r14_lattice_forms
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_magma_v1.log
+  leg1_anchor: 'EN-R14-LFM (D4) conditions 1..7 for T (2,2,4,0): [ true, true, true, true, true, true, true ] ; all satisfied and indefinite  == true: true'
+  leg2_log: certificates/en_r14_lattice_forms/en_r14_lattice_forms_v1.log
+  leg2_anchor: 'EN-R14-LF (D4) conditions 1..7 for T (2,2,4,0): [True, True, True, True, True, True, True] ; all satisfied and indefinite (tp,tm >= 1)  == True: True'
+  leg2_source_claim_id: LF_D4_T_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R14
+  source_claim_id: P13C_QUARTIC
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C quartic q(T) coefficients (T^4..T^0) = [1, 12, 182, 2028, 28561]  == [1, 12, 182, 2028, 28561]: True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 quartic q(T) = T^4 + 12*T^3 + 182*T^2 + 2028*T + 28561  integral coefficients: True'
+  pairing: 'r26 certificate review: same quartic q(T) = T^4 + 12T^3 + 182T^2 + 2028T + 28561 from the same inputs (N_13, N_169, N_2197, 18 known classes); the Sage line prints the polynomial and tests integrality, the checker tests the coefficient list against the same polynomial'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: P13C_SIGN
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C functional-equation signs consistent with (e1,e3): [1]  == exactly [1]: True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 functional-equation sign consistent with N_3: eps in [1]  (predicate: exactly one sign)'
+  pairing: 'r26 certificate review: identical predicate (the functional-equation sign set is exactly [+1])'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: P13C_IRRED
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C rational roots [], integral quadratic factorisations [] ; irreducible over Q  == True: True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 predicate irreducible over Q: True'
+  pairing: 'r26 certificate review: identical predicate (q irreducible over Q); Sage factorisation vs the checker''s rational-root and integral-quadratic-factor enumeration'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: P13C_NOZETA
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C q(pT)/p^4 = [''1'', ''12/13'', ''14/13'', ''12/13'', ''1''] ; integral  == False (hence no root p*zeta, given irreducibility): True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 predicate no root p*zeta (q != p^4 Phi_n(T/p), n in {5,8,10,12}; degree < 4 excluded by irreducibility): True'
+  pairing: 'r26 certificate review: same predicate (q has no root of the form 13*zeta) reached by two routes: the checker line shows q(13T)/13^4 is not integral (so no cyclotomic factor at all, given irreducibility), the Sage line compares with the four degree-4 cyclotomics; the checker''s line 10 (n in [], none) is the like-for-like counterpart of the Sage line and is subsumed by this record'
+  migrated_round: r26
+- source_round: R14
+  source_claim_id: P13C_NC_PHI5
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C NEGCTRL planted 13^4 Phi_5(T/13): scaled integral True, Phi hits [5]  == (True, [5]) (detected): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: planted control of the checker (13^4 Phi_5(T/13) must be detected); the Sage leg has no planted controls
+  reviewed_round: r26
+- source_round: R15
+  source_claim_id: P13C_V2_ENUM
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C exact enumeration: divisor pairs (b,d) of 13^4 = [(1, 28561), (13, 2197), (169, 169), (2197, 13), (28561, 1), (-1, -28561), (-13, -2197), (-169, -169), (-2197, -13), (-28561, -1)] (10 pairs); b=d branch needs 12 b = 2028 i.e. b = 169 with a c = 182 - 338 = -156, disc 12^2 + 4*156 = 768 not a square; d!=b branch a = (2028 - 12 b)/(d - b) integral for no pair  == 10 pairs, no factor: True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 predicate irreducible over Q: True'
+  pairing: 'r26 certificate review: the exact enumeration (10 divisor pairs of 13^4, no integral quadratic factorisation) is the transparent form of the irreducibility predicate (no rational root, P13C_IRRED, plus no quadratic factor); the Sage leg certifies irreducibility by factorisation over Q'
+  migrated_round: r26
+- source_round: R15
+  source_claim_id: P13C_V2_VERDICT
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C VERDICT residual quartic has no root of the form 13*zeta; together with the 18 exhibited algebraic classes this gives geometric Picard number 18 at p = 13 by the Frobenius-eigenvalue (cycle-class) bound, no Tate conjecture  (all predicates above true): True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 eigenvalues of Frob on H^2 of the form p*zeta: 18 (the known classes) + 0 (from q) = 18  => rho(X_F13bar) = 18 under the Tate conjecture for K3 surfaces over finite fields (Charles 2013 / Madapusi Pera 2015, p = 13 >= 5)'
+  pairing: 'r26 certificate review: same predicate (exactly 18 Frobenius eigenvalues on H^2 of the form 13*zeta: the 18 exhibited classes and none from q); this count is what Theorem D2rho(ii) uses via the cycle-class bound rho(F13bar) <= 18; the Sage line''s "under the Tate conjecture" phrase concerns the equality rho = 18 over F13bar, which is not needed for the upper bound (the checker verdict says so explicitly: "no Tate conjecture")'
+  migrated_round: r26
+- source_round: R15
+  source_claim_id: P13C_V2_NC_BEQD
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C NEGCTRL planted (T^2+5T+169)(T^2+7T+169): factors found [(5, 169, 7, 169)]  == [(5, 169, 7, 169)] (detected): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: planted control of the checker's enumeration (b = d factorisation must be found); no counterpart in the Sage leg
+  reviewed_round: r26
+- source_round: R15
+  source_claim_id: P13C_V2_NC_BNED
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C NEGCTRL planted (T^2-T-13)(T^2+13T-2197): factors found [(-1, -13, 13, -2197), (13, -2197, -1, -13)] (the two orderings of one factorisation)  == {(-1,-13,13,-2197), (13,-2197,-1,-13)} (detected): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: planted control of the checker's enumeration (b != d factorisation must be found); no counterpart in the Sage leg
+  reviewed_round: r26
+- source_round: R16
+  source_claim_id: P13C_V2_ENUM
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C exact enumeration: divisor pairs (b,d) of 13^4 = [(1, 28561), (13, 2197), (169, 169), (2197, 13), (28561, 1), (-1, -28561), (-13, -2197), (-169, -169), (-2197, -13), (-28561, -1)] (10 pairs); b=d branch needs 12 b = 2028 i.e. b = 169 with a c = 182 - 338 = -156, disc 12^2 + 4*156 = 768 not a square; d!=b branch a = (2028 - 12 b)/(d - b) integral for no pair  == 10 pairs, no factor: True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 predicate irreducible over Q: True'
+  pairing: 'r26 certificate review: same record as R15 P13C_V2_ENUM (carried forward unchanged in R16); same pairing'
+  migrated_round: r26
+- source_round: R16
+  source_claim_id: P13C_V2_VERDICT
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C VERDICT residual quartic has no root of the form 13*zeta; together with the 18 exhibited algebraic classes this gives geometric Picard number 18 at p = 13 by the Frobenius-eigenvalue (cycle-class) bound, no Tate conjecture  (all predicates above true): True'
+  release_status: migrated
+  leg2_log: certificates/en_r4_p13_upper_cert/en_r4_p13_upper_cert.log
+  leg2_anchor: 'EN-R4-P13 eigenvalues of Frob on H^2 of the form p*zeta: 18 (the known classes) + 0 (from q) = 18  => rho(X_F13bar) = 18 under the Tate conjecture for K3 surfaces over finite fields (Charles 2013 / Madapusi Pera 2015, p = 13 >= 5)'
+  pairing: 'r26 certificate review: same record as R15 P13C_V2_VERDICT (carried forward unchanged in R16); same pairing'
+  migrated_round: r26
+- source_round: R16
+  source_claim_id: P13C_V2_NC_BEQD
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C NEGCTRL planted (T^2+5T+169)(T^2+7T+169): factors found [(5, 169, 7, 169)]  == [(5, 169, 7, 169)] (detected): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: carried forward from R15; same reason
+  reviewed_round: r26
+- source_round: R16
+  source_claim_id: P13C_V2_NC_BNED
+  certificate: en_r14_p13_checker
+  reachable: true
+  reach_rule: second leg named in README of cited certificate en_r4_p13_upper_cert
+  leg1_log: certificates/en_r14_p13_checker/en_r14_p13_checker.log
+  leg1_anchor: 'EN-R14-P13C NEGCTRL planted (T^2-T-13)(T^2+13T-2197): factors found [(-1, -13, 13, -2197), (13, -2197, -1, -13)] (the two orderings of one factorisation)  == {(-1,-13,13,-2197), (13,-2197,-1,-13)} (detected): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: carried forward from R15; same reason
+  reviewed_round: r26
+- source_round: R14
+  source_claim_id: PTS_A
+  certificate: en_r14_pair_torsion_sage
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_pair_torsion_sage/en_r14_pair_torsion_sage.log
+  leg1_anchor: 'EN-R14-PTS (A) at x0 in {2,5}: good fibre, T of order 4, torsion exactly Z/4 (x0 = 3: Z/8, T of order 4)  == True: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: 'the anchored Sage line is a summary of six specialisations; the Magma leg prints the six specialisations one by one (pair (3,1,+-1), x0 in {2,3,5}: good fibre, order(T) = 4, torsion invariants [4]/[8]/[4]) and the Sage lines 2-7 agree with them one for one, but the Magma log has no summary line -- a summary-vs-six-lines pairing is refused (E-R23-1); the six per-fibre agreements are on record here'
+  reviewed_round: r26
+- source_round: R14
+  source_claim_id: PTS_B
+  certificate: en_r14_pair_torsion_sage
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_pair_torsion_sage/en_r14_pair_torsion_sage.log
+  leg1_anchor: 'EN-R14-PTS (B) S - T has exact order 4 on the three wall representatives, T non-torsion there, and the a = 0 point is NOT a section at (1,3,7) (control)  == True: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: summary line (S - T of exact order 4 on three walls, T non-torsion, a = 0 not a section at (1,3,7)); the Magma leg has the three per-wall order lines (k(S-T) = O iff k = 4) and the 2T/4T test at (1,2,3) only, and no (1,3,7) control line -- no single counterpart predicate; the per-wall agreements are on record here
+  reviewed_round: r26
+- source_round: R14
+  source_claim_id: PTS_C
+  certificate: en_r14_pair_torsion_sage
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r14_pair_torsion_sage/en_r14_pair_torsion_sage.log
+  leg1_anchor: 'EN-R14-PTS (C) T has exact order 4 at the generic point of both pair components  == True: True'
+  release_status: migrated
+  leg2_log: certificates/en_r2_pair_Z4/en_r2_pair_Z4.log
+  leg2_anchor: 'EN-R2-Z4 VERDICT: T has exact order 4 at the generic point of each component l1 = l2, l1 = -l2 of the pair locus (hence on the whole locus by specialisation of torsion, except possibly where it grows)'
+  pairing: 'r26 certificate review: identical predicate (2T != O, 4T = O over Q(i)(a)(x) on both pair components (a,1,1) and (a,1,-1), hence T of exact order 4 at the generic point of each component); the Sage certificate names en_r2_pair_Z4 as the Magma leg it seconds'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_SAGE_0
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg1_anchor: 'EN-R17-F2511 (2,5,11) VERDICT: E_al and E_be are NOT isogenous over Qbar (at least one split prime of good reduction separates the F_p-bar isogeny classes): True ; number of witnesses 14'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg2_anchor: 'EN-R17-F2511M  (2,5,11)  VERDICT: E_al and E_be NOT isogenous over Qbar:  true  ; witnesses  14'
+  pairing: 'r26 certificate review: identical predicate (non-isogeny over Qbar by a separating split prime of good reduction; same 14 witness primes below 200 in both legs)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_SAGE_1
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg1_anchor: 'EN-R17-F2511 (2,5,11) CONTROLS: E_al vs E_{1/al} (isomorphic) separating primes: [] (expect none) ; E_al vs its 2-isogenous curve separating primes: [] (expect none) ; both empty: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg2_anchor: 'EN-R17-F2511M  (2,5,11)  CONTROLS: isomorphic pair separating primes  0  (expect 0) ; 2-isogenous pair separating primes  0  (expect 0) ; both zero:  true'
+  pairing: 'r26 certificate review: identical positive controls (an isomorphic pair and a 2-isogenous pair are never separated) -- these are controls of the criterion, kept at their r25 role since they certify the soundness direction of the separating-prime test used by the verdict'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_SAGE_2
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg1_anchor: 'EN-R17-F2511 (1,3,7) VERDICT: E_al and E_be are NOT isogenous over Qbar (at least one split prime of good reduction separates the F_p-bar isogeny classes): True ; number of witnesses 13'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg2_anchor: 'EN-R17-F2511M  (1,3,7)  VERDICT: E_al and E_be NOT isogenous over Qbar:  true  ; witnesses  13'
+  pairing: 'r26 certificate review: identical predicate (same 13 witness primes; the p = 41 entry has a_p(E_al), a_p(E_be) swapped between the legs = choice of the prime above 41, separation unaffected)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_SAGE_3
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg1_anchor: 'EN-R17-F2511 (1,3,7) CONTROLS: E_al vs E_{1/al} (isomorphic) separating primes: [] (expect none) ; E_al vs its 2-isogenous curve separating primes: [] (expect none) ; both empty: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg2_anchor: 'EN-R17-F2511M  (1,3,7)  CONTROLS: isomorphic pair separating primes  0  (expect 0) ; 2-isogenous pair separating primes  0  (expect 0) ; both zero:  true'
+  pairing: 'r26 certificate review: identical positive controls (see F2511_SAGE_1)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_MAGMA_4
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg1_anchor: 'EN-R17-F2511M  (2,5,11)  VERDICT: E_al and E_be NOT isogenous over Qbar:  true  ; witnesses  14'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg2_anchor: 'EN-R17-F2511 (2,5,11) VERDICT: E_al and E_be are NOT isogenous over Qbar (at least one split prime of good reduction separates the F_p-bar isogeny classes): True ; number of witnesses 14'
+  pairing: 'r26 certificate review: identical predicate (see F2511_SAGE_0)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_MAGMA_5
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg1_anchor: 'EN-R17-F2511M  (2,5,11)  CONTROLS: isomorphic pair separating primes  0  (expect 0) ; 2-isogenous pair separating primes  0  (expect 0) ; both zero:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg2_anchor: 'EN-R17-F2511 (2,5,11) CONTROLS: E_al vs E_{1/al} (isomorphic) separating primes: [] (expect none) ; E_al vs its 2-isogenous curve separating primes: [] (expect none) ; both empty: True'
+  pairing: 'r26 certificate review: identical positive controls (see F2511_SAGE_1)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_MAGMA_6
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg1_anchor: 'EN-R17-F2511M  (1,3,7)  VERDICT: E_al and E_be NOT isogenous over Qbar:  true  ; witnesses  13'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg2_anchor: 'EN-R17-F2511 (1,3,7) VERDICT: E_al and E_be are NOT isogenous over Qbar (at least one split prime of good reduction separates the F_p-bar isogeny classes): True ; number of witnesses 13'
+  pairing: 'r26 certificate review: identical predicate (see F2511_SAGE_2)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: F2511_MAGMA_7
+  certificate: en_r17_f2511_isog
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_magma.log
+  leg1_anchor: 'EN-R17-F2511M  (1,3,7)  CONTROLS: isomorphic pair separating primes  0  (expect 0) ; 2-isogenous pair separating primes  0  (expect 0) ; both zero:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_f2511_isog/en_r17_f2511_isog_sage.log
+  leg2_anchor: 'EN-R17-F2511 (1,3,7) CONTROLS: E_al vs E_{1/al} (isomorphic) separating primes: [] (expect none) ; E_al vs its 2-isogenous curve separating primes: [] (expect none) ; both empty: True'
+  pairing: 'r26 certificate review: identical positive controls (see F2511_SAGE_1)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_17
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S exactly one rational root xi (the 2-torsion section T2):  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg2_anchor: 'EN-R17-K4SS cubic X^3 - 27 I X - 27 J over Q(i)(m1,m2,x): factor degrees [1, 2] ; exactly one linear factor (T2): True'
+  pairing: 'r26 certificate review: identical predicate (exactly one rational root of the cubic = T2)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_18
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : invariant b/a^2 = B/A^2:  true  ; N(a/A) square in R:  true  ; a/A = m^2 with m in Q(lambda)(i,sqrt(D))(x):  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg2_anchor: 'EN-R17-K4SS ordering (0, 1) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True'
+  pairing: 'r26 certificate review: same predicate (ordering [1,2] = Sage (0,1): invariant b/a^2 = B/A^2 and a/A = m^2 with m in the field); the Sage line carries the invariant and the a = m^2 A, b = m^4 B substitutions together'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_19
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : a = m^2 A, b = m^4 B, KS->our (m^2X,m^3Y) and our->KS (m^-2X,m^-3Y) by substitution:  true  ; m = p + q sqrt(D) with p =  3/2*i*m1^2*x^2 - 3*m1^2*x - 3/2*i*m1^2 - 3/2*i*m2^2*x^2 + 3*m2^2*x + 3/2*i*m2^2 + 3/2*i*x^2 - 3*x - 3/2*i  and q =  -3/2*i*x^2 + 3*x + 3/2*i'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg2_anchor: 'EN-R17-K4SS ordering (0, 1) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True'
+  pairing: 'r26 certificate review: same predicate (a = m^2 A, b = m^4 B and the two substitutions KS<->our, ordering [1,2]) on the same Sage line as K4S_MAGMA_18'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_20
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : closed form m = +- 3 i (l1/l0)^2 (1 - al) (x + i)^2 (on the Theorem D1 model Y^2 = X^3 - 27 I X - 27 J):  true  ; identity (l0^2 + l1^2 - l2^2 - sqrt D)(l0^2 + l1^2 - l2^2 + sqrt D) = 4 l0^2 l1^2:  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the displayed closed form m = +-3i(l1/l0)^2(1-al)(x+i)^2 was read off in the normalisation l0 = 1 and is not homogeneous (E-R18-1); the homogeneous form m = +-3i l1^2/l0 (1-al)(x+i)^2 is certified by en_r18_k4_hom (K4HOM_S_VERDICT / K4HOM_SS_VERDICT, both orderings, l0 indeterminate), whose (H1) lines show the r17 displayed form false at generic weight; the structural predicates of this certificate (invariant, a = m^2 A, b = m^4 B) are not superseded and are paired in the other records
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_21
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : invariant b/a^2 = B/A^2:  true  ; N(a/A) square in R:  true  ; a/A = m^2 with m in Q(lambda)(i,sqrt(D))(x):  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg2_anchor: 'EN-R17-K4SS ordering (1, 0) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True'
+  pairing: 'r26 certificate review: same predicate for the other ordering ([2,1] = Sage (1,0))'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_22
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : a = m^2 A, b = m^4 B, KS->our (m^2X,m^3Y) and our->KS (m^-2X,m^-3Y) by substitution:  true  ; m = p + q sqrt(D) with p =  -3/2*i*m1^2*x^2 + 3*m1^2*x + 3/2*i*m1^2 + 3/2*i*m2^2*x^2 - 3*m2^2*x - 3/2*i*m2^2 - 3/2*i*x^2 + 3*x + 3/2*i  and q =  -3/2*i*x^2 + 3*x + 3/2*i'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg2_anchor: 'EN-R17-K4SS ordering (1, 0) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True'
+  pairing: 'r26 certificate review: same predicate (substitutions, ordering [2,1]) on the same Sage line as K4S_MAGMA_21'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_23
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : closed form m = +- 3 i (l1/l0)^2 (1 - al) (x + i)^2 (on the Theorem D1 model Y^2 = X^3 - 27 I X - 27 J):  true  ; identity (l0^2 + l1^2 - l2^2 - sqrt D)(l0^2 + l1^2 - l2^2 + sqrt D) = 4 l0^2 l1^2:  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the displayed closed form m = +-3i(l1/l0)^2(1-al)(x+i)^2 was read off in the normalisation l0 = 1 and is not homogeneous (E-R18-1); the homogeneous form m = +-3i l1^2/l0 (1-al)(x+i)^2 is certified by en_r18_k4_hom (K4HOM_S_VERDICT / K4HOM_SS_VERDICT, both orderings, l0 indeterminate), whose (H1) lines show the r17 displayed form false at generic weight; the structural predicates of this certificate (invariant, a = m^2 A, b = m^4 B) are not superseded and are paired in the other records
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: K4S_MAGMA_24
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg1_anchor: 'EN-R17-K4S VERDICT: generic weight, both orderings: b/a^2 = B/A^2, a = m^2 A, b = m^4 B with m in Q(lambda)(i, sqrt(D))(x):  true  ; planted control c -> 2c passes  0  (expect 0)'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg2_anchor: 'EN-R17-K4SS VERDICT: generic weight, both orderings, with the closed-form m = 3 i (l1/l0)^2 (1 - al)(x + i)^2: invariant, a = m^2 A, b = m^4 B, both directions: True ; planted controls (c -> 2c, m -> 2m) pass 0 (expect 0)'
+  pairing: 'r26 certificate review: same structural verdict (both orderings: invariant, a = m^2 A, b = m^4 B with m in Q(lambda)(i, sqrt D)(x)); the closed-form clause of the Sage verdict line is the superseded r17 form (see K4S_MAGMA_20) and is not what this record certifies ; note (r26b re-read): both legs run in the normalisation l0 = 1, where the displayed closed form is true (E-R18-1 concerns only its homogeneous rewriting); the Sage verdict with an explicit m implies the Magma existential predicate'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_SAGE_25
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg1_anchor: 'EN-R17-K4SS cubic X^3 - 27 I X - 27 J over Q(i)(m1,m2,x): factor degrees [1, 2] ; exactly one linear factor (T2): True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg2_anchor: 'EN-R17-K4S exactly one rational root xi (the 2-torsion section T2):  true'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_SAGE_26
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg1_anchor: 'EN-R17-K4SS ordering (0, 1) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg2_anchor: 'EN-R17-K4S ordering  [ 1, 2 ]  scale  1 : a = m^2 A, b = m^4 B, KS->our (m^2X,m^3Y) and our->KS (m^-2X,m^-3Y) by substitution:  true  ; m = p + q sqrt(D) with p =  3/2*i*m1^2*x^2 - 3*m1^2*x - 3/2*i*m1^2 - 3/2*i*m2^2*x^2 + 3*m2^2*x + 3/2*i*m2^2 + 3/2*i*x^2 - 3*x - 3/2*i  and q =  -3/2*i*x^2 + 3*x + 3/2*i'
+  pairing: 'r26 certificate review: same predicate (a = m^2 A, b = m^4 B and both substitutions for ordering (0,1) = [1,2]); the invariant clause of the Sage line is the preceding Magma line 12'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_SAGE_27
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg1_anchor: 'EN-R17-K4SS ordering (1, 0) scale c x1, m x1: invariant b/a^2 = B/A^2: True ; a = m^2 A: True ; b = m^4 B: True ; KS->our by substitution: True ; our->KS by substitution: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_k4/en_r17_k4_symbolic.log
+  leg2_anchor: 'EN-R17-K4S ordering  [ 2, 1 ]  scale  1 : a = m^2 A, b = m^4 B, KS->our (m^2X,m^3Y) and our->KS (m^-2X,m^-3Y) by substitution:  true  ; m = p + q sqrt(D) with p =  -3/2*i*m1^2*x^2 + 3*m1^2*x + 3/2*i*m1^2 + 3/2*i*m2^2*x^2 - 3*m2^2*x - 3/2*i*m2^2 - 3/2*i*x^2 + 3*x + 3/2*i  and q =  -3/2*i*x^2 + 3*x + 3/2*i'
+  pairing: 'r26 certificate review: same predicate for ordering (1,0) = [2,1]'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: K4S_SAGE_28
+  certificate: en_r17_k4
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_k4/en_r17_k4_symbolic_sage.log
+  leg1_anchor: 'EN-R17-K4SS VERDICT: generic weight, both orderings, with the closed-form m = 3 i (l1/l0)^2 (1 - al)(x + i)^2: invariant, a = m^2 A, b = m^4 B, both directions: True ; planted controls (c -> 2c, m -> 2m) pass 0 (expect 0)'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the displayed closed form m = +-3i(l1/l0)^2(1-al)(x+i)^2 was read off in the normalisation l0 = 1 and is not homogeneous (E-R18-1); the homogeneous form m = +-3i l1^2/l0 (1-al)(x+i)^2 is certified by en_r18_k4_hom (K4HOM_S_VERDICT / K4HOM_SS_VERDICT, both orderings, l0 indeterminate), whose (H1) lines show the r17 displayed form false at generic weight; the structural predicates of this certificate (invariant, a = m^2 A, b = m^4 B) are not superseded and are paired in the other records
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: KS21_ID_SAGE
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+  leg1_anchor: 'EN-R17-KS21 (I) identity Y^2 == X^3 + A X^2 + B X in k(x1,x2,t) with t^2 = f2/f1: True'
+  leg2_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_magma.log
+  leg2_anchor: 'EN-R17-KS21M (I) identity Y^2 == X^3 + A X^2 + B X in k(x1,x2,t) with t^2 = f2/f1:  true'
+  leg2_source_claim_id: KS21_ID_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_ID_NEGCTRL_SAGE
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+  leg1_anchor: 'EN-R17-KS21 (I) NEGCTRL middle sign of A flipped, identity holds (expect False): False'
+  leg2_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_magma.log
+  leg2_anchor: 'EN-R17-KS21M (I) NEGCTRL middle sign of A flipped, identity holds (expect false):  false'
+  leg2_source_claim_id: KS21_ID_NEGCTRL_MAGMA
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_DEG_SAGE
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+  leg1_anchor: 'EN-R17-KS21 (II) VERDICT: all three fibres have dimension 0 and length 1 and recover the point (k(u,X,Y) = k(x1,x2,t), degree 1): True'
+  leg2_source_claim_id: KS21_DEG_MAGMA
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_magma.log
+    leg2_anchor: 'EN-R17-KS21M (II) VERDICT: fibre ideal equals <a1 - x1, a2 - x2, tt - t, t^2 f1 - f2> (one point over C(t), degree 1 at the generic point):  true'
+    pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  unpaired_round: r27
+  unpair_reason: 'three rational specialisations (Sage) were paired in r26 with the generic function-field statement (Magma): evidence of different generality, not MCx2 (GPT R26 Q98, E-R27-7)'
+- source_round: R17
+  source_claim_id: KS21_OVERALL_SAGE
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+  leg1_anchor: 'EN-R17-KS21 OVERALL: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: Sage-only summary line (OVERALL = (I) identity and (II) three fibres); its two components are migrated separately (KS21_ID_SAGE, KS21_DEG_SAGE) and the Magma log has no overall line -- a summary-vs-lines pairing is refused (E-R23-1)
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: KS21_ID_MAGMA
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_magma.log
+  leg1_anchor: 'EN-R17-KS21M (I) identity Y^2 == X^3 + A X^2 + B X in k(x1,x2,t) with t^2 = f2/f1:  true'
+  leg2_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+  leg2_anchor: 'EN-R17-KS21 (I) identity Y^2 == X^3 + A X^2 + B X in k(x1,x2,t) with t^2 = f2/f1: True'
+  leg2_source_claim_id: KS21_ID_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_ID_NEGCTRL_MAGMA
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_magma.log
+  leg1_anchor: 'EN-R17-KS21M (I) NEGCTRL middle sign of A flipped, identity holds (expect false):  false'
+  leg2_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+  leg2_anchor: 'EN-R17-KS21 (I) NEGCTRL middle sign of A flipped, identity holds (expect False): False'
+  leg2_source_claim_id: KS21_ID_NEGCTRL_SAGE
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R17
+  source_claim_id: KS21_DEG_MAGMA
+  certificate: en_r17_ks21_cov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_magma.log
+  leg1_anchor: 'EN-R17-KS21M (II) VERDICT: fibre ideal equals <a1 - x1, a2 - x2, tt - t, t^2 f1 - f2> (one point over C(t), degree 1 at the generic point):  true'
+  leg2_source_claim_id: KS21_DEG_SAGE
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r17_ks21_cov/en_r17_ks21_cov_sage.log
+    leg2_anchor: 'EN-R17-KS21 (II) VERDICT: all three fibres have dimension 0 and length 1 and recover the point (k(u,X,Y) = k(x1,x2,t), degree 1): True'
+    pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  unpaired_round: r27
+  unpair_reason: 'generic function-field statement (Magma) was paired in r26 with three rational specialisations (Sage): different generality, not MCx2 (GPT R26 Q98, E-R27-7)'
+- source_round: R17
+  source_claim_id: P5S2V2_F137_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_v2.log
+  leg1_anchor: 'EN-R17-P5S2V2  F137  VERDICT: candidates  8  ; KS->our verified by substitution:  8  ; our->KS verified by substitution:  8  ; all  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg2_anchor: 'EN-R17-P5S2S (1,3,7) VERDICT: closed-form pairs verified (invariant, a = m^2 A, b = m^4 B, both directions by substitution): 2 / 2 == 2: True'
+  pairing: 'r26 certificate review: same predicate at the fibre (1,3,7): the closed-form (al,be,c) pairs are KS-equivalent by (X,Y) -> (m^2 X, m^3 Y) in both directions; the Sage leg verifies the two orderings of (al,be) from a from-scratch 2-torsion form, the Magma leg the same two orderings together with their S3-images and the +-c twins (8 candidates, same (A,B) per twin pair), so the Magma count contains the Sage count'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P5S2V2_F137_NEGCTRL
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_v2.log
+  leg1_anchor: 'EN-R17-P5S2V2  F137  NEGCTRL: wrong scale 2m passes  0  (expect 0) ; r16 mislabelled direction passes  0  (expect 0) ; other candidate (A,B) passes  0  (expect 0) ; all controls fail as expected:  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: 'Magma planted controls (wrong scale 2m, the r16 mislabelled direction, a candidate with a different (A,B)) differ from the Sage planted controls (sign flip, b scaled by 4, c -> 2c, synthetic positive m0 = x+2): not the same predicates, not paired'
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: P5S2V2_F2511_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_v2.log
+  leg1_anchor: 'EN-R17-P5S2V2  F2511  VERDICT: candidates  8  ; KS->our verified by substitution:  8  ; our->KS verified by substitution:  8  ; all  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg2_anchor: 'EN-R17-P5S2S (2,5,11) VERDICT: closed-form pairs verified (invariant, a = m^2 A, b = m^4 B, both directions by substitution): 2 / 2 == 2: True'
+  pairing: 'r26 certificate review: same predicate at the fibre (2,5,11) (see P5S2V2_F137_VERDICT)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P5S2V2_F2511_NEGCTRL
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_v2.log
+  leg1_anchor: 'EN-R17-P5S2V2  F2511  NEGCTRL: wrong scale 2m passes  0  (expect 0) ; r16 mislabelled direction passes  0  (expect 0) ; other candidate (A,B) passes  0  (expect 0) ; all controls fail as expected:  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: 'as P5S2V2_F137_NEGCTRL: different planted controls in the two legs'
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: P5S2S_F137_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg1_anchor: 'EN-R17-P5S2S (1,3,7) CONTROLS: all three negative controls fail: True ; synthetic positive control recovers m0 up to sign: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the anchored line is the Sage CONTROLS line (three negative controls fail, synthetic positive recovers m0); the Magma controls are different mutations -- not paired
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: P5S2S_F137_CONTROLS
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg1_anchor: 'EN-R17-P5S2S (1,3,7) VERDICT: closed-form pairs verified (invariant, a = m^2 A, b = m^4 B, both directions by substitution): 2 / 2 == 2: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_v2.log
+  leg2_anchor: 'EN-R17-P5S2V2  F137  VERDICT: candidates  8  ; KS->our verified by substitution:  8  ; our->KS verified by substitution:  8  ; all  true'
+  pairing: 'r26 certificate review: the anchored line is the Sage VERDICT at (1,3,7) (crossed id, E-R26-18); same predicate as P5S2V2_F137_VERDICT read from the Sage side'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P5S2S_F2511_VERDICT
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg1_anchor: 'EN-R17-P5S2S (2,5,11) CONTROLS: all three negative controls fail: True ; synthetic positive control recovers m0 up to sign: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: as P5S2S_F137_VERDICT (anchored line = Sage CONTROLS at (2,5,11))
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: P5S2S_F2511_CONTROLS
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg1_anchor: 'EN-R17-P5S2S (2,5,11) VERDICT: closed-form pairs verified (invariant, a = m^2 A, b = m^4 B, both directions by substitution): 2 / 2 == 2: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_v2.log
+  leg2_anchor: 'EN-R17-P5S2V2  F2511  VERDICT: candidates  8  ; KS->our verified by substitution:  8  ; our->KS verified by substitution:  8  ; all  true'
+  pairing: 'r26 certificate review: anchored line is the Sage VERDICT at (2,5,11) (crossed id, E-R26-18); same predicate as P5S2V2_F2511_VERDICT read from the Sage side'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P5S2S_OVERALL
+  certificate: en_r17_p5_stage2_v2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p5_stage2_v2/en_r17_p5_stage2_sage.log
+  leg1_anchor: 'EN-R17-P5S2S OVERALL: both fibres, both orderings, all controls as expected: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: Sage-only summary line (both fibres, both orderings, all controls as expected); the Magma leg has no overall line
+  reviewed_round: r26
+- source_round: R17
+  source_claim_id: P6JS_SAGE_0
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg1_anchor: 'EN-R17-P6JS j1+j2 equals the closed form: True ; j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg2_anchor: 'EN-R17-P6JSM j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4:  true'
+  pairing: 'r26 certificate review: the Sage line is a conjunction of two predicates; its second conjunct (j1*j2 identity) is this Magma line, its first conjunct (j1+j2 closed form) is Magma line 7, paired under P6JS_MAGMA_4 -- both conjuncts are two-legged across the two records'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_SAGE_1
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg1_anchor: 'EN-R17-P6JS (j1-j2)^2 = 65536 * (wall product) * prod_{i<j}(l_i^2 - l_j^2)^2 * (l0^2 l1^2 + l0^2 l2^2 + l1^2 l2^2)^2 / (l0 l1 l2)^8: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg2_anchor: 'EN-R17-P6JSM (j1-j2)^2 = 65536 * (wall product) * prod_{i<j}(l_i^2 - l_j^2)^2 * (l0^2 l1^2 + l0^2 l2^2 + l1^2 l2^2)^2 / (l0 l1 l2)^8:  true'
+  pairing: 'r26 certificate review: identical identity ((j1-j2)^2 factorisation with the wall product, the three difference-of-squares factors and the hidden quartic)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_SAGE_2
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg1_anchor: 'EN-R17-P6JS full S3 x (Z/2)^3 weight symmetry of j1+j2 and j1*j2: True'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg2_anchor: 'EN-R17-P6JSM full S3 x (Z/2)^3 weight symmetry of j1+j2 and j1*j2:  true'
+  pairing: 'r26 certificate review: identical predicate (S3 x (Z/2)^3 invariance of both symmetric functions)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_SAGE_3
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg1_anchor: 'EN-R17-P6JS NEGCTRL: (j1-j2)^2 with the hidden quartic replaced by l0^2 l1^2 + l0^2 l2^2 - l1^2 l2^2 (expect False): False'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg2_anchor: 'EN-R17-P6JSM NEGCTRL: (j1-j2)^2 with the hidden quartic replaced by l0^2 l1^2 + l0^2 l2^2 - l1^2 l2^2 (expect false):  false'
+  pairing: 'r26 certificate review: identical planted control (same mutated quartic, expected False in both legs)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_4
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg1_anchor: 'EN-R17-P6JSM j1+j2 equals the closed form (Sage leg):  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg2_anchor: 'EN-R17-P6JS j1+j2 equals the closed form: True ; j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4: True'
+  pairing: 'r26 certificate review: same predicate (j1+j2 equals the degree-12 closed form) = first conjunct of the Sage line 1; the Magma leg recomputes j1+j2 in the quotient field and compares with the form printed by the Sage leg'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_5
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg1_anchor: 'EN-R17-P6JSM j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg2_anchor: 'EN-R17-P6JS j1+j2 equals the closed form: True ; j1*j2 = 65536 (l0^4+l1^4+l2^4 - l0^2 l1^2 - l0^2 l2^2 - l1^2 l2^2)^3 / (l0 l1 l2)^4: True'
+  pairing: 'r26 certificate review: identical identity (j1*j2) = second conjunct of the Sage line 1'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_6
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg1_anchor: 'EN-R17-P6JSM (j1-j2)^2 = 65536 * (wall product) * prod_{i<j}(l_i^2 - l_j^2)^2 * (l0^2 l1^2 + l0^2 l2^2 + l1^2 l2^2)^2 / (l0 l1 l2)^8:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg2_anchor: 'EN-R17-P6JS (j1-j2)^2 = 65536 * (wall product) * prod_{i<j}(l_i^2 - l_j^2)^2 * (l0^2 l1^2 + l0^2 l2^2 + l1^2 l2^2)^2 / (l0 l1 l2)^8: True'
+  pairing: 'r26 certificate review: identical identity ((j1-j2)^2 factorisation)'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_7
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg1_anchor: 'EN-R17-P6JSM full S3 x (Z/2)^3 weight symmetry of j1+j2 and j1*j2:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg2_anchor: 'EN-R17-P6JS full S3 x (Z/2)^3 weight symmetry of j1+j2 and j1*j2: True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R17
+  source_claim_id: P6JS_MAGMA_8
+  certificate: en_r17_p6_jsym
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_magma.log
+  leg1_anchor: 'EN-R17-P6JSM NEGCTRL: (j1-j2)^2 with the hidden quartic replaced by l0^2 l1^2 + l0^2 l2^2 - l1^2 l2^2 (expect false):  false'
+  release_status: migrated
+  leg2_log: certificates/en_r17_p6_jsym/en_r17_p6_jsym_sage.log
+  leg2_anchor: 'EN-R17-P6JS NEGCTRL: (j1-j2)^2 with the hidden quartic replaced by l0^2 l1^2 + l0^2 l2^2 - l1^2 l2^2 (expect False): False'
+  pairing: 'r26 certificate review: identical planted control'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: K4HOM_S_VERDICT
+  certificate: en_r18_k4_hom
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom.log
+  leg1_anchor: 'EN-R18-K4S VERDICT: fully generic weight (l0,l1,l2 indeterminate), both orderings: a = m^2 A, b = m^4 B:  true  ; r17 displayed closed form holds:  false  (expect false) ; homogeneous closed form m = +-3i l1^2/l0 (1-al)(x+i)^2 holds:  true  (expect true) ; m(2 lambda) = +-2 m(lambda):  true  ; planted control c -> 2c passes  0  (expect 0)'
+  release_status: migrated
+  leg2_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom_sage.log
+  leg2_anchor: 'EN-R18-K4SS VERDICT: fully generic weight (l0,l1,l2 indeterminate), both orderings, homogeneous closed form m = 3 i l1^2/l0 (1 - al)(x + i)^2: invariant, a = m^2 A, b = m^4 B, both directions: True ; r17 displayed form holds: False (expect False) ; m(2l) = 2 m(l) with A, B invariant: True ; planted controls (c -> 2c, m -> 2m) pass 0 (expect 0)'
+  pairing: 'r26 certificate review: identical verdict (fully generic weight, both orderings, a = m^2 A, b = m^4 B, homogeneous closed form holds, r17 displayed form false)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: K4HOM_S_DEGREES
+  certificate: en_r18_k4_hom
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom.log
+  leg1_anchor: 'EN-R18-K4S I, J homogeneous of degree 4, 6:  true true  ; a, b homogeneous of degree 2, 4:  true true  ; D homogeneous of degree 4:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom_sage.log
+  leg2_anchor: 'EN-R18-K4SS 2-torsion form: xi root: True ; j preserved: True ; I,J degrees 4,6: True True ; a,b degrees 2,4: True True'
+  pairing: 'r26 certificate review: same predicate (I, J homogeneous of degrees 4, 6; a, b of degrees 2, 4); the D-degree clause of the Magma line is the Sage line 1'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: K4HOM_SS_VERDICT
+  certificate: en_r18_k4_hom
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom_sage.log
+  leg1_anchor: 'EN-R18-K4SS VERDICT: fully generic weight (l0,l1,l2 indeterminate), both orderings, homogeneous closed form m = 3 i l1^2/l0 (1 - al)(x + i)^2: invariant, a = m^2 A, b = m^4 B, both directions: True ; r17 displayed form holds: False (expect False) ; m(2l) = 2 m(l) with A, B invariant: True ; planted controls (c -> 2c, m -> 2m) pass 0 (expect 0)'
+  release_status: migrated
+  leg2_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom.log
+  leg2_anchor: 'EN-R18-K4S VERDICT: fully generic weight (l0,l1,l2 indeterminate), both orderings: a = m^2 A, b = m^4 B:  true  ; r17 displayed closed form holds:  false  (expect false) ; homogeneous closed form m = +-3i l1^2/l0 (1-al)(x+i)^2 holds:  true  (expect true) ; m(2 lambda) = +-2 m(lambda):  true  ; planted control c -> 2c passes  0  (expect 0)'
+  pairing: 'r26 certificate review: identical verdict'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: K4HOM_SS_DEGREES
+  certificate: en_r18_k4_hom
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom_sage.log
+  leg1_anchor: 'EN-R18-K4SS 2-torsion form: xi root: True ; j preserved: True ; I,J degrees 4,6: True True ; a,b degrees 2,4: True True'
+  release_status: migrated
+  leg2_log: certificates/en_r18_k4_hom/en_r18_k4_symbolic_hom.log
+  leg2_anchor: 'EN-R18-K4S I, J homogeneous of degree 4, 6:  true true  ; a, b homogeneous of degree 2, 4:  true true  ; D homogeneous of degree 4:  true'
+  pairing: 'r26 certificate review: same predicate (homogeneity degrees of I, J, a, b); the xi-root and j-preserved clauses of the Sage line are the Magma line 4'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: KS21D_VERDICT
+  certificate: en_r18_ks21_divisors
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_ks21_divisors/en_r18_ks21_divisors.log
+  leg1_anchor: 'EN-R18-KS21D VERDICT: KS 2.1 identity and degree 1 at the generic point of every diagonal divisor (walls, three lines, conic both branches):  true  ( 6  of 6)'
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r18_ks21_divisors/en_r18_ks21_divisors_sage.log
+    leg2_anchor: 'EN-R18-KS21DS VERDICT: KS 2.1 identity and length-1 fibres at points of every diagonal divisor (6 of 6): True'
+    pairing: 'r26 certificate review: (I) identical predicate on all six diagonal divisors (walls, three lines, both conic branches): the KS 2.1 identity Y^2 = X^3 + A X^2 + B X holds, with the same planted sign-flip control failing in both legs; (II) the Magma leg proves fibre degree 1 at the generic point of each divisor (fibre ideal <a1-x1, a2-x2, tt-t, t^2 f1 - f2>), the Sage leg verifies the specialisation of that statement at three rational points of each divisor (fibre dim 0, length 1, recovers the point) -- the second leg of (II) is at points, not at the generic point; disclosed (Q98)'
+    migrated_round: r26
+  unpaired_round: r27
+  unpair_reason: 'generic point of every diagonal divisor (Magma) was paired in r26 with rational points of every divisor (Sage): different generality, not MCx2 (GPT R26 Q98, E-R27-7)'
+- source_round: R18
+  source_claim_id: KS21D_WALLS
+  certificate: en_r18_ks21_divisors
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_ks21_divisors/en_r18_ks21_divisors.log
+  leg1_anchor: 'EN-R18-KS21D  walls l2 = l1 : (I) identity Y^2 = X^3 + A X^2 + B X:  true  ; NEGCTRL sign flip (expect false):  false  ; (II) fibre ideal = <a1-x1, a2-x2, tt-t, t^2 f1 - f2> (degree 1):  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R18
+  source_claim_id: KS21DS_VERDICT
+  certificate: en_r18_ks21_divisors
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_ks21_divisors/en_r18_ks21_divisors_sage.log
+  leg1_anchor: 'EN-R18-KS21DS VERDICT: KS 2.1 identity and length-1 fibres at points of every diagonal divisor (6 of 6): True'
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r18_ks21_divisors/en_r18_ks21_divisors.log
+    leg2_anchor: 'EN-R18-KS21D VERDICT: KS 2.1 identity and degree 1 at the generic point of every diagonal divisor (walls, three lines, conic both branches):  true  ( 6  of 6)'
+    pairing: 'r26 certificate review: mirror of KS21D_VERDICT: (I) identical on all six divisors; (II) the Magma generic-point degree-1 statement implies the Sage length-1 statement at the sampled points (specialisation), the converse is not claimed (Q98)'
+    migrated_round: r26
+  unpaired_round: r27
+  unpair_reason: 'rational points (Sage) were paired in r26 with the generic statement (Magma): different generality (GPT R26 Q98, E-R27-7)'
+- source_round: R18
+  source_claim_id: M2D_VERDICT
+  certificate: en_r18_m2_degree
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_m2_degree/en_r18_m2_degree_v2.log
+  leg1_anchor: 'EN-R18-M2D VERDICT: U -> Sym^2 A^1_j has degree 36 (reduced generic fibre of length 36), the diagonal S3 acts freely on it, hence U/S3 -> Sym^2 A^1_j has degree 6:  true'
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r18_m2_degree/en_r18_m2_degree_sage_pts.log
+    leg2_anchor: 'EN-R18-M2DP VERDICT: at three rational points, fibre of length 36, reduced, S3 free (degree 36 / 6): True'
+    pairing: 'r26 certificate review: same predicate family (fibre of U -> Sym^2 A^1_j: dimension 0, length 36, reduced, disjoint from the three transposition fixed loci, hence S3 acts freely and U/S3 -> Sym^2 A^1_j has degree 6): Magma at the generic point of Sym^2 A^1_j (function field Q(s1,s2)), Sage at three rational points; the Sage leg is the specialisation of the Magma statement at those points (the generic degree 36 and reducedness specialise to the sampled fibres), the converse is not claimed (Q98); the rationality line j1+j2, j1 j2 in Q(x0,x2) is identical in both legs'
+    migrated_round: r26
+  unpaired_round: r27
+  unpair_reason: 'generic fibre of length 36 (Magma) was paired in r26 with three rational points (Sage): different generality, not MCx2; the manuscript already classifies these as [MC] + [MC-TEST] (E-R19-2; GPT R26 Q98)'
+- source_round: R18
+  source_claim_id: M2DP_VERDICT
+  certificate: en_r18_m2_degree
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_m2_degree/en_r18_m2_degree_sage_pts.log
+  leg1_anchor: 'EN-R18-M2DP VERDICT: at three rational points, fibre of length 36, reduced, S3 free (degree 36 / 6): True'
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r18_m2_degree/en_r18_m2_degree_v2.log
+    leg2_anchor: 'EN-R18-M2D VERDICT: U -> Sym^2 A^1_j has degree 36 (reduced generic fibre of length 36), the diagonal S3 acts freely on it, hence U/S3 -> Sym^2 A^1_j has degree 6:  true'
+    pairing: 'r26 certificate review: mirror of M2D_VERDICT (points vs generic point, Q98)'
+    migrated_round: r26
+  unpaired_round: r27
+  unpair_reason: 'three rational points (Sage) were paired in r26 with the generic statement (Magma): different generality (E-R19-2; GPT R26 Q98)'
+- source_round: R18
+  source_claim_id: M1_INV
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M1 inverse: [A+B+C : A : C] = [w0 : w1 : w2]:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M1 coefficient map [w1 : w0-w1-w2 : w2] = [1 : -(al+be) : al be]: True ; inverse [A+B+C : A : C] = w: True'
+  pairing: 'r26 certificate review: same predicate (the inverse map [A+B+C:A:C] = w) on the Sage M1 line, which also carries the coefficient map'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1_DISC_D
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M1 (w0-w1-w2)^2 - 4 w1 w2 = D_lambda under w_i = l_i^2:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M1 (w0-w1-w2)^2 - 4 w1 w2 = D_lambda under w_i = l_i^2: True'
+  pairing: 'r26 certificate review: identical predicate'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1_OPEN
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M1 open set: w0 = 0 <=> 1 in {al,be}; w2 = 0 <=> 0 in {al,be}; w1 = 0 <=> inf in {al,be} (A = 0):  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the open-set statement (w0 = 0 iff 1 in {al,be}, w2 = 0 iff 0 in {al,be}, w1 = 0 iff inf in {al,be}) is verified in the Magma leg only; the Sage leg has no counterpart line -- stays single-leg load-bearing (candidate for a short Sage addendum)
+  reviewed_round: r26
+- source_round: R18
+  source_claim_id: M2_ISO
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M2 the map S3(w) -> S3(anharmonic) is a group isomorphism (transpositions bijective, 3-cycles determined):  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M2 VERDICT: all five permutation/anharmonic correspondences hold: True'
+  pairing: 'r26 certificate review: same content: the Sage verdict that the three transpositions and the two 3-cycles correspond to the stated anharmonic maps is what the Magma line summarises as the group isomorphism S3(w) -> S3(anharmonic) (transpositions bijective, 3-cycles determined) ; note (r26b re-read): the boolean printed by the Magma anchor line is the 3-cycle determinacy test; "group isomorphism" is the print label, not a separately computed predicate; the Sage verdict covers all five element correspondences'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M3_FACT
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M3 (j(al)-j(be))^2 = 2^16 disc prod(w_i-w_j)^2 (w0w1+w0w2+w1w2)^2/(w0w1w2)^4 under (M):  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M3 (j(al)-j(be))^2 = 2^16 disc prod(w_i-w_j)^2 (sum w_i w_j)^2 / (w0w1w2)^4 under (M): True ; j(al) j(be) = 2^16 (sum w_i^2 - sum w_i w_j)^3/(w0w1w2)^2: True'
+  pairing: 'r26 certificate review: identical identity'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M3_CONIC_GRAPH
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M3 graph be =  1/(1-t)  lies on  [ conic ]  (expected  conic ) ; exactly the expected divisor:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M3 graph be = (-1)/(a - 1) lies exactly on [''conic''] (expected conic): True'
+  pairing: 'r26 certificate review: same graph (be = 1/(1-t) = (-1)/(a-1)) lies exactly on the conic in both legs'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M3_J_CONIC
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M3 j on the conic w0w1+w0w2+w1w2=0 is non-constant:  true  ; degree of j|conic as a function of the parameter:  6'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M3 j on the conic non-constant: True ; degree in the parameter: 6'
+  pairing: 'r26 certificate review: identical predicate (non-constant, degree 6)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M3_J_LINE12
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M M3 j on the line w1=w2 (param (s,1,1)) is non-constant:  true  ; j(3,1,1)=2^17/9:  true  ; j(1,1,1)=0:  true'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS M3 j on line w1=w2 non-constant: True (j = (256*s^3 - 768*s^2 + 768*s - 256)/s ; j(9,1,1) = 2^17/9: True ; j(1,1,1) = 0: True) ; w0=w2: True ; w0=w1: True'
+  pairing: 'r26 certificate review: same predicate (j non-constant on the line w1 = w2 with the checkpoints j = 2^17/9 and j(1,1,1) = 0); the Magma parameter (3,1,1) is the lambda-point whose w-point is (9,1,1) in the Sage line'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M3_K4_DENOM
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M K4 identity: irreducible factors of all denominators of xi, a, b, al, u, A, B, m over Q(i)[l0,l1,l2,x]:  [ m1, xx + i, m0 ]'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS K4 identity: irreducible denominator factors of xi, a, b, al, u, A, B, m: [''l0'', ''l1'', ''x + i'']'
+  pairing: 'r26 certificate review: identical predicate (denominator factors l0, l1, x+i; Magma prints them as m0, m1, xx + i)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M3_K4_WALLS
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg1_anchor: 'EN-R18-M K4 identity: denominator factors dividing the wall product D (specialisation to the walls NOT automatic if nonempty):  []'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg2_anchor: 'EN-R18-MS K4 identity specialises to walls (D) (no denominator factor shares a component): True'
+  pairing: 'r26 certificate review: same predicate (no denominator factor shares a component with the wall product D; Magma prints the empty list of such factors)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_M2
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg1_anchor: 'EN-R18-MS M2 VERDICT: all five permutation/anharmonic correspondences hold: True'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg2_anchor: 'EN-R18-M M2 the map S3(w) -> S3(anharmonic) is a group isomorphism (transpositions bijective, 3-cycles determined):  true'
+  pairing: 'r26 certificate review: same content as M2_ISO (see that record)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_M3
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg1_anchor: 'EN-R18-MS M3 VERDICT six graphs: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: the Sage verdict 'six graphs' summarises six graph checks; the Magma leg verifies the same six graphs on six separate lines (17-22) with no summary line, and one of them is the Magma-leg claim M3_CONIC_GRAPH -- a single leg2 anchor would be a nearby different line (E-R23-1), so the record stays single-leg
+  reviewed_round: r26
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_FACT
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg1_anchor: 'EN-R18-MS M3 (j(al)-j(be))^2 = 2^16 disc prod(w_i-w_j)^2 (sum w_i w_j)^2 / (w0w1w2)^4 under (M): True ; j(al) j(be) = 2^16 (sum w_i^2 - sum w_i w_j)^3/(w0w1w2)^2: True'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg2_anchor: 'EN-R18-M M3 (j(al)-j(be))^2 = 2^16 disc prod(w_i-w_j)^2 (w0w1+w0w2+w1w2)^2/(w0w1w2)^4 under (M):  true'
+  pairing: 'r26 certificate review: identical identity'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_JCONIC
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg1_anchor: 'EN-R18-MS M3 j on the conic non-constant: True ; degree in the parameter: 6'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg2_anchor: 'EN-R18-M M3 j on the conic w0w1+w0w2+w1w2=0 is non-constant:  true  ; degree of j|conic as a function of the parameter:  6'
+  pairing: 'r26 certificate review: identical predicate (degree 6 in both)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_DENOM
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg1_anchor: 'EN-R18-MS K4 identity: irreducible denominator factors of xi, a, b, al, u, A, B, m: [''l0'', ''l1'', ''x + i'']'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg2_anchor: 'EN-R18-M K4 identity: irreducible factors of all denominators of xi, a, b, al, u, A, B, m over Q(i)[l0,l1,l2,x]:  [ m1, xx + i, m0 ]'
+  pairing: 'r26 certificate review: identical predicate (factor names m0, m1, xx + i = l0, l1, x + i)'
+  migrated_round: r26
+- source_round: R18
+  source_claim_id: M1M2M3_SAGE_WALLS
+  certificate: en_r18_moduli
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r18_moduli/en_r18_moduli_sage.log
+  leg1_anchor: 'EN-R18-MS K4 identity specialises to walls (D) (no denominator factor shares a component): True'
+  release_status: migrated
+  leg2_log: certificates/en_r18_moduli/en_r18_moduli_v2.log
+  leg2_anchor: 'EN-R18-M K4 identity: denominator factors dividing the wall product D (specialisation to the walls NOT automatic if nonempty):  []'
+  pairing: 'r26 certificate review: same predicate (no denominator factor shares a component with D)'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: K4ORD_S_FID
+  certificate: en_r19_k4_ordering
+  reachable: true
+  reach_rule: root-ordering certificate of Theorem K4 (E-R19-1; ledger/KUMMER_R17.md r19 addendum) -- added by hand
+  leg1_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_sage.log
+  leg1_anchor: 'FIDELITY disc q == wall product: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R19
+  source_claim_id: K4ORD_S_P1
+  certificate: en_r19_k4_ordering
+  reachable: true
+  reach_rule: root-ordering certificate of Theorem K4 (E-R19-1; ledger/KUMMER_R17.md r19 addendum) -- added by hand
+  leg1_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_sage.log
+  leg1_anchor: 'P1 plus-root matches minus-z display: True'
+  leg2_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_magma.log
+  leg2_anchor: 'P1 plus-root eq minus-z display: true'
+  leg2_source_claim_id: K4ORD_M_P1
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: K4ORD_S_N1
+  certificate: en_r19_k4_ordering
+  reachable: true
+  reach_rule: root-ordering certificate of Theorem K4 (E-R19-1; ledger/KUMMER_R17.md r19 addendum) -- added by hand
+  leg1_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_sage.log
+  leg1_anchor: 'N1 minus-root vs minus-z display (must be False): False'
+  leg2_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_magma.log
+  leg2_anchor: 'N1 minus-root eq minus-z display (expect false): false'
+  leg2_source_claim_id: K4ORD_M_N1
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: K4ORD_S_N2
+  certificate: en_r19_k4_ordering
+  reachable: true
+  reach_rule: root-ordering certificate of Theorem K4 (E-R19-1; ledger/KUMMER_R17.md r19 addendum) -- added by hand
+  leg1_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_sage.log
+  leg1_anchor: 'N2 minus-root matches plus-z display (conjugate): True'
+  release_status: migrated
+  leg2_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_magma.log
+  leg2_anchor: 'N2 minus-root eq plus-z display: true'
+  pairing: 'r26 certificate review: identical predicate (the minus-root of q_lambda equals the plus-z display, i.e. the conjugate ordering)'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: K4ORD_M_P1
+  certificate: en_r19_k4_ordering
+  reachable: true
+  reach_rule: root-ordering certificate of Theorem K4 (E-R19-1; ledger/KUMMER_R17.md r19 addendum) -- added by hand
+  leg1_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_magma.log
+  leg1_anchor: 'P1 plus-root eq minus-z display: true'
+  leg2_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_sage.log
+  leg2_anchor: 'P1 plus-root matches minus-z display: True'
+  leg2_source_claim_id: K4ORD_S_P1
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: K4ORD_M_N1
+  certificate: en_r19_k4_ordering
+  reachable: true
+  reach_rule: root-ordering certificate of Theorem K4 (E-R19-1; ledger/KUMMER_R17.md r19 addendum) -- added by hand
+  leg1_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_magma.log
+  leg1_anchor: 'N1 minus-root eq minus-z display (expect false): false'
+  leg2_log: certificates/en_r19_k4_ordering/en_r19_k4_ordering_sage.log
+  leg2_anchor: 'N1 minus-root vs minus-z display (must be False): False'
+  leg2_source_claim_id: K4ORD_S_N1
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_S_NUMFID
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg1_anchor: 'PHI2 NUMERIC FIDELITY |Phi2(j(t),j(2t))|/scale < 1e-30: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R19
+  source_claim_id: PHI2_S_K3B
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg1_anchor: 'K3(b) FIDELITY (j1-j2)^2 formula on the chart: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R19
+  source_claim_id: PHI2_S_DEG18
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg1_anchor: 'NUMERATOR total degree: 18  DENOM factors: [''w2'', ''w0'']'
+  leg2_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg2_anchor: 'NUMERATOR DEGREE: 18'
+  leg2_source_claim_id: PHI2_M_DEG18
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_S_CONIC
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg1_anchor: '  deg 2  mult 1 : -w0^2 + 16*w2'
+  release_status: migrated
+  leg2_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg2_anchor: '  deg 2  mult 1 : W0^2 - 16*W2'
+  pairing: 'r26 certificate review: same factor of the chart numerator (Sage -w0^2 + 16 w2, Magma W0^2 - 16 W2, unit -1), degree 2, multiplicity 1 in both factorisations'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: PHI2_S_NOWALL
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg1_anchor: 'KNOWN FACTOR walls disc divides numerator: False'
+  leg2_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg2_anchor: 'KNOWN walls divides: false'
+  leg2_source_claim_id: PHI2_M_NOWALL
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_ORB_S3
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_orbits.log
+  leg1_anchor: 'S3 ORBITS (indices): [[0, 1, 2], [3, 4, 5]]'
+  release_status: migrated
+  leg2_log: certificates/en_r21_phi2_absirr/en_r21_phi2_absirr_magma.log
+  leg2_anchor: 'GATE6 ALL SIX MATCHED: true'
+  pairing: 'r26 certificate review: same predicate (the six homogeneous factors are the S3-orbit of the conic C0 and the S3-orbit of the quartic Q0): the Sage line computes the two S3-orbits of indices [[0,1,2],[3,4,5]]; the Magma leg matches the six factors in primitive normal form to C0, C1, C2 (cyclic images of C0) and Q0, Q1 = Q0(w1,w0,w2), Q2 = Q0(w2,w1,w0) (en_r21_phi2_absirr.m lines 60-64), which is the same orbit structure'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: PHI2_ORB_CONIC
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_orbits.log
+  leg1_anchor: 'CONIC ORBIT is {W_i^2 = 16 W_j W_k}: True'
+  release_status: migrated
+  leg2_log: certificates/en_r21_phi2_absirr/en_r21_phi2_absirr_magma.log
+  leg2_anchor: 'CANONICAL C0 : HW0^2 - 16*HW1*HW2'
+  pairing: 'r26 certificate review: same predicate (the conic orbit is {W_i^2 = 16 W_j W_k}); the Magma leg prints the three canonical conics C0 (this line), C1 = 16 W0 W2 - W1^2, C2 = 16 W0 W1 - W2^2 (log lines 33-34) and GATE6 matches them to the factors'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: PHI2_ORB_ABSIRR
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_orbits.log
+  leg1_anchor: 'QUARTIC 5 abs-irreducible over QQbar: True'
+  release_status: migrated
+  leg2_log: certificates/en_r21_phi2_absirr/en_r21_phi2_absirr_magma.log
+  leg2_anchor: 'BODY ABSIRR Q1 : true'
+  pairing: 'r26 certificate review: identical predicate on the identical polynomial: Sage quartic 5 (orbits log line 6) equals CANONICAL Q1 (en_r21 log line 36) term by term; Sage QQbar irreducibility vs Magma IsAbsolutelyIrreducible (this is exactly the second leg the en_r21 README announces)'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: PHI2_M_ISOG1728
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg1_anchor: 'PHI2(1728,287496)=0: true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R19
+  source_claim_id: PHI2_M_DEG18
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg1_anchor: 'NUMERATOR DEGREE: 18'
+  leg2_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg2_anchor: 'NUMERATOR total degree: 18  DENOM factors: [''w2'', ''w0'']'
+  leg2_source_claim_id: PHI2_S_DEG18
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_M_NFAC
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg1_anchor: 'N FACTORS: 6'
+  release_status: migrated
+  leg2_log: certificates/en_r19_phi2/en_r19_phi2_cmp.log
+  leg2_anchor: 'FACTOR SETS EQUAL (Sage leg == Magma leg, primitive normal form): True'
+  pairing: 'r26 certificate review: the Sage leg lists its six factors (pilot log lines 9-14, no count line); the Sage comparison certificate proves the Sage factor set equals the Magma factor set in primitive normal form, which contains the count 6 -- the Sage-side count is these six lines, the equality line is the Sage-system predicate that fixes it'
+  migrated_round: r26
+- source_round: R19
+  source_claim_id: PHI2_M_NOWALL
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_magma.log
+  leg1_anchor: 'KNOWN walls divides: false'
+  leg2_log: certificates/en_r19_phi2/en_r19_phi2_pilot.log
+  leg2_anchor: 'KNOWN FACTOR walls disc divides numerator: False'
+  leg2_source_claim_id: PHI2_S_NOWALL
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R19
+  source_claim_id: PHI2_CMP_SETS
+  certificate: en_r19_phi2
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r19_phi2/en_r19_phi2_cmp.log
+  leg1_anchor: 'FACTOR SETS EQUAL (Sage leg == Magma leg, primitive normal form): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: 'cross-system comparison certificate (Sage reads both factor lists and compares primitive normal forms); by construction it has no single-system counterpart line -- the Magma-side identification of the same six factors with the canonical S3-orbit forms is GATE6 of en_r21_phi2_absirr (a different predicate: Magma set == canonical set), not paired to keep E-R23-1'
+  reviewed_round: r26
+- source_round: R20
+  source_claim_id: KS21H_M_CONIC_FID
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_magma.log
+  leg1_anchor: 'CONIC FIDELITY Phi2(j(alpha), j(beta)) = 0: true'
+  release_status: migrated
+  leg2_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+  leg2_anchor: 'CONIC FIDELITY symbolic: True'
+  leg2_source_claim_id: KS21H_M_CONIC_FID@R21
+  pairing: the same id was promoted to two legs in R21 (E-R21-2) with identical leg1 log/anchor; its leg2 fields are the migration
+- source_round: R20
+  source_claim_id: KS21H_M_Q_SQRT
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_magma.log
+  leg1_anchor: 'QUARTIC sqrt(D) exact: true'
+  release_status: migrated
+  leg2_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+  leg2_anchor: 'QUARTIC sqrt(D) exact symbolic: True'
+  leg2_source_claim_id: KS21H_M_Q_SQRT@R21
+  pairing: the same id was promoted to two legs in R21 (E-R21-2) with identical leg1 log/anchor; its leg2 fields are the migration
+- source_round: R20
+  source_claim_id: KS21H_M_Q_FID
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_magma.log
+  leg1_anchor: 'QUARTIC FIDELITY Phi2(j(alpha), j(beta)) = 0: true'
+  release_status: migrated
+  leg2_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+  leg2_anchor: 'QUARTIC FIDELITY symbolic: True'
+  leg2_source_claim_id: KS21H_M_Q_FID@R21
+  pairing: the same id was promoted to two legs in R21 (E-R21-2) with identical leg1 log/anchor; its leg2 fields are the migration
+- source_round: R20
+  source_claim_id: KS21H_M_CONIC_KS
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_magma.log
+  leg1_anchor: 'EN-R20-KS21H  conic w0^2=16w1w2 : (I) identity:  true  ; NEGCTRL (expect false):  false  ; (II) fibre degree 1:  true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R20
+  source_claim_id: KS21H_M_Q_KS
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_magma.log
+  leg1_anchor: 'EN-R20-KS21H  quartic Q0 : (I) identity:  true  ; NEGCTRL (expect false):  false  ; (II) fibre degree 1:  true'
+  release_status: MCx2-legacy-schema
+  unpaired_from:
+    leg2_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+    leg2_anchor: 'EN-R20-KS21HS quartic Q0: (I) identity: True ; NEGCTRL (expect False): False ; (II) three m-points: fibre dim 0, length 1, recovers the point: True'
+    pairing: 'r26 certificate review: (I) identical predicate on the quartic H2 representative Q0 (KS 2.1 identity, same planted sign control failing); (II) Magma proves fibre degree 1 at the generic point, Sage verifies length-1 fibres at three m-points -- the second leg of (II) is at points (same disclosure as en_r18_ks21_divisors / KS21_DEG, Q98)'
+    migrated_round: r26
+  unpaired_round: r27
+  unpair_reason: 'compound line: (I) symbolic identity + (II) generic degree 1 (Magma) was paired with (I) identity + (II) three m-points (Sage); different generality in (II), partial-line pairing not done (GPT R26 Q98, E-R27-7)'
+- source_round: R20
+  source_claim_id: KS21H_S_CONIC
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+  leg1_anchor: 'EN-R20-KS21HS conic w0^2=16w1w2: (I) identity: True ; NEGCTRL (expect False): False ; (II) three m-points: fibre dim 0, length 1, recovers the point: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R20
+  source_claim_id: KS21H_S_QUARTIC
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+  leg1_anchor: 'EN-R20-KS21HS quartic Q0: (I) identity: True ; NEGCTRL (expect False): False ; (II) three m-points: fibre dim 0, length 1, recovers the point: True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R20
+  source_claim_id: KS21H_S_QSQRT
+  certificate: en_r20_ks21_hecke
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_sage.log
+  leg1_anchor: 'QUARTIC sqrt(D) exact symbolic: True'
+  release_status: migrated
+  leg2_log: certificates/en_r20_ks21_hecke/en_r20_ks21_hecke_magma.log
+  leg2_anchor: 'QUARTIC sqrt(D) exact: true'
+  pairing: 'r26 certificate review: identical predicate (the square root of the discriminant D on the quartic representative is exact in the working field, no floating point)'
+  migrated_round: r26
+- source_round: R20
+  source_claim_id: PHI2P_M_DB
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE1 DB EQ: true'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: provenance of the hard-coded Phi_2 by equality with Magma's ClassicalModularPolynomial database; the Sage leg has no modular-polynomial database on this node (GATE8 kohel DB absent, logged) and certifies the same constant by an independent route (GATE5 q-expansion vanishing to O(q^40), PHI2P_S_QEXP) -- different predicates, not paired; together they are two independent provenance routes for one constant (for the letter, Q96)
+  reviewed_round: r26
+- source_round: R20
+  source_claim_id: PHI2P_M_SYM
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE2 SYMMETRY: true'
+  release_status: migrated
+  leg2_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg2_anchor: 'GATE2 SYMMETRY: True'
+  leg2_source_claim_id: PHI2P_M_SYM@R21
+  pairing: the same id was promoted to two legs in R21 (E-R21-2) with identical leg1 log/anchor; its leg2 fields are the migration
+- source_round: R20
+  source_claim_id: PHI2P_M_PAIR1
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE3c Phi2(1728, derived) eq 0: true'
+  leg2_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg2_anchor: 'GATE6e Phi2(1728, t) = 0 for all derived t: True'
+  leg2_source_claim_id: PHI2P_S_PAIR1
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_M_PAIR2
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE3f Phi2(0, derived) eq 0: true'
+  leg2_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg2_anchor: 'GATE6f Phi2(0, t) = 0 for all derived t: True'
+  leg2_source_claim_id: PHI2P_S_PAIR2
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_M_MUT_DB
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE4b mut1 DB eq (expected false): false'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R20
+  source_claim_id: PHI2P_M_MUT_VAN
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE4c mut1 vanishing (expected false): false'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R20
+  source_claim_id: PHI2P_M_MUT_SYM
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg1_anchor: 'GATE4d mut2 symmetry (expected false): false'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+- source_round: R20
+  source_claim_id: PHI2P_S_QEXP
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg1_anchor: 'GATE5 Phi2(j(q), j(q^2)) vanishes to O(q^40): True'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate
+  single_leg_reason: q-expansion provenance of the hard-coded Phi_2 (Phi_2(j(q), j(q^2)) = O(q^40)); the Magma leg has no q-expansion test and certifies the constant by the database equality (PHI2P_M_DB) -- different predicates, not paired (Q96)
+  reviewed_round: r26
+- source_round: R20
+  source_claim_id: PHI2P_S_PAIR1
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg1_anchor: 'GATE6e Phi2(1728, t) = 0 for all derived t: True'
+  leg2_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg2_anchor: 'GATE3c Phi2(1728, derived) eq 0: true'
+  leg2_source_claim_id: PHI2P_M_PAIR1
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_S_PAIR2
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg1_anchor: 'GATE6f Phi2(0, t) = 0 for all derived t: True'
+  leg2_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_magma.log
+  leg2_anchor: 'GATE3f Phi2(0, derived) eq 0: true'
+  leg2_source_claim_id: PHI2P_M_PAIR2
+  pairing: counterpart claim in the same certificate, other system (id pattern or statement match); both anchors verified in the logs
+  release_status: migrated
+- source_round: R20
+  source_claim_id: PHI2P_S_MUT
+  certificate: en_r20_phi2_prov
+  reachable: true
+  reach_rule: cited in core/tex or core/*.md
+  leg1_log: certificates/en_r20_phi2_prov/en_r20_phi2_prov_sage.log
+  leg1_anchor: 'GATE7 mutated series vanishing (expected False): False'
+  release_status: MCx2-legacy-schema
+  pending: second leg is named in the statement prose only; log line to be identified by reading the other-system log of the certificate

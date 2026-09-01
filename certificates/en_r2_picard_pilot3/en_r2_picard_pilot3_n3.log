@@ -1,0 +1,13 @@
+Magma V2.29-7     Tue Aug 25 2026 15:43:01 on A9Mega   [Seed = 1605909408]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r2_picard_pilot3_n3.m"
+EN-R2-PIL START weight (1,3,7)
+EN-R2-PIL q= 4913  N_q = 24214452  good: 4908  bad deg-1: 6
+EN-R2-PIL q= 4913  both I8 split: true
+EN-R2-PIL p=17 degree-5 part trace of Frob^3 = -6639
+EN-R2-PIL p=17 e= 1  predicted Frob^3 trace of degree-5 part = -6639  observed = -6639  match: true
+EN-R2-PIL p=17 e= -1  predicted Frob^3 trace of degree-5 part = -3171  observed = -6639  match: false
+EN-R2 PICARD PILOT3 N3 DONE
+
+Total time: 0.630 seconds, Total memory usage: 32.09MB

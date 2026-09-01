@@ -1,0 +1,8 @@
+EN-R17-KS21 (I) identity Y^2 == X^3 + A X^2 + B X in k(x1,x2,t) with t^2 = f2/f1: True
+EN-R17-KS21 (I) NEGCTRL middle sign of A flipped, identity holds (expect False): False
+EN-R17-KS21 (II) lambda = (3/7, -5/11), point (x1,x2) = (2/3, 9/5): saturated fibre dim 0, length 1, Groebner basis [a1 - 2/3, a2 - 9/5, tt + (-s)], recovers the point: True
+EN-R17-KS21 (II) lambda = (-4/9, 13/5), point (x1,x2) = (7/2, -3/4): saturated fibre dim 0, length 1, Groebner basis [a1 - 7/2, a2 + 3/4, tt + (-s)], recovers the point: True
+EN-R17-KS21 (II) lambda = (11/3, 2/7), point (x1,x2) = (-5/6, 8/3): saturated fibre dim 0, length 1, Groebner basis [a1 + 5/6, a2 - 8/3, tt + (-s)], recovers the point: True
+EN-R17-KS21 (II) VERDICT: all three fibres have dimension 0 and length 1 and recover the point (k(u,X,Y) = k(x1,x2,t), degree 1): True
+EN-R17-KS21 OVERALL: True
+EN-R17-KS21 DONE

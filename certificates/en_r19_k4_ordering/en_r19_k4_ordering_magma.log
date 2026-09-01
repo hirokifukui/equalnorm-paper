@@ -1,0 +1,11 @@
+Magma V2.29-7     Fri Aug 28 2026 12:52:41 on A9Mega   [Seed = 267671757]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "jobs/en_r19_k4ord.m"
+FIDELITY disc: true
+P1 plus-root eq minus-z display: true
+N1 minus-root eq minus-z display (expect false): false
+N2 minus-root eq plus-z display: true
+EN-R19-K4ORD MAGMA DONE
+
+Total time: 0.000 seconds, Total memory usage: 32.09MB

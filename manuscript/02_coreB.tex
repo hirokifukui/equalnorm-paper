@@ -1,0 +1,95 @@
+\section{Degree-eight multiquadratic reconstruction (Core B)}\label{sec:coreB}
+% Source: core/CORE_B.md draft 3 (statement FROZEN-r142 minus the exceptional-locus sentence; r4: Lemma B5, E-R4-1, KB-8). r5d: proof transcribed (GPT R4 items 54-57).
+Let $f_0=x_0^2+1$, $f_1=x_1^2+1$, $f_2=2Q(Q-Z)$ in $K$, and $x_2:=(-Q+Z)/(2P)$ on $P\ne0$. Let $M_\lambda^o$ be the nondegenerate open of the weighted
+rigidity surface $\sum_i\lambda_ix_i/(1+x_i^2)=0$ in the Cayley coordinates $c_i$ ($x_i=(c_i-c_i^{-1})/2$).
+\begin{definition}[The open sets $U_\lambda^{\rm off}$, $U_\lambda^{\rm wall}$, $U_\lambda$]\label{def:U}
+Let $E_\lambda\subset\widetilde X_\lambda$ be the union of the strict transforms of $\{P=0\}$, $\{Q=0\}$, $\{D_+=0\}$, $\{D_-=0\}$, $\{x_i\in\{0,\infty,\pm i\}\}$ ($i=0,1$) and of the
+exceptional curves over the four tacnodes. Off the walls put $U_\lambda^{\rm off}:=\widetilde X_\lambda\setminus E_\lambda$. On a wall put
+$U_\lambda^{\rm wall}:=\widetilde X_\lambda\setminus(E_\lambda\cup E'_\lambda)$, where $E'_\lambda$ is the union of the exceptional curve over the node of $D_+$ and the exceptional curve over the node of $D_-$
+(one $A_1$ point of $X_\lambda$ over each node, Theorem~\ref{thm:A}(2); the two curves over each node live on the bidouble cover $\widetilde Y_\lambda$, Theorem~\ref{thm:C}(b), and are identified by $\delta$). $U_\lambda$ denotes $U_\lambda^{\rm off}$ or $U_\lambda^{\rm wall}$ according to $\lambda$; in both cases it is the complement in $\widetilde X_\lambda$
+of the strict transforms listed and of all exceptional curves. The \emph{escape locus} is $\{x_2=\pm1\}$.
+\end{definition}
+\begin{theorem}[Theorem B]\label{thm:B}
+For every $\lambda\in(\Q^\times)^3$: (1) $f_0,f_1,f_2$ are $\F_2$-independent in $K^\times/K^{\times2}$, so $K(\sqrt{f_0},\sqrt{f_1},\sqrt{f_2})/K$ has degree $8$;
+(2) the maps $\Phi_\lambda,\Psi_\lambda$ of \eqref{eq:PhiPsi} are mutually inverse $\Q$-birational maps between the normalisation $\widetilde U_\lambda$ of the
+$(\Z/2)^3$-cover of $U_\lambda$ and $M_\lambda^o$; (3) $M_\lambda^o(\Q)\ne\varnothing$ iff some $p\in U_\lambda(\Q)$ has $f_0(p),f_1(p),f_2(p)$ all rational squares.
+\end{theorem}
+\begin{lemma}[B1: square classes and reciprocity]\label{lem:B1}
+$\Delta_\lambda\notin F_0^{\times2}$, so $[K:F_0]=2$ and $w=p+qZ$ has $w^2\in F_0$ iff $pq=0$. (1) For $a\in F_0^\times$: $a\in K^{\times2}$ iff $a$ or $a\Delta_\lambda$ lies in $F_0^{\times2}$.
+(2) For $m\in F_0^\times$: $m(Q-Z)\in K^{\times2}$ iff $mD_+/2$ or $mD_-/2$ lies in $F_0^{\times2}$.
+\end{lemma}
+\begin{proof}
+$\Delta_\lambda=D_+D_-$ is not a square in $F_0$ because $D_\pm$ are distinct irreducibles (Theorem~\ref{thm:A}). (1) is Kummer theory for the quadratic extension $K/F_0$.
+(2) $\Leftarrow$: if $mD_+/2=p^2$ put $q=-m/(2p)$; then $q^2\Delta_\lambda=mD_-/2$, $p^2+q^2\Delta_\lambda=m(D_++D_-)/2=mQ$ and $2pq=-m$, so $(p+qZ)^2=m(Q-Z)$.
+$\Rightarrow$: from $m(Q-Z)=(p+qZ)^2$ we get $mQ=p^2+q^2\Delta_\lambda$ and $-m=2pq$ with $q\ne0$; eliminating $p$ gives $4\Delta_\lambda(q^2)^2-4mQq^2+m^2=0$ with discriminant
+$16m^2(Q^2-\Delta_\lambda)=(8mP)^2$, so $q^2=m/(2D_\mp)$ and $p^2=mD_\mp/2\in F_0^{\times2}$.
+\end{proof}
+\begin{lemma}[B2: six primes]\label{lem:B2}
+In the UFD $\Q(i)(\lambda)[x_0,x_1]$ (or $\Q(i)[x_0,x_1]$ for a fixed fibre) the elements $x_0\mp i$, $x_1\mp i$, $D_+$, $D_-$ are prime and pairwise non-associate, and no linear one divides $D_\pm$.
+\end{lemma}
+\begin{proof}
+The linear elements are prime of degree $1$; $D_\pm$ are prime by Theorem~\ref{thm:A}(1). If $Q+2P=c(Q-2P)$ with a constant $c$ then $(1-c)Q+2(1+c)P=0$; $Q$ and $P$ have disjoint monomial
+supports in $x_0,x_1$ ($Q\in\operatorname{span}\{1,x_0^2,x_1^2,x_0^2x_1^2\}$, $P\in\operatorname{span}\{x_0,x_0x_1^2,x_1,x_1x_0^2\}$), so they are linearly independent, forcing $c=1$ and $c=-1$, a contradiction.
+No linear prime divides $D_\pm$ because $D_\pm(\pm i,x_1)=\pm2\lambda_0i(1+x_1^2)\ne0$ and $D_\pm(x_0,\pm i)=\pm2\lambda_1i(1+x_0^2)\ne0$ as polynomials. \devtag{[MC en\_r3\_contact\_identity]}
+\end{proof}
+\begin{lemma}[B3: valuations]\label{lem:B3}
+$v_{x_0\mp i}(f_0)=1$, $v_{x_1\mp i}(f_1)=1$, $v_{D_\pm}(\Delta_\lambda)=1$, $v(\Delta_\lambda)=0$ at each linear prime, and $Q=\lambda_2f_0f_1$ has valuation $0$ at $D_+$ and at $D_-$.
+\end{lemma}
+\begin{proof}
+Immediate from \cref{lem:B2}: $D_\pm\nmid Q$ since no linear prime divides $D_\pm$ and $Q$ is a product of linear primes and $\lambda_2$.
+\end{proof}
+\noindent\textbf{Valuation table.} Each of the seven nonempty subproducts of $\{f_0,f_1,f_2\}$ has odd valuation at one of the six primes, for both candidates of \cref{lem:B1}:
+\begin{center}\footnotesize\begin{tabular}{llll}
+subproduct & $F_0$-square test (\cref{lem:B1}) & prime with odd valuation & valuation\\\hline
+$f_0$ & $f_0$ and $f_0\Delta_\lambda$ & $x_0-i$ & $1$\\
+$f_1$ & $f_1$ and $f_1\Delta_\lambda$ & $x_1-i$ & $1$\\
+$f_0f_1$ & $f_0f_1$ and $f_0f_1\Delta_\lambda$ & $x_0-i$ & $1$\\
+$f_2=2Q(Q-Z)$ & $QD_+$ or $QD_-$ ($m=2Q$) & $D_+$ (resp.\ $D_-$) & $1$\\
+$f_0f_2$ & $Qf_0D_+$ or $Qf_0D_-$ & $D_+$ (resp.\ $D_-$) & $1$\\
+$f_1f_2$ & $Qf_1D_+$ or $Qf_1D_-$ & $D_+$ (resp.\ $D_-$) & $1$\\
+$f_0f_1f_2$ & $Qf_0f_1D_+$ or $Qf_0f_1D_-$ & $D_+$ (resp.\ $D_-$) & $1$
+\end{tabular}\end{center}
+For the three $F_0$-subproducts both candidates $a$, $a\Delta_\lambda$ share the displayed odd valuation ($v(\Delta_\lambda)=0$ at the linear primes); for the four $f_2$-subproducts the candidate with $D_+$
+has odd valuation at $D_+$ and the one with $D_-$ at $D_-$ (\cref{lem:B3}). Hence no subproduct is a square in $K$, the $\F_2$-rank of $\langle f_0,f_1,f_2\rangle$ is $3$ and
+$[K(\sqrt{f_0},\sqrt{f_1},\sqrt{f_2}):K]=8$: this is (1), for every $\lambda\in(\Q^\times)^3$.
+\begin{lemma}[B4: conic and bridge]\label{lem:B4}
+In $K$: $Px_2^2+Qx_2+P=0$ and $(2P)^2(x_2^2+1)=2Q(Q-Z)$.
+\end{lemma}
+\begin{proof}
+Substitute $x_2=(-Q+Z)/(2P)$, clear $4P^2$ and use $Z^2=Q^2-4P^2$. \devtag{[Lean EqualNorm.quart\_coeffs for the coefficient identity]}
+\end{proof}
+\noindent\textbf{The maps.} $\widetilde U_\lambda$ consists of tuples $(x_0,x_1,Z;y_0,y_1,Y_2)$ with $y_i^2=x_i^2+1$ ($i=0,1$), $Y_2^2=2Q(Q-Z)$; put $y_2:=Y_2/(2P)$. Define
+\begin{gather}\label{eq:PhiPsi}
+\Phi_\lambda\colon c_i=x_i+y_i\ (i=0,1),\ c_2=x_2+y_2;\\
+\Psi_\lambda\colon x_i=\tfrac{c_i-c_i^{-1}}2,\ y_i=\tfrac{c_i+c_i^{-1}}2,\ Z=2Px_2+Q,\ Y_2=P(c_2+c_2^{-1}).\notag
+\end{gather}
+All coordinates are $\Q$-rational in $\lambda$.
+\begin{lemma}[Composition identities]\label{lem:Bcomp}
+$\Psi_\lambda\circ\Phi_\lambda=\mathrm{id}$ and $\Phi_\lambda\circ\Psi_\lambda=\mathrm{id}$ where defined.
+\end{lemma}
+\begin{proof}
+By \cref{lem:B4}, $y_2^2=x_2^2+1$, so in every slot $y_i^2-x_i^2=1$, $c_i=x_i+y_i$ has inverse $y_i-x_i$, and $(c_i-c_i^{-1})/2=x_i$, $(c_i+c_i^{-1})/2=y_i$. Thus $\Psi_\lambda\circ\Phi_\lambda$ returns
+$x_0,x_1,y_0,y_1,x_2,y_2$, and the derived coordinates agree: $2Px_2+Q=2P(-Q+Z)/(2P)+Q=Z$ and $2Py_2=Y_2$. Conversely $x_i+y_i=c_i$ for $i=0,1$ and
+$x_2+y_2=x_2+P(c_2+c_2^{-1})/(2P)=(c_2-c_2^{-1})/2+(c_2+c_2^{-1})/2=c_2$.
+\end{proof}
+\begin{lemma}[B5: wall nodes lie on the escape locus]\label{lem:B5}
+On a wall $\lambda_0\pm\lambda_1=\pm\lambda_2$ the curves $D_+$ and $D_-$ each have exactly one node, at a point of type $(x_0,x_1)=(\pm1,\pm1)$, real and rational, and $\widetilde X_\lambda$ has one
+exceptional $(-2)$-curve over each ($A_1$ points, Theorem~\ref{thm:A}(2)). At such a node $Z=0$ and $Q=\mp2P$, so $x_2=(-Q+Z)/(2P)=\pm1$ \devtag{[MC en\_r4\_wall\_node\_x2, all four walls, both signs; en\_r2\_coreC\_premises P3]}:
+the node lies on the escape locus, where $c_2=x_2+y_2$ with $y_2^2=x_2^2+1=2$ satisfies $c_2^2\mp2c_2-1=0$, irreducible over $\Q$ with roots $\pm1\pm\sqrt2$. Hence no point of $M_\lambda^o(\Q)$ maps to a wall node.
+\end{lemma}
+\begin{proof}[Proof of Theorem B]
+(1) is the valuation table. (2) is \cref{lem:Bcomp}. (3), forward: for $(c_0,c_1,c_2)\in M_\lambda^o(\Q)$ the $x_i,y_i$ are rational with $f_0,f_1$ squares; the relation
+$\sum\lambda_ix_i/(1+x_i^2)=0$ is $Px_2^2+Qx_2+P=0$, so $x_2$ is the root $(-Q+Z)/(2P)$ for a rational $Z$ with $Z^2=\Delta_\lambda$, giving $p=(x_0,x_1,Z)\in X_\lambda(\Q)$ with
+$f_2(p)=(2P)^2(x_2^2+1)=(2Py_2)^2$ a rational square. The excluded loci are avoided: $\{P=0\}$ would force $Qx_2=0$, i.e.\ $x_2=0$ (if $Q\ne0$), which is the degeneracy divisor
+($\operatorname{Im}(c_2^2)=-2x_2/(1+x_2^2)=0$); $\{Q=0\}$ forces $x_0$ or $x_1=\pm i$; $\{x_i\in\{0,\infty,\pm i\}\}$ is the pullback of the nondegeneracy divisor; a point with $Z=0$
+($D_\pm=0$) either lies in the degeneracy divisor or has $x_2=\pm1$ (from $Px_2^2+Qx_2+P=0$ with $Q=\pm2P$), i.e.\ lies on the escape locus, which is rational-point-free for every $\lambda$
+(the computation does not involve $\lambda$). The exceptional curves of $\widetilde X_\lambda$ lie over the four tacnodes $(\pm i,\pm i)$, which are non-real, and, on a wall, over the two nodes,
+which lie on the escape locus by \cref{lem:B5}; so no rational source point maps under an exceptional curve. Hence $p\in U_\lambda(\Q)$ with $f_0(p),f_1(p),f_2(p)$ squares.
+Reverse: for $p\in U_\lambda(\Q)$ with $f_i(p)=y_i^2$: $P\ne0$, so $x_2=(-Q+Z)/(2P)\in\Q$ satisfies the conic; $f_2=(2P)^2(x_2^2+1)$ is a function on $U_\lambda$, so $x_2^2+1=y_2^2$ with
+$y_2=Y_2/(2P)$ rational; then $c_i=x_i+y_i\in\Q^\times$ ($y_i\ne\pm x_i$ since $y_i^2-x_i^2=1$) and $(c_0,c_1,c_2)$ satisfies the weighted relation and is nondegenerate because $p$ avoids the
+excluded loci. Hence $M_\lambda^o(\Q)\ne\varnothing$. Every step uses only $\lambda_0\lambda_1\lambda_2\ne0$.
+\end{proof}
+\begin{remark}[Source fidelity]\label{rem:fidelity}
+Theorem~\ref{thm:B} at $\lambda=(1,1,1)$ is Main Theorem II of the archived manuscript (\cref{cor:sym}); the sets $U_\lambda$, $M_\lambda^o$ and the functions $f_i$ specialise to those of the
+archived statement, with $A=P$, $B=Q$. A token-fidelity gate of the submission package checks the presence of eleven load-bearing terms in both statements (the script \texttt{source\_fidelity\_check.py} of the deposited artifact, with its token list); it is not a proof of line-by-line equivalence and is not part of the proof.
+\end{remark}

@@ -1,0 +1,170 @@
+note: 'PROOF_COVERAGE_MANIFEST -- r25 (r24: GPT R23 Q86; r25: GPT R24 Q89 / P1 items 11-14 -- the four leaf-human lemmas C-norm, D2-crep, D2-ord, D-sat-Triv now have ordinary proof environments and are covered automatically). Every theorem-like environment of core/tex/0[0-6]_*.tex that is not immediately followed by a proof environment, classified. The 29 environments followed by a proof are covered by tools/proof_coverage_gate.py automatically and are not listed. Classes: summary (proved by a deferred proof or by the lemmas that follow), immediate (justified by a visible sentence of the statement), leaf-human / leaf-machine / leaf-external (load-bearing leaf: needs a submission-visible proof or proofarchitecture environment). Justification values checked by the gate: deferred_proof (proof_marker must exist visibly), inline_proof / immediate (marker must be in the visible statement), architecture (a proof or proofarchitecture environment must follow visibly). Dossier: ledger/PROOF_DOSSIER_R20.md and certificates/<name>/README.md (version-specific references are fixed in 便3, item 14).'
+round: r25
+counts:
+  theorem_like_total: 55
+  with_direct_proof: 33
+  listed_here: 22
+  summary: 4
+  immediate: 4
+  leaf: 14
+environments:
+- label: thm:A
+  env: theorem
+  file: 01_coreA.tex
+  class: summary
+  justification: deferred_proof
+  proof_marker: '[Proof of Theorem A]'
+  follows_from: lem:A1..lem:A8
+- label: lem:A3
+  env: lemma
+  file: 01_coreA.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: lem:A4 (reducedness), Theorem A(2), lem:A6
+  certificates: en_r2_coreC_premises P2, P3 (all charts) [MC]; Sage en_r2_sage_leg2 [MCx2]
+- label: lem:A5
+  env: lemma
+  file: 01_coreA.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: 03_coreC (tacnode charts), Theorem A(3)
+  certificates: en_r2_coreC_premises P1, en_r2_coreC_charts C1/C2 [MC]
+- label: thm:B
+  env: theorem
+  file: 02_coreB.tex
+  class: summary
+  justification: deferred_proof
+  proof_marker: '[Proof of Theorem B]'
+  follows_from: lem:B1..lem:B5
+- label: thm:C
+  env: theorem
+  file: 03_coreC.tex
+  class: summary
+  justification: deferred_proof
+  proof_marker: '[Proof of (a) and (a$''$)]'
+  follows_from: three deferred proofs (a)(a'), (b), (c)+cor:Cres
+- label: lem:Cfix
+  env: lemma
+  file: 03_coreC.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: Theorem C(c), lem:Cnorm
+  certificates: en_r2_coreC_premises P1 [MC]
+- label: thm:D1
+  env: theorem
+  file: 04_coreD.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: thm:D2rho, thm:D2CS, prop:Dsat0, 05_applications
+  certificates: Lean EqualNorm.discriminant_factorisation; en_r2_symbolic_kodaira, en_r2_pair_Z4, en_r3_pair_torsion, en_r28_pair_torsion_labeled (r28 self-labelled per-component lines, GPT R27 Q100) [MCx2]; full statement core/CORE_D1_symbolic_kodaira.md
+- label: lem:D1transport
+  env: lemma
+  file: 04_coreD.tex
+  class: immediate
+  justification: immediate
+  marker: invariant under
+  immediate_from: symmetry of P,Q and of M^o under index permutation (stated)
+- label: thm:D2CS
+  env: theorem
+  file: 04_coreD.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: thm:D2rho(i), prop:Dsat0
+  certificates: (i) Lean EqualNorm.contact_identity + en_r3_contact_identity; (iv) en_r4_shioda_exact [MCx2]
+- label: lem:D2Sh
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: thm:D2CS(iv)
+  certificates: en_r4_shioda_exact (Magma + Sage) [MCx2]
+- label: thm:D2rho
+  env: theorem
+  file: 04_coreD.tex
+  class: summary
+  justification: inline_proof
+  marker: 'Proof:'
+  follows_from: (i) Theorem D1 + thm:D2CS + Shioda-Tate; (ii) lem:D2GR/D2KN/D2crep + van Luijk; (iii) lem:D2spec + lem:D2scale
+- label: lem:D2KN
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-external
+  justification: architecture
+  used_by: thm:D2rho(ii)
+  external: van Luijk vL04 Thm 3.6; lem:min
+- label: lem:D2GR
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: thm:D2rho(ii), lem:D2glue, lem:Dsatsq
+  certificates: en_r5_gr_resolution [MCx2], en_r6_gr_transition [MCx2], en_r6_gr_excdiv [MC], en_r4_p13_good_reduction
+- label: lem:D2glue
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-external
+  justification: architecture
+  used_by: thm:D2rho(ii), lem:Dsatsq
+  external: Stacks 31.33.x/31.34.x/29.7.x/26.21.x
+  certificates: (H1) en_r6_gr_transition, en_r6_ws_transition [MCx2]; (H2) en_r7_nonc [MCx2]; (H3) lem:D2ord
+- label: lem:D2scale
+  env: lemma
+  file: 04_coreD.tex
+  class: immediate
+  justification: immediate
+  marker: homogeneous of degree
+  immediate_from: homogeneity of I,J (stated); Maulik-Poonen Prop 3.1
+  certificates: en_r5_ws_scaling [MC]
+- label: lem:D2GR2
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-external
+  justification: architecture
+  used_by: lem:D2GR, thm:D2rho(ii)
+  external: Stacks 01V5, 01V9
+- label: lem:D2spec
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-external
+  justification: architecture
+  used_by: thm:D2rho(iii), lem:DsatTriv(b)
+  external: Stacks 29.43.1; SS10 Thm 11.5
+  certificates: census over Q(i)(u) and Q(i) [MCx2]
+- label: prop:Dsat0
+  env: proposition
+  file: 04_coreD.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: thm:Dsat, thm:NST
+  external: SS10 Cor 7.5
+  certificates: en_r4_shioda_exact [MCx2]; en_r11_sat_quartic [MCx2]; en_r14_lattice_forms [MCx2]
+- label: lem:Dsatsq
+  env: lemma
+  file: 04_coreD.tex
+  class: leaf-external
+  justification: architecture
+  used_by: thm:Dsat, lem:DsatTriv
+  external: MP12 Prop 3.6(a); Fulton Ch.10
+- label: prop:K3
+  env: proposition
+  file: 04_coreD.tex
+  class: leaf-machine
+  justification: architecture
+  used_by: thm:K4 remark, thm:M3
+  certificates: en_r17_p6_jsym [MCx2]
+- label: thm:K2
+  env: corollary
+  file: 04_coreD.tex
+  class: immediate
+  justification: immediate
+  marker: Immediate from \cref{thm:K4}
+  immediate_from: thm:K4(a)(b) at the two fibres + lem:K2isog
+  certificates: en_r17_p5_stage2_v2 [MCx2], en_r17_f2511_isog [MCx2]
+  note: statement bytes unchanged (FREEZE CANDIDATE r18); the visible "Immediate from" sentence follows the environment
+- label: cor:sym
+  env: corollary
+  file: 05_applications.tex
+  class: immediate
+  justification: immediate
+  marker: specialises
+  immediate_from: thm:B at lambda=(1,1,1)

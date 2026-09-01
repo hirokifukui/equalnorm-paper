@@ -1,0 +1,12 @@
+bac8a38b5b97c4159ceab6928b563759  en_r5_ws_curve_v3.m
+5e63f8297969394f1e835ef7c334c7fa  en_r5_ws_weight2_v5.m
+08e5b8881baaee38a3cec11f52aec977  en_r5_ws_compare.log
+a17122584e0fd27d0df32c0b91cbeb40  en_r5_ws_curve_sage.log
+f6279726d8e6f25f72dcfa5d3d3388fa  en_r5_ws_curve_v3.log
+fbb996ddf6e6a2267d1e73f1a7386af9  en_r5_ws_scaling.log
+b427c4035b064eef6938aece42a7e807  en_r5_ws_weight2_sage.log
+939b2d4ac6753a7ed133bc6068b4f5b3  en_r5_ws_weight2_v5.log
+7e63858650d50ca245ba0857e3ce9c8d  en_r5_ws_curve_sage.sage
+14864bf4bf6f67439c6345ec8cb984fd  en_r5_ws_scaling.sage
+f5e9241a264d9778b3812fdc8dab7075  en_r5_ws_weight2_sage.sage
+cb66ff84095b6a5368ac80961faaeeaf  README.md

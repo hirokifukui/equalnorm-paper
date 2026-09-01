@@ -1,0 +1,7 @@
+ca086bf678b2f7807389ea4c6f5e5102  en_r5_f13_heights.m
+f18e420846d01313d169a726e6d620dd  en_r5_f13_counts_sage.log
+c6bd63dd9f3b5041ef6af2dd88c31e4e  en_r5_f13_heights.log
+0bb6e639f99b378cca2ac1e0e5c4d9f9  en_r5_f13_shioda_sage.log
+8ce03d6088e2cf141f90f2cff812594e  en_r5_f13_counts_sage.sage
+a912cf00acf46cc0d9a990cd339fe7b1  en_r5_f13_shioda_sage.sage
+7900c476a8ab5ca9ce532647891d9595  README.md
