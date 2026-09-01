@@ -10,7 +10,7 @@ authors:
 version: "v1.0.0-submission"
 # r29 (E-R29-4, GPT R28 §6.1): the version is the tag of the submission release, not the review round; the round is recorded in
 # STATUS.yaml / ZENODO_MANIFEST.md and the artifact identity is the zip SHA-256 in STATUS.yaml.
-doi: "10.5281/zenodo.NNNNNNN"
+doi: "10.5281/zenodo.22220235"
 # No `license` field on purpose (r27): the CFF 1.2.0 schema reads a list of licences as alternatives (either one), which would
 # not express the per-path split of this artifact -- code (checkers, scripts, Lean sources) MIT, prose (manuscript, dossier,
 # blueprint, Markdown documents) CC BY 4.0. The split is declared in LICENSES/README.md and in the Zenodo record description.
