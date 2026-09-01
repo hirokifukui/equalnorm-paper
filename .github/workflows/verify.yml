@@ -1,6 +1,6 @@
 # .github/workflows/verify.yml -- clean-checkout replay of reproduce/fast_verify.sh with the Lean kernel step executed.
 # This file is the only non-artifact file in the repository: the tracked tree otherwise equals the clean artifact zip
-# (release/equalnorm_clean_artifact_<tag>.zip, sha256 in STATUS.yaml / ZENODO_MANIFEST.md); MANIFEST.sha256 lists the
+# (release/equalnorm_clean_artifact_<tag>.zip; its SHA-256 is recorded in the GitHub release notes and the Zenodo record); MANIFEST.sha256 lists the
 # artifact files only. Modelled on weber_general_n/.github/workflows/verify.yml (lean job), reduced to the one job this
 # artifact needs: anchor check + certificate check + MANIFEST + Lean kernel (10 #print axioms lines, expected [propext, Quot.sound]).
 # Pins: actions/checkout v7.0.1 and actions/upload-artifact v7.0.1 by commit SHA (the pins that ran on weber_general_n);
