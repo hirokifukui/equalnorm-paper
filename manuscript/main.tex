@@ -1,9 +1,12 @@
+% papers/tlms build (2026-09-11): journal-specific build for Transactions of the LMS. Source = core/tex at r31c (submitted PDF sha256 6a3c1e2f, Zenodo preprint 10.5281/zenodo.22223652, frozen).
+% Differences from r31c: amsart class (forced); LMS Ethical Policy 2.5.2 software sentence (Magma/Sage/Lean, Python checkers) in the AI declaration; new 'Funding and competing interests' section; Software DOI -> v1.0.2-tlms-submission (10.5281/zenodo.22699923); 01_coreA Certificates line: 'Sage r96_g1walls (...; research record)' reworded as a non-load-bearing control. Mathematics unchanged.
 % main.tex -- integrated Core manuscript (r7, 2026-08-26). Statements and proofs are transcribed from the markdown drafts core/*.md (source of truth; each
 % section header names its source); the statement fingerprints of markdown and TeX are recorded in ledger/STATEMENT_FINGERPRINTS.yaml (E-R7-8: the r4 header
 % "STATEMENT LEVEL ONLY" was stale since r5d).
 % One-way dependency law: no proof in Sections 2-6 refers to an appendix (tools/dependency_gate.py scans this directory).
 % Document class: default = alggeom (Algebraic Geometry, class 2025/12/05, source_refs/alggeom/); pdflatex "\def\amsartbuild{1}\input{main}" gives the amsart build (GPT R24 P5 items 59-60)
-\ifdefined\amsartbuild\documentclass[11pt]{amsart}\else\documentclass{alggeom}\fi
+\def\amsartbuild{1}
+\documentclass[11pt]{amsart}
 \usepackage{amsmath}
 \makeatletter\@ifpackageloaded{amsthm}{}{\usepackage{amsthm}}\@ifpackageloaded{amssymb}{}{\usepackage{amssymb}}\makeatother
 \usepackage{pdflscape}
@@ -80,9 +83,11 @@ theorems used are named at the point of use; every external theorem is cited pre
 \input{05_applications}
 \input{06_verification}
 \section*{Declaration on AI-assisted tools}
-Two large language models were used as interactive assistants: Anthropic Claude (drafting and revision of the prose, proof-strategy discussions, statement drafting for the Lean formalisation, and writing of the certificate scripts and checkers) and OpenAI ChatGPT (adversarial review of successive drafts and independent re-derivation of selected computations); Claude Code was used for tactic-level proof search in Lean. No output of these tools was accepted as a source of truth: every load-bearing claim rests on the proofs in the text and on the formal or exact computational verification of \cref{sec:verif} and the deposited artifact. The author reviewed all material and takes full responsibility for the content and final form of the work.
+Two large language models were used as interactive assistants: Anthropic Claude (drafting and revision of the prose, proof-strategy discussions, statement drafting for the Lean formalisation, and writing of the certificate scripts and checkers) and OpenAI ChatGPT (adversarial review of successive drafts and independent re-derivation of selected computations); Claude Code was used for tactic-level proof search in Lean. No output of these tools was accepted as a source of truth: every load-bearing claim rests on the proofs in the text and on the formal or exact computational verification of \cref{sec:verif} and the deposited artifact. The author reviewed all material and takes full responsibility for the content and final form of the work. The mathematical software used for the exact computations is Magma V2.29-7 and SageMath 10.8, with ten polynomial identities checked by the Lean 4 kernel against a pinned Mathlib; the role of each computation is stated at its point of use and in \cref{sec:verif}. The auxiliary verification gates and the independent small checkers were run under Python 3.14.3 with PyYAML 6.0.3.
+\section*{Funding and competing interests}
+The author received no funding for this work and declares no competing interests.
 \section*{Data availability}
-Every load-bearing machine-assisted step of the paper is an exact computation with an individually identified certificate (\cref{sec:verif}); finite-panel computations are marked as such and are not proof inputs. The deposited artifact --- every certificate script and log, the Lean sources, the verification gates, and the theorem-to-artifact map --- is published as a GitHub release archived on Zenodo under a version-specific DOI, which is fixed before submission and cited here: DOI \texttt{10.5281/zenodo.22223657} (Software record; the preprint of this paper is deposited under DOI \texttt{10.5281/zenodo.22223652}).
+Every load-bearing machine-assisted step of the paper is an exact computation with an individually identified certificate (\cref{sec:verif}); finite-panel computations are marked as such and are not proof inputs. The deposited artifact --- every certificate script and log, the Lean sources, the verification gates, and the theorem-to-artifact map --- is published as a GitHub release archived on Zenodo under a version-specific DOI, which is fixed before submission and cited here: DOI \texttt{10.5281/zenodo.22699923} (Software record, version v1.0.2-tlms-submission; the preprint of this paper is deposited under DOI \texttt{10.5281/zenodo.22223652}, whose mathematical content is identical to this version).
 
 \begin{thebibliography}{99}\enlargethispage{2\baselineskip}
 \bibitem{Dol83} I.~Dolgachev, Integral quadratic forms: applications to algebraic geometry (after V.~Nikulin), S\'eminaire Bourbaki 611, \emph{Ast\'erisque} 105--106 (1983), 251--278.

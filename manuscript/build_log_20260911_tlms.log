@@ -1,0 +1,22 @@
+# TEX_BUILD log — equalnorm_paper papers/tlms/tex (v1.0.2-tlms-submission, 2026-09-11)
+date_utc: 2026-09-11T02:23Z  node: logos (pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026))
+command: pdflatex -interaction=nonstopmode -halt-on-error main.tex  (run three times; class amsart 11pt)
+# input tree (sha256 of *.tex at build time)
+9b331408196661c2daf8688df2b9babf1bdbf1f610df340bd2fd164098945287  00_notation.tex
+fd55a72b667d37f970bcb8c0a3b2307d316c6f1f0c47b32b8c199710ce807047  01_coreA.tex
+ac2e4f311cc85f8e0a556c0b2f16dfe422fe7d80d4293674ccea2efffc5bca9a  02_coreB.tex
+8ca7d6b37e34877a7f152f503feec31b3c48f5a6ae2654789eb27ddf70c56caf  03_coreC.tex
+e78bf0a3907dbaa46025a4622fbd21543e6c418fa0793d17ea034a2998e2c828  04_coreD.tex
+a470d7d7a9fdf1f1d102587bc68f738814c4aef31d306d1bcc2480daced567c8  05_applications.tex
+f72ff751e50bec2691135d124dfe739751cb61888379e774c8c3ec80e140cd64  06_verification.tex
+927728dac8798ff1cd8cdde394c635461ebe11427869065188e983510e6c3b4a  author_frontmatter.tex
+49d9ddb7ac261ba95a758ed3374bcf1cacedbb253ff4fc243cf12f80ced51d58  main.tex
+pass1_exit: 0
+pass2_exit: 0
+pass3_exit: 0
+latex_errors: 0
+undefined_references: 0
+overfull_hboxes: 2
+pages: 41
+pdf_sha256: c0f4d51e5a3d3d22e794f8f1745e85320d6763dd58908b9aafb964c3b6b52808
+relation: mathematically identical to the public preprint 10.5281/zenodo.22223652 (sha256 6a3c1e2f, 33 pp., journal class alggeom); differences = document class, one sentence in the AI declaration, a funding/competing-interests section, the Software DOI, and the rewording of one certificate label in the proof of Theorem A.

@@ -1,7 +1,7 @@
 # Weighted equal-norm K3 surfaces — verification artifact
 
 Reviewer-facing artifact for the manuscript *Weighted equal-norm K3 surfaces: multiquadratic reconstruction,
-a Nikulin tower, and a level-2 product-Kummer moduli cover* (H. Fukui; prepared for submission to *Algebraic Geometry*).
+a Nikulin tower, and a level-2 product-Kummer moduli cover* (H. Fukui). The manuscript in this archive is the journal-submission build (amsart); its mathematical content is identical to the public preprint (Zenodo 10.5281/zenodo.22223652), which differs only in document class and front matter.
 
 This archive contains the manuscript (PDF and sources), the proof dossier and blueprint (PDF), the Lean project,
 every certificate the theorems depend on, the claim ledgers and the checkers. The development history (review
@@ -15,7 +15,7 @@ CITATION.cff              how to cite (version-specific DOI filled at release)
 LICENSES/                 code: MIT; text and proof dossier: CC BY 4.0 (see LICENSES/README.md)
 REPRODUCE.md              how to re-run the checks (fast and full)
 ENVIRONMENT.md            software versions and pins used for every certificate
-manuscript/               manuscript_submission.pdf, LaTeX sources (journal class alggeom) and the build log
+manuscript/               manuscript_submission.pdf, LaTeX sources (amsart) and the build log (with the PDF sha256)
 dossier/                  proof_dossier.pdf (theorem-to-artifact dossier) and blueprint.pdf (dependency graph)
 lean/                     standalone Lake project (lakefile.lean, lean-toolchain, lake-manifest.json; mathlib pin d568c8c)
 certificates/<name>/      one directory per certificate: script, full log, README (predicate, software, node), MD5S.txt

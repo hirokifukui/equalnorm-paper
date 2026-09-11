@@ -7,10 +7,10 @@ authors:
     given-names: Hiroki
     orcid: "https://orcid.org/0009-0008-7122-522X"
     affiliation: "Research Institute of Criminal Psychiatry / Sex Offender Medical Center, Tokyo, Japan; Department of Neuropsychiatry, Kyoto University, Kyoto, Japan"
-version: "v1.0.1-submission"
-# The version is the tag of the submission release (v1.0.1-submission: adds the declaration on AI-assisted tools to the manuscript;
+version: "v1.0.2-tlms-submission"
+# The version is the tag of the submission release (v1.0.2-tlms-submission: manuscript rebuilt in amsart for journal submission, software/funding declarations added, no statement, proof, claim or certificate changed; v1.0.1-submission: adds the declaration on AI-assisted tools to the manuscript;
 # v1.0.0-submission was the first DOI-bearing release), not the review round; the artifact identity is the release zip SHA-256.
-doi: "10.5281/zenodo.22223657"
+doi: "10.5281/zenodo.22699923"
 # No `license` field on purpose (r27): the CFF 1.2.0 schema reads a list of licences as alternatives (either one), which would
 # not express the per-path split of this artifact -- code (checkers, scripts, Lean sources) MIT, prose (manuscript, dossier,
 # blueprint, Markdown documents) CC BY 4.0. The split is declared in LICENSES/README.md and in the Zenodo record description.

@@ -6,7 +6,7 @@
 | Magma | V2.29-7 | A9 (Linux, Ryzen AI Max+ 395, 128 GB) |
 | Sage | 10.8 (3-manifolds build v2.8.4, Release Date 2025-12-18; Sage Python 3.13.7); full runtime record — `sage --version`, `sage -python --version`, macOS / arm64, binary SHA-256, import smoke test, per-script SHA-256, files read (none outside the certificate directory), `sage -python -m pip freeze` — in `reproduce/SAGE_ENVIRONMENT.txt` (r28, GPT R27 Q103) | logos (Mac mini M4 Pro, macOS 26.5.1); the same build on agora / nature |
 | Python | 3.14.3 with PyYAML 6.0.3 (checkers need only `yaml`, `re`, `hashlib`) | logos |
-| TeX | pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026, BasicTeX), class `alggeom` 2025/12/05 | logos (since r27; r26 and earlier: TeX Live 2023 in a build sandbox) |
+| TeX | pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026, BasicTeX), class `amsart` (v1.0.2; v1.0.0/v1.0.1 used the journal class `alggeom` 2025/12/05) | logos (since r27; r26 and earlier: TeX Live 2023 in a build sandbox) |
 | OSCAR (not load-bearing) | 1.7.3 | A9 |
 
 Magma scripts are ASCII-only; Gaussian integers are always `QuadraticField(-1)` (never `GaussianIntegers()`).
